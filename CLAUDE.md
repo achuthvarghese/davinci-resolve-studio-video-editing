@@ -11,6 +11,9 @@ This repository holds skills, prompts, tools and research for editing video with
 Never commit credentials, email addresses, phone numbers, real travel plans, recorded GPS tracks, original footage or photos,
 other people's videos, Resolve project files, or paths that contain a person's user name. Use `/path/to/venv` in examples.
 
+## Commits
+- Never put a link to a Claude session in a commit message, pull request or file.
+
 ## Skills
 - One folder per skill in `skills/`, with a `SKILL.md` that starts with `name` and `description`.
 - Copies saved in a Claude account do not update by themselves when a file here changes.
