@@ -1,0 +1,15 @@
+{
+  "highlight": ["IND", "FRA", "CHE", "ITA"],
+  "states": false,
+  "wide_at": [79, 21],
+  "wide_degrees": 34,
+  "timing": {"leg": 1.5},
+  "padding": 0.2,
+  "stops": [
+    {"name": "Delhi", "at": [77.2090, 28.6139], "label": "down"},
+    {"name": "Paris", "at": [2.3522, 48.8566], "label": "up", "fly": true, "seconds": 3.0, "zoom_in": true},
+    {"name": "Geneva", "at": [6.1432, 46.2044], "label": "down"},
+    {"name": "Milan", "at": [9.1900, 45.4642], "label": "down"},
+    {"name": "Paris", "at": [2.3522, 48.8566]}
+  ]
+}

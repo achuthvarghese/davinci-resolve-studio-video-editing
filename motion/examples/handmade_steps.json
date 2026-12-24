@@ -1,0 +1,3 @@
+{"look": {"text_px": 120, "weight": 800, "enter": "drop", "leave": "cut", "steps": 12, "tilt": 5, "align": "left", "x": 0.12, "shadow": 0.45,
+          "colour": "#fff8e8", "stress_colour": "#ffcf56", "background": [70, 98, 84]},
+ "phrases": [{"at": 0.1, "until": 2.4, "lines": ["one bag", "*three* days", "no plan"]}]}

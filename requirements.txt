@@ -1,0 +1,9 @@
+# Tested versions on Python 3.9 are in the comments. Newer versions should work.
+numpy                    # 2.0.2
+pillow                   # 11.3.0
+opencv-python-headless   # 5.1.0.95
+imageio-ffmpeg           # 0.6.0
+
+# Only for finding cuts and for the speed comparison in motion/examples/bench_compare.py:
+# scenedetect            # 0.6.7.1
+# moviepy                # 2.2.1

@@ -1,0 +1,31 @@
+# System and Python
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Private: never commit original footage, photos, recorded tracks or Resolve projects
+footage/
+references/
+uploads/
+*.mxf
+*.heic
+*.HEIC
+*.dng
+*.gpx
+*.drp
+*.dra
+CacheClip/
+
+# Output. Selected test renders are kept under research/ on the research branch
+/renders/
+*.check.png

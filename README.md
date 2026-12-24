@@ -1,0 +1,84 @@
+# DaVinci Resolve Studio video editing with Claude
+
+Skills, prompts and small tools that help Claude plan, edit, grade, caption, animate and export video with DaVinci Resolve Studio.
+They cover many kinds of video: travel films, Shorts and Reels, talking heads, explainers, documentaries and more.
+
+| Branch | What is in it |
+|---|---|
+| [`main`](https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/main) | Skills, plugin files, tools and this documentation |
+| [`research`](https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research) | Everything on `main`, plus the full guides, sources, keywords and test renders in [`research/`](https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research) |
+
+## Install
+
+**Claude Code, as a plugin (recommended).** The skills and tools stay together.
+
+```
+claude plugin marketplace add achuthvarghese/davinci-resolve-studio-video-editing
+claude plugin install davinci-resolve-video-editing@resolve-video-editing
+```
+
+**Claude Code, skills only.** Copy the folders you want from `skills/` to `~/.claude/skills/`.
+
+**Claude app.** Zip one skill folder and upload it in the skills settings. Each skill is uploaded separately.
+
+**Python tools.** Use Python 3.9 or newer in a virtual environment:
+
+```
+/path/to/venv/bin/python -m pip install -r requirements.txt
+```
+
+FFmpeg comes with the `imageio-ffmpeg` package. The scripts inside the two older Shorts skills and `reference-style-study` need `ffmpeg` and `ffprobe` installed on the computer.
+
+**Connect Claude to Resolve.** In Resolve, choose File > Setup AI Assistants. The steps are in `skills/resolve-edit-automation/SKILL.md`, section 2.
+
+## Skills
+
+| Skill | Use it to |
+|---|---|
+| [`video-editing-craft`](skills/video-editing-craft/SKILL.md) | Plan and judge any edit: purpose, style, storyboard, story, cuts, pace, sound |
+| [`resolve-edit-automation`](skills/resolve-edit-automation/SKILL.md) | Do it in Resolve, by hand or through Claude, and see what can be scripted |
+| [`video-colour-grading`](skills/video-colour-grading/SKILL.md) | Correct, match and grade; palettes, colour management, nodes, scopes |
+| [`clip-style-library`](skills/clip-style-library/SKILL.md) | Choose a style for clips, Shorts, explainers, mixed media and animation |
+| [`shorts-typography-motion`](skills/shorts-typography-motion/SKILL.md) | Pick fonts, style captions and move text, in English, Malayalam, Hindi or Manglish |
+| [`python-motion-graphics`](skills/python-motion-graphics/SKILL.md) | Make overlays, maps and counters with Python, and check footage |
+| [`video-formats-delivery`](skills/video-formats-delivery/SKILL.md) | Choose resolution, frame rate, codec, bitrate and export settings |
+| [`shorts-color-depth-grading`](skills/shorts-color-depth-grading/SKILL.md) | Older skill: LUT, contrast, person-mask and text-behind-person scripts |
+| [`reference-style-study`](skills/reference-style-study/SKILL.md) | Older skill: measure a reference video and write a style spec |
+
+### Prompts to start with
+- "Look at these clips and tell me which style suits them and why. Make a 10 second test before the full edit."
+- "Explain this Resolve page to me in plain words."
+- "Correct and match these shots, then add one gentle look. Protect skin."
+- "Give me three openings for this clip from different moments."
+- "Make a transparent overlay where these words blur in, matched to the voice."
+- "Check this export before I upload it to YouTube Shorts."
+
+## Tools
+
+| Path | What it does |
+|---|---|
+| `motion/moving_text.py` | Words that blur, rise, pop, slam or fly past, from a small settings file |
+| `motion/motionkit.py` | Building blocks for other Python animations |
+| `motion/examples/` | Short examples, four settings files, a speed comparison, and one script with four looks |
+| `python/route_title.py` | A decorative travel route with a place name |
+| `video-toolkit/` | Real route map, render checker, loudness fixer and separate transparent layers. See its [README](video-toolkit/README.md) |
+| `colour/colour_tools.py` | Finds the colours in a picture and checks whether captions are readable |
+
+Try one, from the repository folder:
+
+```
+/path/to/venv/bin/python motion/moving_text.py motion/examples/narration_blur.json --still 1.2 -o renders/look.png
+/path/to/venv/bin/python video-toolkit/route_map.py video-toolkit/examples/kerala.json --still 7 -o renders/map.png
+```
+
+## What has been tested
+- Written for DaVinci Resolve Studio 21.1.1 on macOS, in December 2026. Menus and scripting change between versions.
+- The guidance comes from published sources and measured reference videos. **It has not been tried on real footage yet**, and most Resolve steps have not been tried in the app.
+- `python/route_title.py` ran on a Mac. The other tools ran in Linux only.
+- Each skill marks what is documented, tested or judgement.
+
+## Credits
+Fonts in `motion/fonts/` are under the SIL Open Font License; the licence files are beside them. Map data is from Natural Earth, public domain.
+Ideas taken from other repositories are listed in [`video-toolkit/CREDITS.md`](video-toolkit/CREDITS.md).
+
+This is an independent project, not connected to Blackmagic Design. DaVinci Resolve is a trademark of Blackmagic Design.

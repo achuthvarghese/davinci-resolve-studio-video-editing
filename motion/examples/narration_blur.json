@@ -1,0 +1,4 @@
+{"look": {"text_px": 104, "weight": 600, "enter": "blur", "leave": "blur", "drift": 6, "word_gap": 0.16, "background": [22, 26, 34],
+          "stress_font": "PlayfairI.ttf", "stress_scale": 1.25, "stress_colour": "#ffd9a0"},
+ "phrases": [{"at": 0.2, "until": 2.4, "lines": ["we keep waiting", "for the *right* time"]},
+             {"at": 2.5, "until": 4.4, "lines": ["it is *already* here"], "text_px": 92, "y": 0.42}]}

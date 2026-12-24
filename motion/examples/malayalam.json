@@ -1,0 +1,2 @@
+{"look": {"font": "NotoMal.ttf", "text_px": 110, "weight": 700, "leading": 1.5, "enter": "rise", "leave": "fade", "word_gap": 0.25, "background": [16, 60, 66]},
+ "phrases": [{"at": 0.2, "until": 2.6, "lines": ["കേരളത്തിലെ", "*യാത്ര* തുടങ്ങി"]}]}

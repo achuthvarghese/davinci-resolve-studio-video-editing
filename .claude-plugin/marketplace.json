@@ -1,0 +1,12 @@
+{
+  "name": "resolve-video-editing",
+  "description": "Video editing skills for Claude and DaVinci Resolve Studio.",
+  "owner": { "name": "achuthvarghese" },
+  "plugins": [
+    {
+      "name": "davinci-resolve-video-editing",
+      "source": "./",
+      "description": "Nine skills plus Python tools for editing video with Claude and DaVinci Resolve Studio."
+    }
+  ]
+}
