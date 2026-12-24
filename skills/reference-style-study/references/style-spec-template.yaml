@@ -1,0 +1,46 @@
+# Style spec — one per reference, plus one combined "house style".
+# Mark every value as measured (from a script) or observed (by eye).
+id: house-style-v1
+source_refs: [R1, R15, R16]          # which references this draws from
+format: {width: 1080, height: 1920, fps: 30}
+
+typography:
+  structure_font: {family: "Inter", weight: 900, case: lower, tracking: -2, status: observed}
+  accent_font: {family: "Instrument Serif", style: italic, use: "one stressed word per line"}
+  caption_font: {family: "Inter", weight: 600, size_px: 64}
+  hero_to_leadin_size_ratio: 3.5     # hero word vs small lead-in words
+  max_families_per_frame: 2
+
+colour:
+  base: {mode: dark-photographic, status: observed}
+  accent: {hex: "#f8d33f", role: "stressed word / highlight box", status: measured}
+  text: "#ffffff"
+  min_contrast: 4.5                  # WCAG 2.2 SC 1.4.3; 3.0 allowed for large text
+
+grade:
+  key: low                           # luma_mean < 0.2
+  shadow_tint: teal                  # from shadow_rgb
+  highlight_tint: warm
+  saturation: 1.05
+  grain: subtle
+  vignette: subtle
+
+motion:
+  caption_mode: word-by-word         # or phrase, karaoke
+  entry: pop-overshoot               # cut | pop-overshoot | blur-in | typewriter | slide | wipe
+  stress_word: [scale-up, accent-colour, italic-serif]
+  text_behind_subject: hero-words-only
+
+layout:
+  safe_zone_px: {top: 288, bottom: 480, left: 108, right: 162}   # working margins, not official
+  caption_y_px: 1340
+
+pace:
+  scene_changes_per_10s: 2.0         # measured on reference
+  words_on_screen_max: 4
+
+audio:
+  target_lufs: -14                   # matches what the references measured; confirm in M6
+  sfx: [whoosh-on-transition, pop-on-stress-word]
+
+out_of_scope: ["true 3D camera through text", "3D props", "copyrighted characters"]
