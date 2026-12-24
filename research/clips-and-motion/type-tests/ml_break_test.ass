@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S0,Manjari,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S1,Chilanka,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S2,Gayathri,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S3,Noto Sans Malayalam,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S4,Noto Serif Malayalam,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S5,Anek Malayalam,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S6,Baloo Chettan 2,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: S7,Poppins,70,&H00FFFFFF,&H00808080,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,90)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S1,,0,0,0,,{\pos(540,220)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S2,,0,0,0,,{\pos(540,350)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S3,,0,0,0,,{\pos(540,480)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S4,,0,0,0,,{\pos(540,610)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S5,,0,0,0,,{\pos(540,740)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S6,,0,0,0,,{\pos(540,870)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S7,,0,0,0,,{\pos(540,1000)}സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ് Reel
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1130)}സ്ത്രീ കുട്ടി ക്രൂരം പൊന്ന് Go
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1260)}{\kf20}സ്ത്രീ {\kf20}കുട്ടി {\kf20}ക്രൂരം {\kf20}പൊന്ന് {\kf20}Go 
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1390)}{\fsp12}സ്ത്രീ കുട്ടി ക്രൂരം പൊന്ന് Go
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1520)}{\alpha&H01&}സ{\alpha&H00&}്{\alpha&H01&}ത{\alpha&H00&}്{\alpha&H01&}ര{\alpha&H00&}ീ{\alpha&H01&} {\alpha&H00&}ക{\alpha&H01&}ു{\alpha&H00&}ട{\alpha&H01&}്{\alpha&H00&}ട{\alpha&H01&}ി{\alpha&H00&} {\alpha&H01&}ക{\alpha&H00&}്{\alpha&H01&}ര{\alpha&H00&}ൂ{\alpha&H01&}ര{\alpha&H00&}ം{\alpha&H01&} {\alpha&H00&}പ{\alpha&H01&}ൊ{\alpha&H00&}ന{\alpha&H01&}്{\alpha&H00&}ന{\alpha&H01&}്{\alpha&H00&} {\alpha&H01&}G{\alpha&H00&}o
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1650)}{\c&HFFFFFF&}സ{\c&H00FFFF&}്{\c&HFFFFFF&}ത{\c&H00FFFF&}്{\c&HFFFFFF&}ര{\c&H00FFFF&}ീ{\c&HFFFFFF&} {\c&H00FFFF&}ക{\c&HFFFFFF&}ു{\c&H00FFFF&}ട{\c&HFFFFFF&}്{\c&H00FFFF&}ട{\c&HFFFFFF&}ി{\c&H00FFFF&} {\c&HFFFFFF&}ക{\c&H00FFFF&}്{\c&HFFFFFF&}ര{\c&H00FFFF&}ൂ{\c&HFFFFFF&}ര{\c&H00FFFF&}ം{\c&HFFFFFF&} {\c&H00FFFF&}പ{\c&HFFFFFF&}ൊ{\c&H00FFFF&}ന{\c&HFFFFFF&}്{\c&H00FFFF&}ന{\c&HFFFFFF&}്{\c&H00FFFF&} {\c&HFFFFFF&}G{\c&H00FFFF&}o
+Dialogue: 0,0:00:00.00,0:00:05.00,S0,,0,0,0,,{\pos(540,1780)}{\fnPoppins}Kerala {\fnManjari}സ്ത്രീ {\fnPoppins\b1}trip

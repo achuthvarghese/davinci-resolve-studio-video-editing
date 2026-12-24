@@ -1,0 +1,112 @@
+# Colour management, CST and Mac viewing
+
+Checked 23 December 2026 for Resolve Studio 21.1.1 on a Mac. **D** = documented by the maker or a standard. **P** = published practice or user reports. **J** = my judgement.
+
+## In plain words
+
+- Every camera stores colour in its own "language". One file's number for red is not the same red as another's.
+- **Colour management** translates each camera's language into one shared working language, then into the language of the final screen.
+- A colour language has two halves. **Colour space (gamut)** is which colours it can describe. **Gamma (transfer function)** is how its numbers turn into brightness. Both must be right.
+- **SDR (Rec.709)** is normal video. **HDR (HLG, PQ)** holds much brighter highlights. **Log** is a flat, grey-looking recording that keeps detail for grading.
+- **Tone mapping** squeezes brightness to fit a smaller screen range. **Gamut mapping** squeezes colour to fit.
+- **CST (Color Space Transform)** is one effect that does one translation, on one node. Colour management does the same maths for the whole project (D).
+
+## Which method
+
+| Situation | Use |
+|---|---|
+| Mixed phone, drone and camera clips | Colour management, Custom (below) |
+| Quick job, files correctly tagged | Colour management, Automatic, SDR |
+| One camera, or full control in nodes | Plain DaVinci YRGB with CST nodes |
+| SDR clips and many graphics (Shorts) | Plain DaVinci YRGB, Rec.709 (Scene) |
+| Film or VFX exchange with a facility | ACES |
+
+These choices are J. Never convert twice: no CST or conversion LUT on a clip that colour management already converts.
+
+### Custom settings (Project Settings > Color Management)
+1. Color science **DaVinci YRGB Color Managed**; untick **Automatic Color Management**; preset **Custom**.
+2. Timeline: **DaVinci WG / DaVinci Intermediate**.
+3. Timeline Working Luminance: **SDR 100** for an SDR-only job (D).
+4. Input DRT and Output DRT: **DaVinci**. It rolls off highlights and shadows smoothly and suits mixed cameras (D).
+5. Output: **Rec.709 (Scene)** for web work on a Mac.
+6. Check **Input Color Space** on every clip in the Media Pool (right-click). Automatic choice depends on the file's tags.
+
+The source-to-timeline step does not clip. The timeline-to-output step does, unless mapping is on (D). A LUT or Soft Clip inside the grade can also clip (D).
+
+### CST method
+1. First node: CST from the camera to **DaVinci Wide Gamut / DaVinci Intermediate**, tone and gamut mapping None.
+2. Grade on the nodes between.
+3. Last node: CST from DaVinci Wide Gamut / Intermediate to **Rec.709**, tone mapping **DaVinci**, gamut mapping **Saturation Compression** (called Saturation Mapping in the older manual).
+4. Give each CST its own node. Effects run before the wheels and curves inside a node (D), so a CST sharing a node with adjustments happens first.
+5. For very bright scenes such as noon snow, raise **Adaptation** above its usual 0 to 10 (D).
+
+## Input settings by source
+
+| Source | Colour space / gamma | Sure? |
+|---|---|---|
+| iPhone HDR (Dolby Vision, HLG) | Rec.2020 / Rec.2100 HLG | High |
+| iPhone SDR, most Android SDR | Rec.709 (Scene); keep the choice consistent | Medium |
+| Apple Log | Rec.2020 / Apple Log | High |
+| Apple Log 2 | "Apple Log 2" or "Apple Wide Gamut" / Apple Log. Sources use different names: read the menu | Medium |
+| Samsung Log | Samsung Log (Resolve 20 or later) | High |
+| Other Android HDR | Read the file's tags: could be PQ or HLG | High |
+| DJI D-Log | DJI D-Gamut / D-Log | High |
+| DJI D-Log2 | DJI D-Gamut2 / D-Log2 (21.1 or later) | High |
+| DJI D-Log M | No entry. Use DJI's own D-Log M LUT. It is not D-Log | High |
+| Screen recording, PNG | sRGB, or its actual tag | Medium |
+| Transparent overlay (ProRes 4444) | The space it was rendered in. Match the alpha setting or edges show a fringe | Medium |
+
+## Keeping titles and brand colours exact
+
+- In colour management, Fusion titles sit before the output conversion, so pure white can turn grey (P).
+- Custom colour management has a setting to disable tone mapping for Fusion conversions. It exists in 21.1.1. Users say it does not fix every case.
+- **Graphics White Level** sets one maximum brightness for titles and generators (D).
+- Order matters: a **Timeline** grade runs after titles are laid over the video, so it changes the titles too. **Group Post-Clip** and **Clip** grades do not. Subtitles come after the Timeline grade (D, Resolve 18 chart).
+- Test: put white and one brand colour on screen, export, and sample the pixels.
+- Most exact: finish the video, then add graphics to the finished SDR file.
+
+## Why exports look washed out on a Mac
+
+- Apple shows normal HD video with a gamma near 1.96, for bright rooms. TV standard is 2.4, for dim rooms. The same file therefore looks lighter in QuickTime. This is deliberate, not a broken file (D).
+- Files carry three tags: colour, gamma, matrix. **1-1-1** is standard HD.
+- For web video: output **Rec.709 (Scene)**, turn on the Mac viewer options in Preferences > System > General, leave the export tags on "Same as Project", and confirm 1-1-1.
+- Do not add a correction LUT to make one player match. For TV work, use Gamma 2.4 on a calibrated screen. Experts disagree on Rec.709-A; it is a Resolve compatibility option, not a standard.
+- On an XDR display, check with the **HDTV Video (BT.709-BT.1886)** reference mode.
+
+## SDR or HDR for upload
+
+**Default: SDR.** You control how highlights are squeezed, captions stay predictable, and it looks alike on more devices (J).
+
+- YouTube accepts HDR in 10-bit or more, Rec.2020, PQ or HLG, correctly tagged, and makes its own SDR version (D). Its HDR page does not mention Shorts.
+- Instagram accepts HDR from phones and makes both versions (D). Uploading an HDR master from a computer is not described there, so test first.
+- If HDR is wanted: HLG, 10-bit HEVC, white text at about 203 nits, and check the platform's SDR version.
+
+## FFmpeg: HDR to SDR
+
+Tested on a photo turned into HLG: this conversion came back close to the original, slightly less bright (white 74% against 85%). Only changing the tags lost about half the colour. Not tried on real phone footage.
+
+```
+ffmpeg -i in.mov -vf "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=709,tonemap=mobius:desat=0,zscale=t=709:m=709:r=limited:d=error_diffusion,format=yuv420p" -c:v libx264 -crf 16 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -movflags +faststart out.mp4
+```
+
+- `npl` works like exposure. Start at 203 with `mobius`, or 100 with `hable`.
+- Changing only the tags does not convert anything. That is the usual cause of grey, flat HDR clips.
+- Check tags: `ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt,color_range,color_space,color_transfer,color_primaries -of default=nw=1 file`
+- An iPhone HDR file shows `arib-std-b67` and `bt2020`.
+- A LUT does not know what it is given. Feed it exactly the format it was made for.
+
+## Viewing at home
+
+- Standard reference: 100 nits white, D65 white point, dim room, soft neutral light behind the screen (D).
+- Turn off True Tone, Night Shift and automatic brightness. Keep brightness fixed. Trust the scopes and check on two phones.
+
+## Common mistakes
+
+- "HLG is log." It is an HDR format.
+- "Apple Log and Apple Log 2 are the same", "D-Log M is D-Log". They are not.
+- "Changing the tag changes the picture data." It only changes how it is read.
+- "Upload HDR to get better SDR." I found no official support for this.
+
+## Sources
+Resolve 18 manual, chapters 9, 141 and 154 (github.com/ltbits/davinci-resolve-manuals) and the change list inside Resolve 21.1.1. Blackmagic: DaVinci Wide Gamut Intermediate note. ITU: BT.2408-9, BT.2035. Apple: AVFoundation article on measuring video colour, support.apple.com/108321. YouTube Help 7126552 and 1722171. Meta engineering, 17 July 2023 and 17 November 2025. Samsung developer page on Samsung Log. prolost.com/applelog, ultra-plugin.com (camera table for 21.1), gamut.io (Apple Log 2), davinciresolveclub.com, digitalproduction.com (8 April 2026), Blackmagic forum posts 1157360, 566388 and 629393.
+Not opened: the Resolve 21 manual's colour chapters. Read menu names in the app if they differ.
