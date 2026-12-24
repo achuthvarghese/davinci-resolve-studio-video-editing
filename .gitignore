@@ -14,9 +14,9 @@ credentials*.json
 .claude/settings.local.json
 
 # Private: never commit original footage, photos, recorded tracks or Resolve projects
-footage/
-references/
-uploads/
+/footage/
+/references/
+/uploads/
 *.mxf
 *.heic
 *.HEIC
