@@ -27,7 +27,7 @@ Choose the source by what the video needs:
 
 ## 2. Find the cause first
 
-Listen once with eyes closed, then run the checker on the voice **alone**, without music:
+Listen once with eyes closed, then run the checker on the voice **alone**, without music. It is in the same repository; without it, use the table by ear.
 
 ```
 /path/to/venv/bin/python video-toolkit/voice_check.py line_01.wav line_02.wav
