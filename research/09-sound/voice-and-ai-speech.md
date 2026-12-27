@@ -21,7 +21,9 @@ Words marked **+** were not in the user's list and were added because the goal n
 | Music | Added pure tones, equal note strengths, exactly on the beat | Sounds like a machine playing |
 
 **Finishing test [tested]:** four lines were cut at their pauses, given uneven gaps (0.16 to 0.85 s), slowed or sped by up to 5%, then high-passed, compressed, de-essed and laid on room tone with a small room 18 dB down.
-Pause variation rose from 35% to 41% over the joined lines, and the pause floor from -88 to about -55 dBFS. With a light de-esser before the compressor, "s" came out harsher than at the start; a stronger one **after** it fixed that. The top end did not come back, and stress did not change. Finishing helps timing and space; it does not replace a better voice.
+Pause variation rose from 35% to 41% over the joined lines, and the pause floor from -88 to about -55 dBFS. With a light de-esser before the compressor, "s" came out harsher than at the start; a stronger one **after** it fixed that. The top end did not come back, and stress did not change. 
+
+**Listening result, 28 December 2026 [tested]:** the user compared both versions, could not tell them apart, and said both still sound computerised. The numbers changed but the impression did not. **Finishing cannot rescue this voice; replace it.** It also means `voice_check.py` passing is no sign that a voice sounds human.
 
 ## Speech and vocal expression
 
@@ -114,17 +116,23 @@ Values already covered elsewhere are linked, not repeated.
 
 ## Which voice to try
 
-Nothing here was downloaded, heard or bought. Check price and licence on the day.
+Nothing here was downloaded, heard or bought by us. Checked 28 December 2026; check again before paying.
+"Votes" is the Artificial Analysis Speech Arena score: people hear two voices read the same text, blind, and pick the more natural one [S28].
 
-| Option | Known | Limit |
-|---|---|---|
-| Own recording | Real timing and feeling | Needs a quiet room |
-| Own performance through Resolve Voice Convert | Uses the Studio licence already owned | About 10 minutes of speech and up to a few hours to train [S12]; long passages can sound monotonous [S22] |
-| Resolve Speech Generator | Inside Studio 21; four voices | About 1.6 GB download; built-in voices English only [S22][S23] |
-| ElevenLabs | Most delivery controls found here | Online account. Terms and price not checked |
-| Kokoro-82M | Free, Apache 2.0, small; 24 kHz [S24] | Download; few delivery controls found |
-| Indic Parler-TTS | Malayalam supported; native speaker score 86.5 fine-tuned; Apache 2.0 [S25] | Its page now recommends a newer model; must accept access terms |
-| Mac built-in voice | Free, instant | The voice that failed. Drafts only |
+| Option | Votes | Download | Cost | Published videos | Hear it first |
+|---|---|---|---|---|---|
+| Own recording | - | None | Free | Yours | Yes |
+| Own performance through Resolve Voice Convert | Not listed | Support files, size not found; needs about 10 minutes of speech and up to a few hours to train [S12] | In Studio | Consent of the voice's owner; read Blackmagic's terms | No sample found |
+| **Eleven v4** | **1342**, 5th; first is 1360 | None, online | Free about 10 minutes a month; Starter reported at $6 a month for about 30 minutes [S29] | Paid plans include a commercial licence, kept for what was made while subscribed; free plan does not and needs credit in the title. Beta features are excluded [S30][S31] | Yes, on its site |
+| Resolve Speech Generator | Not listed. One comparison calls it good, not the most realistic [S32]; a reviewer called half its voices robotic [S22] | About 1.6 GB | In Studio | One site says no extra limit beyond the Studio licence [S32]; terms not read | No sample found |
+| Kokoro-82M | 1060, 75th | About 0.36 GB, plus Python packages [S33] | Free | Apache 2.0 [S24] | Sample and demo linked from its page |
+| Chatterbox (Mac version) | 1021, 93rd | About 4 GB [S34] | Free | MIT; hidden watermark in the sound [S35] | Demo page |
+| Qwen3-TTS | 929, 102nd | Size not found | Free | Apache 2.0 [S36]; official page targets NVIDIA cards | Online demo |
+| Indic Parler-TTS (Malayalam) | Not listed; native speaker score 86.5 fine-tuned [S25] | Size not found | Free | Apache 2.0; must accept access terms; its page recommends a newer model | Not checked |
+| Mac built-in voice | Not listed | None | Free | See licence below | The voice that failed |
+
+**Choice [craft]:** for a natural English narrator without recording, try Eleven v4 first. Of the free voices that run on this Mac, Kokoro is lightest and scored highest.
+A sales page says Chatterbox beat ElevenLabs in a blind test, with no details; the independent votes above say the opposite.
 
 ## Consent, labels and licence
 
@@ -138,7 +146,7 @@ In one 2026 study of 22 people, only 37.5% of answers were right; most AI clips 
 
 ## Still open
 
-- Nobody has compared the voices above on the same script.
+- Compare Eleven v4 and one other voice on two lines of the sunset script, judged by the user.
 - `voice_check.py` has only seen one synthetic voice. Run it on a human narration and correct its limits.
 - The finishing chain was built in FFmpeg, not Fairlight.
 - Malayalam narration was not tested.
@@ -171,4 +179,13 @@ S23 https://davinciresolveclub.com/davinci-resolve-text-to-speech.md ·
 S24 https://huggingface.co/hexgrad/Kokoro-82M ·
 S25 https://huggingface.co/ai4bharat/indic-parler-tts ·
 S26 https://support.google.com/youtube/answer/14328491?hl=en ·
-S27 https://www.apple.com/legal/sla/docs/macOS1012TouchID.pdf
+S27 https://www.apple.com/legal/sla/docs/macOS1012TouchID.pdf ·
+S28 https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice ·
+S29 https://www.gradually.ai/en/elevenlabs-pricing/ (secondary) ·
+S30 https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform.md ·
+S31 https://elevenlabs.io/docs/help-center/account/general/what-happens-to-my-content-after-my-subscription-ends ·
+S32 https://tryuncle.com/learn/davinci-resolve/best-ai-voice-generator-for-davinci-resolve-voiceovers.md (secondary) ·
+S33 https://huggingface.co/hexgrad/Kokoro-82M/tree/main ·
+S34 https://pypi.org/project/chatterbox-mlx/ ·
+S35 https://pypi.org/project/chatterbox-tts/ ·
+S36 https://github.com/QwenLM/Qwen3-TTS
