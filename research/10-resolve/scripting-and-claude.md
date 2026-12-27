@@ -35,7 +35,7 @@ What a script can do, silent failures and the official Claude connection.
 | Overlap | none | Later item is dropped silently; there is no overwrite | community-tested: LIM |
 | Mixed frame rates | none | Length rounds down; expect 1-frame gaps | community-tested: LIM |
 | From clips | `CreateTimelineFromClips(name, clipInfos)` | No `trackIndex`; clips' bin must be current | verified: PYI; community-tested: LIM |
-| SRT | **Import by hand** | Scripted append crashed 21.1.2 (Windows) and 21.0.3 | community-tested: EXT, LIM |
+| SRT | **Import by hand**, or on an empty timeline | Scripted append crashed 21.1.2 (Windows) and 21.0.3. On 21.1.1 (Mac) it worked on an empty timeline and closed Resolve on a full one | community-tested: EXT, LIM |
 
 ### Changing placed clips
 
@@ -157,7 +157,8 @@ Always begin with `get_resolve_status`, then `search_scripting_api` for the exac
 Tested, Resolve 21.1.1 on a Mac, 27 December 2026. Results were read from stills exported by Resolve.
 
 - **Stretched picture trap:** a new timeline takes the project's settings. If the output resolution or pixel aspect differs from the picture (in the test, 4320x4320 and cinemascope), everything is stretched. Check Project Settings > Master Settings, or give the timeline its own settings: `useCustomSettings` 1, `timelinePixelAspectRatio` square, and the output width and height.
-- **Subtitles:** an SRT is only appended after `AddTrack("subtitle")`.
+- **Subtitles:** an SRT is only appended after `AddTrack("subtitle")`. Do it on an empty timeline, before any clips, or the captions land after the last clip.
+- **More results and traps** (freezes, speed, Smart Reframe, Resolve FX by script): [Which features we have tested](feature-coverage.md).
 - **Stills:** `ExportCurrentFrameAsStill` uses the timeline's output size, and leaves subtitles out of the picture.
 - **MultiText:** `InsertFusionTitleIntoTimeline("MultiText")` works. Its inputs are named `Text1.StyledText`, `Text1.Font`, `Text1.Style` and `Text1.Size`.
 

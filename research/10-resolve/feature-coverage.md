@@ -1,0 +1,94 @@
+# Which Resolve features we have tested
+
+DaVinci Resolve Studio 21.1.1 on a Mac, 27 and 28 December 2026. Generated clips only, no real camera footage. Driven by script through the Claude connection,
+except the trims, which used Resolve's own Trim menu. Picture results were checked on stills or on the finished file unless the row says otherwise.
+
+**States:** *Worked*, *Partly*, *Failed*, *By hand* (no script route found, so a person must do it), *Needs footage*, *Needs a download* (or may need one: not tried), *Not tried*.
+
+## Media, Cut, Edit
+
+| Feature | State | Note |
+|---|---|---|
+| Import, bins, metadata, flags, clip colours, markers, in and out points | Worked | Read back. Marker colour "Orange" is refused |
+| Replace a clip with a new file, link and unlink a proxy | Worked | Read back |
+| Sound sync by waveform | Worked | Found a 2 second offset exactly |
+| Multicam clip | Partly | Created and placed. Angle switching not tried |
+| Roll trim | Worked | Trim menu: Select Nearest Edit To > Roll, move the playhead, Extend Edit |
+| Ripple, slip, slide, blade | Not tried | |
+| Transitions: Cross, Additive and Dip To Color Dissolve, Smooth Cut, Push, Slide | Worked | Center Wipe was placed, but its still was inconclusive |
+| Size, position, rotation, crop, flip, opacity, blend mode, lens correction, 3D tilt | Worked | Multiply was tried over an empty track only |
+| Constant speed, reverse, freeze | Worked | |
+| Optical Flow, Speed Warp | Partly | Settings accepted and a frame rendered. Quality not judged |
+| Speed ramps | By hand | |
+| Dynamic Zoom | Partly | Switched on by script. The start and end boxes are by hand |
+| Compound clip, Fusion clip, nested timelines, takes | Worked | |
+| Titles: Text, Scroll, Text+, MultiText, a lower third. Generators | Worked | |
+| Subtitles from an SRT | Partly | See traps below. Size and style are by hand |
+| Scene cut detection | Partly | Found 5 of 7 hard cuts, no false ones. Missed two cuts between similar pictures |
+| Stabilise | Partly | Ran. The test clip had no shake, so nothing to judge |
+| Smart Reframe | Worked | Only after setting Scaling to Fill; before that it reported success and changed nothing |
+| Super Scale | Partly | Setting accepted, picture not judged |
+| Cut page tools, Photo page tools | By hand | Only opened. Photo needs real photos |
+| Exchange files: EDL, FCPXML, FCP 7 XML, OTIO, AAF, DRT, CSV | Partly | All exported. OTIO imported back; the FCPXML import did not finish |
+
+## Fusion
+
+| Feature | State | Note |
+|---|---|---|
+| Node graphs, masks, expressions, Text+, glow, picture matte | Worked | |
+| 3D text with camera and light, Ultra Keyer, Fast Noise, Color Corrector | Worked | Keyer tried on a clean generated green only |
+| Particles | Failed | Nodes built, nothing visible. Settings probably wrong |
+| Tracker, Planar Tracker | Not tried | Nodes can be added. Tracking needs real movement to judge |
+| Resolve FX inside Fusion, by script | Worked | `AddTool("ofx.com.blackmagicdesign.resolvefx.<Name>")`. 75 tried: 58 changed the picture, 12 showed no change, 5 failed (next rows) |
+| Relight, Motion Trails, Smear, Deflicker | Failed | No still could be exported while they were on |
+| Timelapse Deflicker | Failed | Gave a black picture |
+| Drop Shadow, Stop Motion, Warper, Video Collage, Burn Away, Motion Blur and six more | Not judged | No visible change at the settings tried |
+| Depth Map | Worked | Sensible near and far on a sea view. Allow a few seconds |
+
+## Color
+
+| Feature | State | Note |
+|---|---|---|
+| Correcting with CDL, versions, copying a grade, groups with a shared look, LUT | Worked | Fixed one flat green clip and one dark clip |
+| Gallery stills, node on and off, node cache, LUT export | Worked | LUT export returned False on the Edit page and worked on Color |
+| Wheels, curves, qualifiers, windows, Color Warper, HDR wheels, scopes | By hand | |
+| Magic Mask | By hand | A person must click the subject first. Needs footage of people |
+| Object Removal, face tools, noise reduction quality | Needs footage | |
+
+## Fairlight
+
+| Feature | State | Note |
+|---|---|---|
+| Even out voice clips, clip volume, fades | Worked | A clip 8 dB too quiet was raised to match |
+| Pan, pitch, voice isolation, dialogue leveler | Partly | Settings read back, not listened to |
+| Equaliser, compressor, de-esser, gate, limiter, ducking, automation, reverb | By hand | No script calls. No Fairlight presets were installed |
+| The mix itself | Failed | The viewer found the sound off-putting, or like AI. The stand-in Mac voice was used. To be redone |
+
+## Deliver
+
+| Feature | State | Note |
+|---|---|---|
+| H.264, H.265, ProRes 422 HQ and 4444, DNxHR, PNG sequence, GIF | Worked | |
+| Burnt-in subtitles | Partly | Rendered, but far too large in vertical |
+| Sound-only export | Failed | See traps below |
+| AV1 | Not available | Not in the MP4, MOV or MKV lists on this Mac |
+| Quick Export, uploads | Not tried | Uploading needs a yes first |
+
+## Needs a download, or may need one
+
+Not tried: IntelliSearch, Speech Generator, Motion Deblur, UltraSharpen, CineFocus, Blemish Removal, slate detection, transcription, subtitles from audio, IntelliScript,
+audio classification, Voice Convert, Multicam SmartSwitch, Music Remixer. Some need a model from the Extras Download Manager. Which ones was not checked.
+
+## Not planned unless asked
+
+VR and immersive video, stereo 3D, Dolby Vision, HDR10+, Atmos, remote grading, shared projects, camera tethering, hardware panels.
+
+## Traps found
+
+- **Freeze:** changing a timeline's size after Fusion had been used locked Resolve, twice. Make and size vertical timelines first, straight after opening Resolve. Duplicating one that is already vertical was safe.
+- **SRT:** on a timeline that already had clips, captions were added after the last clip and `recordFrame` was ignored. Resolve then closed by itself when they were deleted and added again
+  with `startFrame` and `endFrame`. Safe order: empty timeline, `AddTrack("subtitle")`, append the SRT alone, then add the clips.
+- **Sound-only WAV job:** Resolve closed by itself while a batch of export jobs was being added. The WAV job was the last one and the only one missing afterwards. Tried once, so the cause is likely, not proven.
+- **Speeding up a clip** brought back the whole source, so it became longer than planned. Trim it afterwards.
+- **First still after changing page** can be black or fail. Wait a second or two. The folder for the still must exist.
+- **Particle, depth and motion effects** are slow to appear: wait, then try the still again.

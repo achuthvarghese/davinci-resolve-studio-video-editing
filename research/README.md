@@ -100,6 +100,7 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 | [Fusion](10-resolve/fusion.md) | Nodes explained, the building blocks and the recipes. |
 | [Scripting, and working through Claude](10-resolve/scripting-and-claude.md) | What a script can do, silent failures and the official Claude connection. |
 | [Studio, AI tools and new features](10-resolve/versions-studio-and-ai-tools.md) | What needs Studio, what each AI tool does and what each version added. |
+| [Which features we have tested](10-resolve/feature-coverage.md) | Every feature with its state: worked, failed, by hand, or needs footage or a download. |
 | [Setting up, saving and fixing problems](10-resolve/setup-and-troubleshooting.md) | Project settings, smooth playback, backups and troubleshooting. |
 
 ### 11 Export and checks
