@@ -1,9 +1,9 @@
 {
   "name": "davinci-resolve-video-editing",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Skills and tools for planning, editing, grading, captioning, animating and exporting video with Claude and DaVinci Resolve Studio.",
   "author": { "name": "achuthvarghese", "url": "https://github.com/achuthvarghese" },
   "homepage": "https://github.com/achuthvarghese/davinci-resolve-studio-video-editing",
   "repository": "https://github.com/achuthvarghese/davinci-resolve-studio-video-editing",
-  "keywords": ["davinci-resolve", "video-editing", "colour-grading", "captions", "motion-graphics", "shorts", "reels"]
+  "keywords": ["davinci-resolve", "video-editing", "colour-grading", "captions", "voice-over", "motion-graphics", "shorts", "reels"]
 }

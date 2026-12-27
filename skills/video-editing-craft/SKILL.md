@@ -187,7 +187,8 @@ For caption and moving-text styles use `clip-style-library` or `shorts-typograph
 5. Lowering music for speech (ducking): set by ear, and check that it does not pump between words. No proven times exist.
 6. Shorten music by whole bars and use its real ending. Let it play alone sometimes. Silence is a tool.
 7. Keep 3 to 5 real sounds even in a music-led film. Add a tiny fade at each audio cut to prevent clicks.
-8. Listen on a phone speaker. Use only music the person has the right to use; credit alone is not permission.
+8. A narration that sounds robotic, flat or pasted on: use the `natural-voice-sound` skill before mixing further.
+9. Listen on a phone speaker. Use only music the person has the right to use; credit alone is not permission.
 
 ## 10. Colour
 

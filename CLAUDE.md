@@ -29,6 +29,7 @@ other people's videos, Resolve project files, or paths that contain a person's u
 | Work in Resolve | `resolve-edit-automation` |
 | Colour | `video-colour-grading` |
 | Titles, captions, moving text | `shorts-typography-motion` |
+| Narration, AI voice, robotic or harsh sound | `natural-voice-sound` |
 | Python graphics, route maps, footage checks | `python-motion-graphics` |
 | Resolution, codec, export, loudness | `video-formats-delivery` |
 | LUT, contrast and person-mask scripts | `shorts-color-depth-grading` |
