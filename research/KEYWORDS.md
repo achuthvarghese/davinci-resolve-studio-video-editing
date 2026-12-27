@@ -223,7 +223,7 @@ What Resolve is · Media page · Cut page · Edit page · By hand · Photo page 
 
 **[10-resolve/scripting-and-claude.md](10-resolve/scripting-and-claude.md)**: Scripting, and working through Claude
 
-What each version can script · Scripting details for 21.1.1 · Scripting facts · The official Claude connection · Needs testing on the real machine
+What each version can script · Scripting details for 21.1.1 · Scripting facts · The official Claude connection · Tested script notes and traps · Needs testing on the real machine
 
 **[10-resolve/setup-and-troubleshooting.md](10-resolve/setup-and-troubleshooting.md)**: Setting up, saving and fixing problems
 

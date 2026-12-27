@@ -45,7 +45,7 @@ When to use Python, test results, tools and licences.
 | Per-letter animation | Write it yourself | Built in: the follower tool animates individual characters. https://www.blackmagicdesign.com/uk/products/fusion/broadcastgraphics [primary] |
 | Ready-made motion graphics | None | Fusion 21 adds Krokodove, "over 70 new motion graphics effects and tools", and MultiText with CSV import. https://www.blackmagicdesign.com/us/support/content/readme/cda0f7a16b79423aa0f99cae5b96e378 [primary] |
 | Speed | CPU; see section 4 | Not tested here |
-| Malayalam and Hindi | Correct with Raqm or libass [tested] | **Not tested.** Check before relying on it |
+| Malayalam and Hindi | Correct with Raqm or libass [tested] | Still text correct in Text+, and Malayalam in MultiText [tested 27 Dec 2026]. See [Malayalam and Hindi text](../04-text/malayalam-hindi-manglish.md) |
 | Cost | Free | Paid licence |
 
 ### Resolve's own Python scripting
@@ -94,11 +94,15 @@ All tests are 1080x1920, 30 fps. Below 1.0 means faster than real time. H.264 en
 
 **Malayalam and Hindi:** Pillow with Raqm, MoviePy's `TextClip`, and libass all gave correct joined letters. Pillow's basic layout broke both scripts. Never split these scripts letter by letter; reveal whole words or wipe a mask.
 Pillow says basic layout does not support advanced features and gives the check `features.check_feature("raqm")`. https://raw.githubusercontent.com/python-pillow/Pillow/main/docs/reference/ImageFont.rst [primary]
-The Linux Pillow wheel includes Raqm [tested]; **run that check once on the Mac.**
+The Linux Pillow wheel includes Raqm [tested]; on the Mac it is **missing** [tested 27 Dec 2026], so make Malayalam and Hindi overlays elsewhere, or type still titles in Resolve.
 
 **PySceneDetect:** on the joined demo it found all 8 joins in 2.3 s, plus two false-looking extras that were really the zoom-through and the whip push. Fast effects count as cuts, so review its list.
 
-**Not tested:** movis (its large download did not finish), rembg, MediaPipe, Depth Anything, librosa, PyAV, Blender, and anything on the Mac or in Resolve.
+**Not tested:** movis (its large download did not finish), rembg, MediaPipe, Depth Anything, librosa, PyAV, Blender.
+
+**Import into Resolve:** a transparent overlay from `motion/moving_text.py` works. [tested, Resolve 21.1.1 on a Mac, 27 December 2026] The ProRes 4444 file was read as "Straight" alpha automatically, with no setting changed. Over white, brown and near-black, Resolve's still matched FFmpeg's own composite of the same frame (mean difference 0.33 and 0.42 of 255, at letter edges, from resizing the still). No dark edges; blur and soft shadow correct. Timeline: 1920x1080, 30 fps, DaVinci YRGB, Rec.709 (Scene). The overlay was rendered on Linux.
+
+**On the Mac:** `moving_text.py` and `route_map.py` each made one still correctly. Full renders there are not tested.
 
 ### Speed rules that mattered
 1. Keep frames as uint8, never full-frame floats.
@@ -178,7 +182,7 @@ We did not find a well-documented **polished Instagram-style** video with full p
 3. Use **MoviePy only for joining, trimming and audio**, not for moving text.
 4. Only if quality or speed becomes a limit, consider skia-python: it lists Python 3.9 Mac wheels. Follow the dry-run rule in the skill first.
 5. Render transparent pieces, place them above the footage in Resolve Studio, and finish there.
-6. First Mac checks: the Raqm check, one render, then one ProRes import into Resolve.
+6. First Mac checks: the Raqm check (done, missing), one render (stills done), then one ProRes import into Resolve (done, works).
 
 ## Files
 

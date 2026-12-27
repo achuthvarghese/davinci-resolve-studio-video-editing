@@ -131,7 +131,7 @@ None of these recipes has been tested on real footage.
 
 - Google Fonts Knowledge pages opened with no article text, and Butterick's Practical Typography was refused by the shared fetch limit. So type mood, pairing and spacing advice is [craft], except Google's scores.
 - bbc.co.uk blocked; BBC numbers are second-hand. Netflix English reading speed page not opened.
-- Resolve on a Mac not tested; no language list newer than version 20 seen.
+- Resolve on a Mac: Malayalam and Hindi still text now tested and correct in Text+, and Malayalam in MultiText (27 December 2026). Subtitle track look, Follower, tracking and other fonts still open. No language list newer than version 20 seen.
 - No Malayalam reading-speed standard found, and no Malayalam ASR comparison on one shared test. Two leads not opened (limit): https://huggingface.co/blog/adalat-ai/vividh-benchmark and https://arxiv.org/pdf/2606.09335
 - YouTube Shorts margins and organic TikTok/Reels margins not measured.
 - Current popularity of caption styles not measured.
@@ -206,7 +206,8 @@ Test the key recipes in Resolve 21.1.1 on real clips: sideways wide video, strip
 *From `clips-and-motion/README.md`. [Sources and marks](sources-and-labels.md#clips-and-motionreadmemd)*
 
 - Study the two reels: "mixed media animation" (Ddbz2ZYIOnb) and "animation styles" (DgKRNgPSUid). Instagram does not allow automated collection, so they need the video files or screen recordings. The first was opened briefly in the browser before we stopped: its caption says an AI video tool (invideo) rebuilt a normal clip at 12 pictures a second with paper textures, rough cut-outs and oil paint. Its animation was not studied. The second was not opened.
-- Run `motion/` and `video-toolkit/` on the Mac, and import one transparent file into Resolve.
-- Check how Resolve draws Malayalam in Text+, and whether its subtitles now support Malayalam.
+- Run `motion/` and `video-toolkit/` on the Mac: one still from each works (27 December 2026); full renders still open. Importing a transparent file into Resolve: **done, works**.
+- How Resolve draws Malayalam in Text+: **done, correct**. Still open: how a Malayalam subtitle track looks, and whether automatic subtitles now support Malayalam.
+- Install or find a safe way to add Raqm on the Mac.
 - Confirm the Resolve names marked [U] in file 04.
 - Test the mixed media recipes on real footage.

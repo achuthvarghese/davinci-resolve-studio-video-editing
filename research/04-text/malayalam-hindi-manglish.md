@@ -53,8 +53,21 @@ Fonts, line breaks, joined letters and mixed languages.
 | Barlow Condensed | 0.74 | Baloo Chettan 2 | 0.69 |
 Example: 64 px Manjari = Fontsize 105; 64 px Inter = 91.
 
-**Resolve Text+/Fusion/MultiText: Malayalam and Hindi not confirmed.** I found no Blackmagic statement on Indic shaping in the release notes I read, and no report specific to Malayalam. Forum users say Text+ and MultiText are Fusion-based and cannot borrow missing glyphs from another font, while the Edit page's basic Text uses a separate engine following system fonts. [opinion] https://forum.blackmagicdesign.com/viewtopic.php?p=1155920
-- Ten-minute test on the user's Mac: paste the test string in Text, Text+, MultiText and the subtitle track with Manjari Bold; compare to `ml_break_test.png` row 1.
+**Resolve Text+ and MultiText: still Malayalam and Hindi text joins correctly.** [tested, Resolve 21.1.1 on a Mac, 27 December 2026]
+
+| Where | Script and font | Result |
+|---|---|---|
+| Text+ | Malayalam, Malayalam Sangam MN Bold | Full test string correct; a small gap before the ya sign in the word for "sun" |
+| Text+ | Malayalam, Sama Malayalam Bold | Full test string correct, no gap |
+| MultiText | Malayalam, Malayalam Sangam MN Bold | Correct |
+| Text+ | Hindi, Kohinoor Devanagari Bold | Correct |
+| Subtitle track | Malayalam SRT | Imports with its text intact; **look not confirmed**. It needs a burnt-in render or a look at the viewer |
+| Transparent overlay | Malayalam and Hindi from `motion/moving_text.py`, made on Linux | Correct |
+
+Both Malayalam fonts were already on the Mac. Not tested: other fonts, Follower, per-character styling and tracking. Picture: `type-tests/resolve_overlay_and_textplus.png`.
+
+Background from before the test: I found no Blackmagic statement on Indic shaping in the release notes I read, and no report specific to Malayalam. Forum users say Text+ and MultiText are Fusion-based and cannot borrow missing glyphs from another font, while the Edit page's basic Text uses a separate engine following system fonts. [opinion] https://forum.blackmagicdesign.com/viewtopic.php?p=1155920
+- Still to test: the basic Text title, the subtitle track, and Manjari Bold. Paste the test string and compare to `ml_break_test.png` row 1.
 - If any fails: render captions as a transparent ProRes 4444 or PNG sequence with libass/Pillow and place it above the video. Safe default. [craft]
 - Never use Follower/Characters-level animation or tracking on these scripts; use Words or Lines. [craft, from the libass result]
 

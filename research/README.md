@@ -148,7 +148,7 @@ All of these were made by scripts. None contains real footage.
 
 | File | What it shows |
 |---|---|
-| `04-text/type-tests/` | How different tools draw Malayalam and Hindi letters |
+| `04-text/type-tests/` | How different tools draw Malayalam and Hindi letters, including Resolve |
 | `05-animation/demos/python-motion-demo.mp4` | Nine Python animations joined together |
 | `05-animation/realism-demo/realism-words-demo.mp4` | Eleven realism words added one at a time |
 | `05-animation/realism-demo/more-terms-demo.mp4` | Twenty of the 50 further terms |
@@ -171,7 +171,7 @@ The scripts that made them are beside them. [`archive/`](archive) holds the firs
 1. Run the 12 safe tests in [scripting](10-resolve/scripting-and-claude.md) on a throwaway project.
 2. Build the eight Fusion node recipes once and correct the numbers.
 3. Try the travel recipes: sideways wide video, strip build, four-frame burst, title behind person, speed ramp.
-4. Import one transparent file into Resolve, and check how Text+ draws Malayalam.
+4. Look at a Malayalam subtitle track in the viewer or a burnt-in render, and add Raqm on the Mac. (Transparent import and Malayalam in Text+ were tested on 27 December 2026 and work.)
 5. Check the Apple Log 2 menu name, and white titles in a colour-managed export.
 6. Study the two animation reels that were not opened. They need video files.
 7. Find the twelfth realism word.

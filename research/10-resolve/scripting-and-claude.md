@@ -152,6 +152,15 @@ mg.Blend[10] = 1
 
 Always begin with `get_resolve_status`, then `search_scripting_api` for the exact method in the installed build.
 
+## Tested script notes and traps
+
+Tested, Resolve 21.1.1 on a Mac, 27 December 2026. Results were read from stills exported by Resolve.
+
+- **Stretched picture trap:** a new timeline takes the project's settings. If the output resolution or pixel aspect differs from the picture (in the test, 4320x4320 and cinemascope), everything is stretched. Check Project Settings > Master Settings, or give the timeline its own settings: `useCustomSettings` 1, `timelinePixelAspectRatio` square, and the output width and height.
+- **Subtitles:** an SRT is only appended after `AddTrack("subtitle")`.
+- **Stills:** `ExportCurrentFrameAsStill` uses the timeline's output size, and leaves subtitles out of the picture.
+- **MultiText:** `InsertFusionTitleIntoTimeline("MultiText")` works. Its inputs are named `Text1.StyledText`, `Text1.Font`, `Text1.Style` and `Text1.Size`.
+
 ## Needs testing on the real machine
 
 *From `editing-craft/resolve.md`, section 7. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftresolvemd)*
