@@ -21,6 +21,26 @@ TikTok's current maximum length and Creator Rewards rules were not confirmed.
 
 **Reels length data:** 2.73 million Reels, Jan-Aug 2026, each account against itself: 90-179 s reach +7.4%; 180 s and over -49.3%; under 90 s differences within about 3%. Correlation, Buffer users only. [secondary, own data] https://buffer.com/resources/instagram-reels-length -> *Let the idea set the length under 3 min.*
 
+## HDR, surround and 3D: what survives upload
+
+*Checked 27 December 2026. [Sources](../13-evidence/sources-and-labels.md#hdr-surround-and-3d-27-december-2026)*
+
+| Format | Instagram Reels | YouTube |
+|---|---|---|
+| HLG HDR | Accepted. Meta makes HDR and SDR versions; phones without HDR get SDR. Explore shows SDR | Accepted: 10-bit, Rec.2020, HLG or PQ. It makes the SDR version |
+| Dolby Vision 8.4 | **Kept**, in the iPhone app only. Dolby says upload through the iPhone app; Android is not supported | Not mentioned on the HDR page. Expect plain HDR (judgement) |
+| HDR10 (PQ) | Not documented. One user, May 2024: PQ refused, HLG accepted | Accepted. Add mastering information |
+| HDR10+ | Nothing found | Optional information is accepted |
+| HDR in Shorts | - | Not mentioned officially. A 2023 article said Shorts were not HDR on iPhones; no newer proof found |
+| Upload from a computer | Not described. Dolby names only the iPhone app | Works in a browser |
+| Stereo 3D, spatial video | Nothing found | Accepts iPhone spatial video (MV-HEVC), reported 9 December 2026. Depth only in headsets, flat 2D elsewhere. Wide video must be top-bottom, Shorts side-by-side |
+| 5.1 surround | Nothing found | Accepted with stereo. Heard on 2021 and later TVs, Apple TV, Chromecast, consoles |
+| Dolby Atmos | No upload or playback support found. The September 2026 Dolby and Meta news is about recording on glasses | Not supported (a secondary source); YouTube lists AAC, Opus and Eclipsa only |
+| Eclipsa Audio (also: IAMF), Google's rival to Atmos | Nothing found | Accepted. Plays on 2025 Samsung TVs and some Android and Chrome; iPhone not confirmed |
+| Normal stereo, mixed to feel 3D | Yes | Yes |
+
+"Nothing found" means no source was found, not proof that it fails.
+
 ## Copyright and permission
 
 *From `clips-and-motion/01-styles.md`. [Sources and marks](../13-evidence/sources-and-labels.md#clips-and-motion01-stylesmd)*

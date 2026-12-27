@@ -219,3 +219,10 @@ Listed in [voice and AI speech](../09-sound/voice-and-ai-speech.md#still-open).
 ## Insta360 and iPhone footage
 
 The list and how to settle each point is in [card to finished film](../10-resolve/card-to-finished-film.md#these-points-still-need-a-real-file). Each camera page also has a "Not known" part.
+
+## Still open: HDR and 3D sound, 27 December 2026
+
+- Does a Dolby Vision 8.4 export from Resolve carry Apple's ambient-light label, and does it look right on an iPhone? (The export itself works without a licence.)
+- Does an HLG or 8.4 file made in Resolve stay HDR when uploaded to Instagram from the iPhone, and does it from a computer?
+- Are YouTube Shorts shown in HDR on an iPhone now?
+- Does the stereo made by `space_audio.py` feel three-dimensional to a listener?

@@ -34,6 +34,8 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Grading | node tree, lift, gamma, gain, curves, qualifier, power window, Magic Mask, ColorSlice, Film Look Creator, shot match, skin | `research/08-colour/2-grading-nodes-scopes.md` |
 | Scopes | waveform, parade, vectorscope, histogram, CIE, clipping, colour cast | `research/08-colour/2-grading-nodes-scopes.md` |
 | Matching cameras | ONE RS LOG, I-Log, Apple Log 2, 8-bit, node order, hero shot | `research/08-colour/5-matching-mixed-cameras.md` |
+
+| HDR and 3D | HDR10, HDR10+, HLG, PQ, Dolby Vision 8.4, Dolby Atmos, binaural, spatial audio, 5.1, ambisonics, Eclipsa, IAMF, stereo 3D, spatial video, MV-HEVC | `research/08-colour/3-colour-management.md`, `research/09-sound/sound-in-resolve.md`, `research/11-export-and-checks/platform-rules.md` |
 | Colour management | CST, DaVinci Wide Gamut, Intermediate, Rec.709, Rec.2020, HLG, PQ, HDR, SDR, Apple Log, D-Log M, ACES, tone mapping, QuickTime gamma | `research/08-colour/3-colour-management.md` |
 | Palettes and looks | teal and orange, muted, pastel, film look, golden hour, food, thumbnails, LUT | `research/08-colour/4-palettes-and-looks.md` |
 | Sound | dialogue, Voice Isolation, Dialogue Leveler, ducking, LUFS, true peak, loudness, music rights, beat detection | `research/09-sound/` |
@@ -199,7 +201,7 @@ In plain words · The order of work · Nodes · Scopes · Tools: which one, when
 
 **[08-colour/3-colour-management.md](08-colour/3-colour-management.md)**: Colour management
 
-In plain words · Which method · Input settings by source · Keeping titles and brand colours exact · Why exports look washed out on a Mac · SDR or HDR for upload · FFmpeg: HDR to SDR · Viewing at home · Common mistakes
+In plain words · Which method · Input settings by source · Keeping titles and brand colours exact · Why exports look washed out on a Mac · SDR or HDR for upload · HDR kinds, and which one to use · FFmpeg: HDR to SDR · Viewing at home · Common mistakes
 
 **[08-colour/4-palettes-and-looks.md](08-colour/4-palettes-and-looks.md)**: Palettes and looks
 

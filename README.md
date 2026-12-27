@@ -51,7 +51,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 | [`shorts-typography-motion`](skills/shorts-typography-motion/SKILL.md) | Pick fonts, style captions and move text, in English, Malayalam, Hindi or Manglish |
 | [`natural-voice-sound`](skills/natural-voice-sound/SKILL.md) | Make narration, recorded or AI-made, sound human: voice choice, timing, mix, room |
 | [`python-motion-graphics`](skills/python-motion-graphics/SKILL.md) | Make overlays, maps and counters with Python, and check footage |
-| [`video-formats-delivery`](skills/video-formats-delivery/SKILL.md) | Choose resolution, frame rate, codec, bitrate and export settings |
+| [`video-formats-delivery`](skills/video-formats-delivery/SKILL.md) | Choose resolution, frame rate, codec, bitrate, HDR and export settings |
 | [`shorts-color-depth-grading`](skills/shorts-color-depth-grading/SKILL.md) | Older skill: LUT, contrast, person-mask and text-behind-person scripts |
 | [`reference-style-study`](skills/reference-style-study/SKILL.md) | Older skill: measure a reference video and write a style spec |
 
@@ -73,7 +73,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 | `motion/motionkit.py` | Building blocks for other Python animations |
 | `motion/examples/` | Short examples, four settings files, a speed comparison, and one script with four looks |
 | `python/route_title.py` | A decorative travel route with a place name |
-| `video-toolkit/` | Real route map, render checker, loudness fixer, voice checker and separate transparent layers. See its [README](video-toolkit/README.md) |
+| `video-toolkit/` | Real route map, render checker, loudness fixer, voice checker, HDR checker, 3D-feeling stereo and separate transparent layers. See its [README](video-toolkit/README.md) |
 | `colour/colour_tools.py` | Finds the colours in a picture and checks whether captions are readable |
 
 Try one, from the repository folder:
