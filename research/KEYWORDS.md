@@ -34,7 +34,6 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Grading | node tree, lift, gamma, gain, curves, qualifier, power window, Magic Mask, ColorSlice, Film Look Creator, shot match, skin | `research/08-colour/2-grading-nodes-scopes.md` |
 | Scopes | waveform, parade, vectorscope, histogram, CIE, clipping, colour cast | `research/08-colour/2-grading-nodes-scopes.md` |
 | Matching cameras | ONE RS LOG, I-Log, Apple Log 2, 8-bit, node order, hero shot | `research/08-colour/5-matching-mixed-cameras.md` |
-
 | HDR and 3D | HDR10, HDR10+, HLG, PQ, Dolby Vision 8.4, Dolby Atmos, binaural, spatial audio, 5.1, ambisonics, Eclipsa, IAMF, stereo 3D, spatial video, MV-HEVC | `research/08-colour/3-colour-management.md`, `research/09-sound/sound-in-resolve.md`, `research/11-export-and-checks/platform-rules.md` |
 | Colour management | CST, DaVinci Wide Gamut, Intermediate, Rec.709, Rec.2020, HLG, PQ, HDR, SDR, Apple Log, D-Log M, ACES, tone mapping, QuickTime gamma | `research/08-colour/3-colour-management.md` |
 | Palettes and looks | teal and orange, muted, pastel, film look, golden hour, food, thumbnails, LUT | `research/08-colour/4-palettes-and-looks.md` |
@@ -81,15 +80,15 @@ Longer word lists: [glossary](13-evidence/glossary.md), and the table at the top
 
 **[01-plan-and-story/clipping-long-videos.md](01-plan-and-story/clipping-long-videos.md)**: Clipping a long video
 
-Clipping · Selecting moments · Reframing and layouts · Headlines and captions · Clipping market, late 2026
+Clipping
 
 **[01-plan-and-story/editing-theory.md](01-plan-and-story/editing-theory.md)**: Editing theory
 
-Part 4. Editing theories you can use · Summary: which theory for which problem? · Continuity editing: space and time stay clear · The Kuleshov effect: neighbours change meaning · Soviet montage: meaning from collision · Bazin and the long take: let the moment live · Eye trace and attention · Murch's Rule of Six and blinks · Rhythm and pacing (Pearlman) · Event segmentation: viewers divide life into chunks · Sound and image (Chion) · Gestalt: the mind groups things · Discontinuity and the jump-cut tradition · Cognitive load: tutorials and explainers (Mayer) · When theories disagree
+Part 4. Editing theories you can use
 
 **[01-plan-and-story/hooks-and-retention.md](01-plan-and-story/hooks-and-retention.md)**: Openings, hooks and keeping viewers
 
-Most useful findings · Findings that should drive the skill · Openings and hooks · Openings and retention · What YouTube officially says · Opening by context [judgement] · Hooks · Evidence · Hook types [craft, except where linked above] · First 3 seconds, defaults to test [craft] · Finding a hook in existing footage [craft] · Hooks and length: primary evidence · Reading the numbers · Metrics and how to read them · Shorts · Long-form · Instagram · Title and thumbnail testing on YouTube · After publishing [craft]
+Most useful findings · Openings and hooks · Reading the numbers
 
 **[01-plan-and-story/story-and-structure.md](01-plan-and-story/story-and-structure.md)**: Story, structure and choosing shots
 
@@ -97,7 +96,7 @@ Decide first · Structures · Choosing shots · Being fair to the people in the 
 
 **[01-plan-and-story/storyboards.md](01-plan-and-story/storyboards.md)**: Storyboards
 
-What a storyboard is · What each panel holds · Copyable templates · Workflow A: from footage you already have · Workflow B: an animated or graphics-led video from a script · How an AI assistant can make the storyboard
+What a storyboard is · What each panel holds · Copyable templates · Workflow A: from footage you already have · Workflow B: an animated or graphics-led video from a script · How an AI assistant can make the storyboard · Storyboarding inside Resolve
 
 **[02-styles/choosing-a-style.md](02-styles/choosing-a-style.md)**: Choosing a style
 
@@ -105,23 +104,23 @@ Every named style · Video styles in plain words · Diagnose the footage · The 
 
 **[02-styles/clip-and-youtube-styles.md](02-styles/clip-and-youtube-styles.md)**: Clip, Short and YouTube styles
 
-Style taxonomy (24) · A. Speech-led · B. Story and explanation · C. Energy and entertainment · D. Design and texture · E. Product and screen · Starting settings for every style
+Style taxonomy (24)
 
 **[02-styles/reference-videos.md](02-styles/reference-videos.md)**: Reference videos studied
 
-Travel reels, measured · What they have in common · Himachal trek (C-PDt3hJXKg) · Slovenia & Austria (DNypS7j2NkJ) · Mountain road trip with song words (DaJbEJmjRIP) · The colours of India (DE2qJXSgR47) · Milan (Db-2JcWsGb3) · A week in Kathmandu (DWlsxM0AUe7) · Waterfall jumps (probably DOQa0rhje1a) · How to make them in Resolve · Animation reels · Mixed media animation (Ddbz2ZYIOnb) · Ten animation styles (DgKRNgPSUid) · Pelican on a bicycle (27 s): made with code, but not Python alone · Boy cycling through Giza (10 s): probably AI video · Full list · All references studied · Travel reels · Clip styles · Colour · Python, 3D and animation · GitHub repositories
+Travel reels, measured · Animation reels · Full list
 
 **[02-styles/styles-by-kind-of-video.md](02-styles/styles-by-kind-of-video.md)**: Styles by kind of video
 
-Style cards by kind of video · Travel · Documentary · Event, wedding, family · Sport and action  (thin evidence: all [judgement]) · Food and craft · Interview and long-form podcast · Tutorial, explainer, video essay · Product, promo, property · Music video · Photo slideshow and photo film · Vertical short-form (overview only)
+Style cards by kind of video
 
 **[02-styles/travel-styles.md](02-styles/travel-styles.md)**: Travel styles
 
-Travel video styles · Rules and formats · Rules that apply to every style · Long 16:9 film versus 9:16 reel (J unless tagged) · Final check (J) · The 27 styles · The 27 styles in detail · Cinematic slow landscape film · Fast beat-cut montage reel · Speed-ramp / transition-heavy ("Kolder" type) · Hyperlapse / time-lapse film · Drone-led film and FPV one-take · Narrative travel vlog · Documentary / people-and-culture portrait · POV / walking tour · Silent / ambient / ASMR · Slow journey / "slow TV" · Diary / nostalgic film, Super 8, camcorder · Road trip (car/van) · Motorbike film · Food and street market · Trek / mountain · Day-in-the-life / mini-vlog · Itinerary, tips, "places to visit" list · Map and graphics explainer · Collage / scrapbook / stop-motion · Photo montage / photomotion · Flash / freeze-frame shutter reel · Hotel / destination promo · Trailer / build-up and drop · Voiceover poetic essay · City/festival immersion film · One-second diary · Meme/text-led camera-roll dump · Fields not stated in the entries above (J)
+Travel video styles · Rules and formats · The 27 styles
 
 **[03-cuts-and-transitions/cuts.md](03-cuts-and-transitions/cuts.md)**: Cuts
 
-Where to cut · Every kind of cut · Cutting on action: start with a straight match · Match cuts and lining shots up · Matching composition across a cut · Editing and joining shots
+Where to cut · Every kind of cut · Cutting on action: start with a straight match · Match cuts and lining shots up · Matching composition across a cut · Editing and joining shots · Cutting and pacing: steps and passes
 
 **[03-cuts-and-transitions/pacing.md](03-cuts-and-transitions/pacing.md)**: Pacing and shot length
 
@@ -129,7 +128,7 @@ Pacing · What the evidence says about pace · Cuts, visual change and comprehen
 
 **[03-cuts-and-transitions/speed-and-slow-motion.md](03-cuts-and-transitions/speed-and-slow-motion.md)**: Speed, slow motion, freeze and time-lapse
 
-Principles · Slow motion, in-between frames, ramps and blur · Slow motion · In-between frames · Speed ramps · Shutter and blur · Panning and shutter (RED) · In Resolve · Speed · Speed ramp · Slow motion: true frames first, invented frames second · Added motion blur after speeding up · Speed and retime · Freeze, flash, photo cut-out, bursts · Freeze + shutter · Photo and frame bursts (1-3 frame cuts) · Time-lapse and hyperlapse · Stills to clip · Deflicker (Studio [S1]) · Stabilisation · Effects, speed and movement
+Principles · In Resolve
 
 **[03-cuts-and-transitions/transitions.md](03-cuts-and-transitions/transitions.md)**: Transitions
 
@@ -153,19 +152,19 @@ The full list · Techniques and values · How to build them in Resolve · Timing
 
 **[05-animation/3d-and-realism.md](05-animation/3d-and-realism.md)**: 3D and realism
 
-Eleven words that make 3D look real · D materials · D in Fusion · Sunset forest drive: a 3D film made only with code
+Eleven words that make 3D look real · 3D materials · 3D in Fusion · Sunset forest drive: a 3D film made only with code
 
 **[05-animation/animation-styles.md](05-animation/animation-styles.md)**: Animation styles
 
-The full list · Ten styles from one walk · The short version [craft unless linked] · Map of animation styles · How to choose [craft] · Overused or tiring · Claude animation styles
+The full list · Ten styles from one walk · The short version [craft unless linked] · Map of animation styles · How to choose [craft] · Overused or tiring · 17 Claude animation styles
 
 **[05-animation/maps-and-moving-photos.md](05-animation/maps-and-moving-photos.md)**: Maps and moving photos
 
-D photo moves and maps · Layered photo (cleanest) · Depth-map photo (fast) · Plain option · Travel map route · Recipe 4. Picture parallax from a photo · Recipe 5. Animated map route
+3D photo moves and maps · Recipe 4. Picture parallax from a photo · Recipe 5. Animated map route
 
 **[05-animation/mixed-media-and-explainers.md](05-animation/mixed-media-and-explainers.md)**: Mixed media, paper looks and image-led explainers
 
-Mixed media in depth · What makers actually report · R1. Real print-and-scan (D3-4) [craft, built from the accounts above] · R2. Printed-frame look, fully digital (D2) [craft] · R3. Cut-out on paper (D3) [craft] · R4. Hand-drawn outlines and doodles over footage (D2-4) · Looks from the mixed media reel · R5. Photo scrapbook (D2) [craft; good for travel] · Textures and licences · Vox-style, image-led explainer · Makers' own accounts · Working method [craft]
+Mixed media in depth · Vox-style, image-led explainer
 
 **[05-animation/motion-basics.md](05-animation/motion-basics.md)**: Motion basics
 
@@ -173,15 +172,23 @@ Motion graphics from zero · Decisions first · Principles with numbers · Motio
 
 **[06-effects-and-depth/effects-breakdown.md](06-effects-and-depth/effects-breakdown.md)**: Eleven effects from a reel
 
-Eleven effects from a reel's "Effects breakdown" · At a glance · How to make each one · Why they work together · Ideas for your videos (judgement) · Prompts to copy · Run or change the demo · Sources
+Eleven effects from a reel's "Effects breakdown"
 
 **[06-effects-and-depth/effects-masks-and-depth.md](06-effects-and-depth/effects-masks-and-depth.md)**: Effects, masks and depth
 
-Find an effect · Effects and limits · Effects and adjustment clips · Blur, glow and shadow · Masks · Tracking · Displace and Fast Noise · Particles · Recipe 6. Screen replacement and tracked label · Recipe 8. Picture-in-picture with shadow · Film look, light, layout
+Find an effect · Effects and limits · Effects and adjustment clips · Blur, glow and shadow · Masks · Tracking · Displace and Fast Noise · Particles · Recipe 6. Screen replacement and tracked label · Recipe 8. Picture-in-picture with shadow · Film look, light, layout · Which tool for which effect
 
 **[07-camera-light-framing/camera-and-light-terms.md](07-camera-light-framing/camera-and-light-terms.md)**: Camera and light words, and how to ask for them
 
-More terms like the eleven · Camera and lens · Light · Terms people mix up · How to write a prompt with these · What the test showed · Make the demo again
+More terms like the eleven · Camera and lens · Light · Terms people mix up · How to write a prompt with these · What the test showed · Make the demo again · Shots, movement, lens, light and composition: advice · Which shots suit the ONE RS and the iPhones
+
+**[07-camera-light-framing/insta360-one-rs-files.md](07-camera-light-framing/insta360-one-rs-files.md)**: Insta360 ONE RS files
+
+What does each lens record, and how do I tell the files apart? · File names and types: what must stay together? · What opens directly in Resolve, and does Resolve support `.insv`? · Insta360 Studio: what to do there and how to export · 360 editing in Resolve · Stabilisation: camera, Studio, Gyroflow or Resolve? · Known problems and fixes
+
+**[07-camera-light-framing/iphone-files.md](07-camera-light-framing/iphone-files.md)**: iPhone 13 mini and iPhone 17 Pro files
+
+iPhone 13 mini: what it records · iPhone 17 Pro: modes, and which app each needs · Getting files to the Mac without loss · What Resolve supports, and since when · Colour settings (adds to `08-colour/3-colour-management.md`) · Variable frame rate and "30 or 29.97" · Slow motion, shutter and 50 Hz light · File sizes and Mac decoding
 
 **[07-camera-light-framing/frames-and-frame-rates.md](07-camera-light-framing/frames-and-frame-rates.md)**: Frames and frame rates
 
@@ -189,7 +196,7 @@ The basic words · Frame counts at common durations · Choosing a frame rate · 
 
 **[07-camera-light-framing/framing-and-composition.md](07-camera-light-framing/framing-and-composition.md)**: Framing and composition
 
-Part 2. Framing: the frame as a picture · Shot sizes · Angles and camera moves · Composition: helpful ideas with honest evidence · Picture layout
+Part 2. Framing: the frame as a picture · Picture layout
 
 **[08-colour/1-colour-theory.md](08-colour/1-colour-theory.md)**: Colour theory
 
@@ -207,6 +214,10 @@ In plain words · Which method · Input settings by source · Keeping titles and
 
 Choose colour in five steps · By type of video · By light and place · Looks · The six palettes from the first Instagram reference, with fixes · Planning a whole video · Text and graphics over video · Thumbnails · Trends (2024 to 2026, not rules)
 
+**[08-colour/5-matching-mixed-cameras.md](08-colour/5-matching-mixed-cameras.md)**: Matching the ONE RS and the iPhones
+
+Input setting for each camera file · Node order for 8-bit and 10-bit files · Match an action camera to a phone
+
 **[08-colour/README.md](08-colour/README.md)**: Colour
 
 About the colour guide · Start here · Files · Using the tool · What to trust · Research status, 23 December 2026
@@ -221,7 +232,7 @@ Decide and plan · Speech · Music · Effects and silence · Rights
 
 **[09-sound/sound-in-resolve.md](09-sound/sound-in-resolve.md)**: Sound in Resolve
 
-Fairlight page: sound · The six words you need · Clip effects and track effects · Recording a voice-over · The tools, one by one · Automation · Briefly: ADR, foley, sound library · Resolve tools · Two beginner mixes · A. Speech video (talking, tutorial, narration) · B. Music-led video (travel montage, promo)
+Fairlight page: sound · Resolve tools · Two beginner mixes · Sound order and phone or action-camera sound · Surround, Atmos and sound that feels 3D
 
 **[09-sound/voice-and-ai-speech.md](09-sound/voice-and-ai-speech.md)**: Voice and AI speech
 
@@ -233,7 +244,15 @@ Fusion page: understanding it · Fusion page: the nodes · Eight node recipes ·
 
 **[10-resolve/pages-guide.md](10-resolve/pages-guide.md)**: Resolve page by page
 
-What Resolve is · Media page · Cut page · Edit page · By hand · Photo page (new in 21) · Learn in this order
+What Resolve is · Media page · Cut page · Edit page · By hand · Photo page (new in 21) · Learn in this order · Timeline set-up
+
+**[10-resolve/card-to-finished-film.md](10-resolve/card-to-finished-film.md)**: From the card to a finished film
+
+Each camera saves different files, and only `.insv` needs another app first · Copy everything twice before you edit anything · Build the storyboard from your own clips · Choose the frame rate before the first import · Cut for the story first, then add movement · Name the shot, then decide what can be fixed later · Make speech clear before you add music · Set each camera's colour input before you choose a look · Use effects to solve one problem at a time · Turn 360 into a normal view, or keep the whole sphere · Export a share copy and a master copy · Let a script do the repeat work, and do the tasteful work by hand · These points still need a real file · Conclusion · The 16 steps in one table
+
+**[10-resolve/files-and-backup.md](10-resolve/files-and-backup.md)**: Files, copying and backup
+
+File management: from card to a safe, sorted project
 
 **[10-resolve/scripting-and-claude.md](10-resolve/scripting-and-claude.md)**: Scripting, and working through Claude
 
@@ -241,15 +260,15 @@ What each version can script · Scripting details for 21.1.1 · Scripting facts 
 
 **[10-resolve/setup-and-troubleshooting.md](10-resolve/setup-and-troubleshooting.md)**: Setting up, saving and fixing problems
 
-Setting up and staying safe · Project settings and preferences · Smooth playback · Saving and backups · Collaboration, remote work and iPad · Keyboard customisation · Troubleshooting
+Setting up and staying safe · Troubleshooting
 
 **[10-resolve/versions-studio-and-ai-tools.md](10-resolve/versions-studio-and-ai-tools.md)**: Studio, AI tools and new features
 
-What is Studio only · Studio-only and AI tools · AI tools for travel clips (all Studio [S1]) · New features · New features by version
+What is Studio only · Studio-only and AI tools · AI tools for travel clips (all Studio [S1]) · New features · New features by version · Camera and lens tools: which edition · Files, cutting and sound: what is new in 20 and 21 · Colour, effects and delivery: what changed in 20 and 21
 
 **[11-export-and-checks/export.md](11-export-and-checks/export.md)**: Export
 
-Deliver page: making the final file · The fast way · The full way · Useful presets and settings · More about the queue · Check the finished file · Common mistakes
+Deliver page: making the final file · Settings for YouTube, Reels, Shorts, 360 and an archive
 
 **[11-export-and-checks/final-checks.md](11-export-and-checks/final-checks.md)**: Final checks
 
@@ -257,11 +276,11 @@ Review passes · Before export [craft]
 
 **[11-export-and-checks/platform-rules.md](11-export-and-checks/platform-rules.md)**: Platform rules, rights and AI labels
 
-Platform limits and rules (checked Dec 2026 unless noted) · Copyright and permission · AI animation: disclosure (re-check on the day of upload) · Platform guidance
+Platform limits and rules (checked Dec 2026 unless noted) · HDR, surround and 3D: what survives upload · Copyright and permission · AI animation: disclosure (re-check on the day of upload) · Platform guidance
 
 **[11-export-and-checks/viewer-safety.md](11-export-and-checks/viewer-safety.md)**: Viewer safety: flashing and dizziness
 
-Viewer safety · Flashing: check before export · Motion discomfort · Flash and motion safety
+Viewer safety · Flash and motion safety
 
 **[12-python-and-tools/python-and-resolve.md](12-python-and-tools/python-and-resolve.md)**: Python compared with Resolve
 
@@ -269,7 +288,7 @@ Verdict · Decision table [opinion, based on the evidence below] · Python again
 
 **[12-python-and-tools/repositories.md](12-python-and-tools/repositories.md)**: GitHub repositories checked
 
-Ten video editing repositories, checked on 25 December 2026 · Worth trying, in this order · Useful only for certain jobs · Skip · Before installing · Three GitHub skill repos: what they do and what we kept · What they would need · What we kept
+Ten video editing repositories, checked on 25 December 2026 · Three GitHub skill repos: what they do and what we kept
 
 **[13-evidence/corrections.md](13-evidence/corrections.md)**: Corrections to earlier drafts
 
@@ -281,11 +300,11 @@ Fact-check and second pass: video editing craft · Claims re-checked · Wedding 
 
 **[13-evidence/glossary.md](13-evidence/glossary.md)**: Word lists
 
-Glossary: Resolve guide 1 · Glossary: Resolve guide 2 · Glossary: storyboards and theory
+Full term list · Glossary: Resolve guide 1 · Glossary: Resolve guide 2 · Glossary: storyboards and theory
 
 **[13-evidence/open-questions.md](13-evidence/open-questions.md)**: Gaps and open questions
 
-What stays unsupported: fact-check · Gaps: cuts · Limits: story · Gaps to close: styles by kind of video · Weak spots: sound · Weak spots: Resolve scripting · Not confirmed: Resolve guide 2 · Weak spots: storyboards and theory · Gaps: clip styles · Gaps and confidence: hooks and retention · Gaps: captions and type · Gaps and next fetches: motion in Resolve · Gaps: Python · Gaps: animation styles · Gaps and conflicts: travel styles · Left to do: travel recipes · Still open: editing guide · Not done yet: clips and motion
+What stays unsupported: fact-check · Gaps: cuts · Limits: story · Gaps to close: styles by kind of video · Weak spots: sound · Weak spots: Resolve scripting · Not confirmed: Resolve guide 2 · Weak spots: storyboards and theory · Gaps: clip styles · Gaps and confidence: hooks and retention · Gaps: captions and type · Gaps and next fetches: motion in Resolve · Gaps: Python · Gaps: animation styles · Gaps and conflicts: travel styles · Left to do: travel recipes · Still open: editing guide · Not done yet: clips and motion · Still open: voice and AI speech · Insta360 and iPhone footage · Still open: HDR and 3D sound, 27 December 2026
 
 **[13-evidence/popular-claims.md](13-evidence/popular-claims.md)**: Popular claims that did not hold up
 
