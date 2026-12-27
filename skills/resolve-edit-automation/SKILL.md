@@ -8,9 +8,9 @@ description: "Edit in DaVinci Resolve Studio on a Mac, by hand or through Claude
 Written for **DaVinci Resolve Studio 21.1.1 on macOS**. Read the real version first; what scripts can do
 changes between small updates. For creative choices use `video-editing-craft`; for colour `video-colour-grading`; for export `video-formats-delivery`.
 
-Full beginner guides, page by page, with node recipes, Studio tools and troubleshooting: `research/editing-craft/`
-on the `research` branch of this repository (https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research). Read `guide-resolve-1-...` for Media, Cut, Edit and Fusion, `guide-resolve-2-...` for sound,
-Deliver, Studio tools and fixes, and `resolve.md` for exact script calls. The person is new to Resolve: explain terms plainly.
+Full beginner guides, page by page, with node recipes, Studio tools and troubleshooting: `research/10-resolve/`
+on the `research` branch of this repository (https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research). `pages-guide.md` covers Media, Cut, Edit and Photo, `fusion.md` the nodes,
+`versions-studio-and-ai-tools.md` the Studio and AI tools, `setup-and-troubleshooting.md` fixes, and `scripting-and-claude.md` exact script calls. Sound is in `09-sound/`, export in `11-export-and-checks/`. The person is new to Resolve: explain terms plainly.
 
 ## 1. Safety rules
 

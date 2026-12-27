@@ -53,6 +53,7 @@ scenedetect 0.6.7.1, moviepy 2.2.1 (1.x examples do not work). Do not assume a s
 | `video-toolkit/check_render.py` | Checks a finished file and saves a contact sheet |
 | `video-toolkit/fix_loudness.py` | Brings a finished clip to about -14 LUFS |
 
+On the `research` branch, `research/06-effects-and-depth/effects_reel.py` builds eleven effects with `motionkit` (set `MOTIONKIT` to the `motion` folder), and `research/12-python-and-tools/repositories.md` lists the outside tools checked.
 If a tool is missing, get it from https://github.com/achuthvarghese/davinci-resolve-studio-video-editing.
 
 **Moving text**: copy a `.json` from `motion/examples/`, then
@@ -128,4 +129,4 @@ Teach these only as far as the video needs. Changing one number and rendering ag
   Text took about 0.4-1 second per second of video; zoom-through and 3D-looking text about 3.
 - **Not yet tested**: `motion/` and `video-toolkit/` on this Mac, Raqm and cut detection on this Mac, and import into Resolve.
 
-Details and sources: `research/clips-and-motion/05-python.md` on the `research` branch of this repository.
+Details and sources: `research/12-python-and-tools/python-and-resolve.md` on the `research` branch of this repository.

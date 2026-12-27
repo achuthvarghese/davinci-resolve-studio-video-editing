@@ -31,6 +31,14 @@ FFmpeg comes with the `imageio-ffmpeg` package. The scripts inside the two older
 
 **Connect Claude to Resolve.** In Resolve, choose File > Setup AI Assistants. The steps are in `skills/resolve-edit-automation/SKILL.md`, section 2.
 
+## Keep a copy on your computer
+
+```
+git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-video-editing.git
+```
+
+`git pull` brings in new changes. To send yours: `git add -A`, `git commit -m "What changed"`, `git push`. Put private files in `private/`, which is never uploaded. Videos, photos and sound files are ignored in every folder; use `git add -f FILE` to publish one on purpose.
+
 ## Skills
 
 | Skill | Use it to |

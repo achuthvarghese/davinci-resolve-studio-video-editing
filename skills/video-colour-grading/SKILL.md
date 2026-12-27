@@ -6,7 +6,7 @@ description: "Correct, match and grade colour, choose palettes and looks, and se
 # Video colour and grading
 
 For travel films, clips, interviews, explainers, promos, events and documentary. Mainly DaVinci Resolve Studio 21 on a Mac.
-Full detail and sources are in `research/colour/` on the `research` branch of this repository
+Full detail and sources are in `research/08-colour/` on the `research` branch of this repository
 (https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research). Read the matching file when a job needs more than this page.
 Explain terms in plain words: the person may be new to grading.
 

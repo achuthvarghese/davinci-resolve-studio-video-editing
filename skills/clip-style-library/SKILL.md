@@ -10,8 +10,8 @@ A shelf of different styles. The footage and the purpose decide which one is use
 - **Travel film named or clearly intended**: use `video-editing-craft`. Travel footage used for something else follows that purpose.
 - Moving text and fonts: `shorts-typography-motion`. Python overlays: `python-motion-graphics`. Colour and masks:
   `shorts-color-depth-grading`. Resolve steps: `resolve-edit-automation`. Measuring a reference: `reference-style-study`.
-- **Full research** with sources is in `research/clips-and-motion/` on the `research` branch of this repository: 01 styles, 02 hooks, 03 type and captions,
-  04 motion in Resolve, 05 Python, 06 animation and mixed media. Read the matching file before a big or unfamiliar job.
+- **Full research** with sources is in `research/` on the `research` branch of this repository, sorted by topic: `01-plan-and-story` (hooks, clipping), `02-styles`,
+  `04-text`, `05-animation` (all animation styles, mixed media, 3D), `06-effects-and-depth`. Read the matching file before a big or unfamiliar job.
 - The person knows videos as a viewer. Use plain words, show a still or a 3-second test, and explain a term once.
 
 ## 1. Look before choosing
@@ -215,6 +215,15 @@ Real footage or photos joined with paper, drawing, print or paint. Step the grap
 | Characters, clay, 3D product scenes | Stories, mechanisms | Slow; suggest a simpler way first |
 | AI-generated | Backgrounds, impossible scenes | Select, edit, and label where required |
 
+**Looks Claude can draw in code, without a video generator.** Say the style line, then have 12 frames checked and fixed before rendering. Not rendered by us yet.
+- **Quick**: stick figure story (wobbly felt pen), sketchnote page, minimal counter (black screen, one true number).
+- **Medium**: paper cutout puppet, whiteboard, pixel art, dark pixel grunge, silent film, TV-anime limited animation, low-poly neon, woodcut print, coloured shadow puppetry.
+- **Slow**: papercraft pop-up, cardboard diorama, HD pixel sprite 3D, hand puppet theatre. Clay takes minutes a frame.
+- For travel start with papercraft (opener), paper cutout puppet (a part with no footage) or minimal counter (distance, height).
+- Style lines to paste, uses and limits: `research/05-animation/animation-styles.md`.
+
+**Eleven effects to borrow, two or three at most in one video**: cut-out subject, guidelines and crosshairs, macro push in, pixel block dissolve, hard smash, close details in a row, curved path, letters popping, black to white, glyph mosaic, image in a box or on a cube. Steps: `research/06-effects-and-depth/effects-breakdown.md`.
+
 ## 6. What good versions share
 
 1. One stressed word per phrase and one accent colour.
@@ -249,4 +258,4 @@ Looks worn when it has no reason (opinion): crumpled-paper opener, white-edged c
 1. Check it is not already here. Measure it with `reference-style-study` and view at least 8 frames a second through two or three transitions.
 2. If the video cannot be opened, ask for a screen recording. Never describe an unseen video.
 3. Write: feels, needs, avoid for, colour, type, motion, with real footage. Add a row to section 1. Improve a similar entry instead of adding a twin.
-4. Propose the change so the person can save it, and put the detail in `research/clips-and-motion/`.
+4. Propose the change so the person can save it, and put the detail in the matching topic file in `research/`, in the existing list, not under a new heading.
