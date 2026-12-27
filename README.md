@@ -48,6 +48,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 | [`video-colour-grading`](skills/video-colour-grading/SKILL.md) | Correct, match and grade; palettes, colour management, nodes, scopes |
 | [`clip-style-library`](skills/clip-style-library/SKILL.md) | Choose a style for clips, Shorts, explainers, mixed media and animation |
 | [`shorts-typography-motion`](skills/shorts-typography-motion/SKILL.md) | Pick fonts, style captions and move text, in English, Malayalam, Hindi or Manglish |
+| [`natural-voice-sound`](skills/natural-voice-sound/SKILL.md) | Make narration, recorded or AI-made, sound human: voice choice, timing, mix, room |
 | [`python-motion-graphics`](skills/python-motion-graphics/SKILL.md) | Make overlays, maps and counters with Python, and check footage |
 | [`video-formats-delivery`](skills/video-formats-delivery/SKILL.md) | Choose resolution, frame rate, codec, bitrate and export settings |
 | [`shorts-color-depth-grading`](skills/shorts-color-depth-grading/SKILL.md) | Older skill: LUT, contrast, person-mask and text-behind-person scripts |
@@ -59,6 +60,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 - "Correct and match these shots, then add one gentle look. Protect skin."
 - "Give me three openings for this clip from different moments."
 - "Make a transparent overlay where these words blur in, matched to the voice."
+- "This narration sounds AI-generated. Find out why, then fix it."
 - "Check this export before I upload it to YouTube Shorts."
 
 ## Tools
@@ -69,7 +71,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 | `motion/motionkit.py` | Building blocks for other Python animations |
 | `motion/examples/` | Short examples, four settings files, a speed comparison, and one script with four looks |
 | `python/route_title.py` | A decorative travel route with a place name |
-| `video-toolkit/` | Real route map, render checker, loudness fixer and separate transparent layers. See its [README](video-toolkit/README.md) |
+| `video-toolkit/` | Real route map, render checker, loudness fixer, voice checker and separate transparent layers. See its [README](video-toolkit/README.md) |
 | `colour/colour_tools.py` | Finds the colours in a picture and checks whether captions are readable |
 
 Try one, from the repository folder:
@@ -85,6 +87,7 @@ Try one, from the repository folder:
 - On a Mac, `python/route_title.py` ran in full, and `moving_text.py` and `route_map.py` made one test still each. The other tools ran in Linux only.
 - Malayalam and Hindi text needs Pillow with Raqm. Check with `features.check("raqm")`; it was missing on the Mac tested. Resolve's own Text+ joined still Malayalam and Hindi text correctly.
 - A transparent overlay from `moving_text.py` imported into Resolve 21.1.1 with clean edges and no setting changes.
+- `voice_check.py` ran in Linux on one synthetic narration. It has not been tried on a human recording, and not on the Mac.
 - Each skill marks what is documented, tested or judgement.
 
 ## Credits
