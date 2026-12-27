@@ -1,9 +1,31 @@
 # Which Resolve features we have tested
 
-DaVinci Resolve Studio 21.1.1 on a Mac, 27 and 28 December 2026. Generated clips only, no real camera footage. Driven by script through the Claude connection,
+DaVinci Resolve Studio 21.1.1 and then 21.2.2 on a Mac, 27 and 28 December 2026. Generated clips only, no real camera footage. Driven by script through the Claude connection,
 except the trims, which used Resolve's own Trim menu. Picture results were checked on stills or on the finished file unless the row says otherwise.
 
 **States:** *Worked*, *Partly*, *Failed*, *By hand* (no script route found, so a person must do it), *Needs footage*, *Needs a download* (or may need one: not tried), *Not tried*.
+
+## Retested after updating to 21.2.2
+
+28 December 2026. Both test projects opened, and all 18 timelines had the same lengths and clip counts as before. These rows replace the 21.1.1 results further down where they differ.
+
+| Feature | State | Note |
+|---|---|---|
+| Trim a placed clip | Worked | `SetStart`, `SetEnd` |
+| Move clips, close gaps | Worked | `SetPosition`, `MoveItems`, `DeleteGaps`. Moving a clip onto another **overwrites** what it lands on |
+| Copy attributes between clips | Worked | `CopyAttributes`, tried with zoom |
+| Read a CDL, label a node | Worked | `GetCDL`, `SetNodeLabel` |
+| Add, switch off and remove a picture effect | Worked | `AddEffect("ofx", id)`; ids come from `Resolve.GetEffectsList("video")` |
+| Add Fairlight EQ, Vocal Channel, De-Esser, Reverb to a clip | Partly | The exported sound changed. No call was found to change their settings, so those are by hand |
+| Cut silence out of a voice clip | Worked | `RippleDeleteSilence` |
+| English transcription, captions from speech, audio classification | Worked | No download needed. Captions landed under the right words. Tried on one line of clean speech |
+| Relight, Motion Trails, Smear, Deflicker | Worked | A frame now exports. Only Relight clearly changed the test clip |
+| UltraSharpen, CineFocus | Partly | Ran without a download. Quality not judged |
+| Sound-only WAV export | Worked | 48 seconds, 24-bit, using the Audio Only preset. Resolve stayed open |
+| FCPXML import | Worked | Import the `Info.fcpxml` inside the exported folder |
+| Export a frame by number | Worked | `Timeline.ExportFrame`, no need to move the playhead |
+
+**After an update:** the old Claude connection kept saying it was version 21.1.1 and that Resolve had opened when it had not. Restart Claude so that the new connection program is used.
 
 ## Media, Cut, Edit
 
@@ -74,10 +96,20 @@ except the trims, which used Resolve's own Trim menu. Picture results were check
 | AV1 | Not available | Not in the MP4, MOV or MKV lists on this Mac |
 | Quick Export, uploads | Not tried | Uploading needs a yes first |
 
-## Needs a download, or may need one
+## Needs a download
 
-Not tried: IntelliSearch, Speech Generator, Motion Deblur, UltraSharpen, CineFocus, Blemish Removal, slate detection, transcription, subtitles from audio, IntelliScript,
-audio classification, Voice Convert, Multicam SmartSwitch, Music Remixer. Some need a model from the Extras Download Manager. Which ones was not checked.
+Resolve 21.2.2 lists six optional AI packages (`Resolve.GetExtrasPackages()`). None is installed, so none was tried.
+
+| Package | Download |
+|---|---|
+| AI Slate ID | 5.6 GB |
+| AI IntelliSearch, Better | 4.4 GB |
+| Extended AI Transcription Language Support 2 | 1.9 GB |
+| AI Speech Generator | 1.8 GB |
+| AI IntelliSearch, Faster | 1.1 GB |
+| AI Voice Training, for Voice Convert | 0.3 GB |
+
+Not on that list and still not tried: Motion Deblur, Blemish Removal, IntelliScript, Multicam SmartSwitch, Music Remixer.
 
 ## Not planned unless asked
 

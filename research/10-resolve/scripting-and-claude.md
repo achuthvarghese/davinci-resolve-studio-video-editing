@@ -158,6 +158,7 @@ Tested, Resolve 21.1.1 on a Mac, 27 December 2026. Results were read from stills
 
 - **Stretched picture trap:** a new timeline takes the project's settings. If the output resolution or pixel aspect differs from the picture (in the test, 4320x4320 and cinemascope), everything is stretched. Check Project Settings > Master Settings, or give the timeline its own settings: `useCustomSettings` 1, `timelinePixelAspectRatio` square, and the output width and height.
 - **Subtitles:** an SRT is only appended after `AddTrack("subtitle")`. Do it on an empty timeline, before any clips, or the captions land after the last clip.
+- **21.2.2:** moving, trimming, closing gaps, copying attributes and adding effects by script were tested and work.
 - **More results and traps** (freezes, speed, Smart Reframe, Resolve FX by script): [Which features we have tested](feature-coverage.md).
 - **Stills:** `ExportCurrentFrameAsStill` uses the timeline's output size, and leaves subtitles out of the picture.
 - **MultiText:** `InsertFusionTitleIntoTimeline("MultiText")` works. Its inputs are named `Text1.StyledText`, `Text1.Font`, `Text1.Style` and `Text1.Size`.
