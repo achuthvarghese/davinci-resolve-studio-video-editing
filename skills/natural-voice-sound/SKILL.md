@@ -12,7 +12,8 @@ https://github.com/achuthvarghese/davinci-resolve-studio-video-editing.
 ## 1. The rule
 
 Fix in this order: **voice source, performance, timing, mix, room**. Each step can only polish what the step before gave it.
-EQ, compression and reverb do not repair wrong stress, flat melody or a poor voice model (J).
+EQ, compression, new pauses, room tone and reverb **do not rescue a basic computer voice**. We tried all of them on the Mac's built-in voice; the listener heard no difference and it still sounded computerised (T).
+So if the voice itself sounds like a machine, go straight to section 3 and replace it. Sections 4 and 5 polish a voice that is already good.
 
 Choose the source by what the video needs:
 
@@ -20,7 +21,7 @@ Choose the source by what the video needs:
 |---|---|---|
 | The person's own recording | Best | Default for travel, opinion and personal stories, and for Malayalam or mixed speech |
 | Own performance, converted to another voice (speech-to-speech) | Keeps real timing and emotion (D) | They want a different voice but can act the lines |
-| Modern neural text-to-speech | Good on short, well-written lines | No one can record |
+| Modern neural text-to-speech | Varies widely by model, so choose with a blind listening ranking and your own script | No one can record |
 | A computer's basic built-in voice | Poor | Timing drafts only. Never the final |
 
 **Ask before** downloading a voice model, opening a paid service or cloning a voice. Say what it is, its size or price, and its licence.
@@ -57,6 +58,12 @@ Listen once with eyes closed, then run the checker on the voice **alone**, witho
 - Spell out numbers, units, abbreviations and place names. Check Malayalam and other Indian names by ear.
 - Generate a paragraph at a time where possible, so lines connect. Make three takes of important lines and choose by ear.
 - Speed: about 150 to 170 words a minute suits narration (J); BBC bulletins were measured near 168 (D). Slow a key line instead of the whole script. Slowing everything made speech less natural in one study (D).
+
+### Choose the model before the settings
+
+Blind votes on Artificial Analysis, read 28 December 2026 (D; higher is more natural, and the list changes often):
+Eleven v4 1342, Eleven v3 1199, Kokoro 1060, Chatterbox 1021, Qwen3-TTS 929. Resolve's Speech Generator was not seen in that list.
+The free models that run on a Mac are well behind the best online ones. Test **two of your real lines** in each candidate, and let the person choose by ear before making the rest.
 
 ### Settings by tool
 
