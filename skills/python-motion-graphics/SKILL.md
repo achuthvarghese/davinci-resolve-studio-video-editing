@@ -101,7 +101,7 @@ Teach these only as far as the video needs. Changing one number and rendering ag
 3. Draw curves at twice the size and shrink them; use round joints.
 4. Transparent output is **ProRes 4444**. H.264 and ProRes 422 lose transparency:
    `-c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le -alpha_bits 16 -vendor apl0`
-5. In Resolve, place it on a track above the footage. If the background is black, check Clip Attributes > Alpha mode. These files use Straight alpha;
+5. In Resolve, place it on a track above the footage. Tested: it needs no setting changes. If the background is black, check Clip Attributes > Alpha mode. These files use Straight alpha;
    if edges still look dark, try Premultiplied.
 6. **Malayalam and Hindi**: Pillow needs Raqm. Check once with `features.check("raqm")`. Without it the letters are wrong. Animate whole words, never letters.
 7. For motion that must stay editable inside Resolve, build it in Fusion instead.
@@ -128,7 +128,8 @@ Teach these only as far as the video needs. Changing one number and rendering ag
 - In a Linux container with Python 3.9.25 and matching packages: `moving_text.py` in four looks including Malayalam, all nine examples, and transparency.
   Text took about 0.4-1 second per second of video; zoom-through and 3D-looking text about 3.
 - On this Mac, 27 December 2026: `moving_text.py` (one English still) and `route_map.py` (one still) ran and looked right.
-  **Raqm is missing there**, so do not use Python for Malayalam or Hindi text on this Mac until that is fixed.
-- **Not yet tested**: full renders with `motion/` and `video-toolkit/` on this Mac, cut detection on this Mac, and import into Resolve.
+  **Raqm is missing there**, so do not use Python for Malayalam or Hindi text on this Mac until that is fixed. Still titles can be typed in Resolve's Text+.
+- In Resolve 21.1.1, 27 December 2026: a `moving_text.py` overlay (ProRes 4444, rendered on Linux) imported as Straight alpha by itself, with clean edges, blur and shadow over white, brown and near-black.
+- **Not yet tested**: full renders with `motion/` and `video-toolkit/` on this Mac, and cut detection on this Mac.
 
 Details and sources: `research/12-python-and-tools/python-and-resolve.md` on the `research` branch of this repository.

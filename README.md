@@ -83,7 +83,8 @@ Try one, from the repository folder:
 - Written for DaVinci Resolve Studio 21.1.1 on macOS, in December 2026. Menus and scripting change between versions.
 - The guidance comes from published sources and measured reference videos. **It has not been tried on real footage yet**, and most Resolve steps have not been tried in the app.
 - On a Mac, `python/route_title.py` ran in full, and `moving_text.py` and `route_map.py` made one test still each. The other tools ran in Linux only.
-- Malayalam and Hindi text needs Pillow with Raqm. Check with `features.check("raqm")`; it was missing on the Mac tested.
+- Malayalam and Hindi text needs Pillow with Raqm. Check with `features.check("raqm")`; it was missing on the Mac tested. Resolve's own Text+ joined still Malayalam and Hindi text correctly.
+- A transparent overlay from `moving_text.py` imported into Resolve 21.1.1 with clean edges and no setting changes.
 - Each skill marks what is documented, tested or judgement.
 
 ## Credits
