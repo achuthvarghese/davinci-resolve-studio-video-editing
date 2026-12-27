@@ -89,6 +89,7 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 | Page | What is in it |
 |---|---|
 | [Sound and music](09-sound/sound-and-music.md) | Speech, music, effects and rights. |
+| [Voice and AI speech](09-sound/voice-and-ai-speech.md) | Why a voice sounds human or artificial: expression, synthesis and mixing words, and voices to try. |
 | [Loudness](09-sound/loudness.md) | Levels while mixing and for export. |
 | [Sound in Resolve](09-sound/sound-in-resolve.md) | The Fairlight page, recording, tools and two beginner mixes. |
 

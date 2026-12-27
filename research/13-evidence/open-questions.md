@@ -211,3 +211,7 @@ Test the key recipes in Resolve 21.1.1 on real clips: sideways wide video, strip
 - Install or find a safe way to add Raqm on the Mac.
 - Confirm the Resolve names marked [U] in file 04.
 - Test the mixed media recipes on real footage.
+
+## Still open: voice and AI speech
+
+Listed in [voice and AI speech](../09-sound/voice-and-ai-speech.md#still-open).

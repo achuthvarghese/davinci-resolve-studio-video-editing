@@ -32,6 +32,7 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Colour management | CST, DaVinci Wide Gamut, Intermediate, Rec.709, Rec.2020, HLG, PQ, HDR, SDR, Apple Log, D-Log M, ACES, tone mapping, QuickTime gamma | `research/08-colour/3-colour-management.md` |
 | Palettes and looks | teal and orange, muted, pastel, film look, golden hour, food, thumbnails, LUT | `research/08-colour/4-palettes-and-looks.md` |
 | Sound | dialogue, Voice Isolation, Dialogue Leveler, ducking, LUFS, true peak, loudness, music rights, beat detection | `research/09-sound/` |
+| Voice and AI speech | robotic voice, narration, voice-over, prosody, inflection, intonation, cadence, timbre, formants, paralinguistics, vocal fry, creaky voice, phonemes, sibilance, breath, pauses, TTS, speech-to-speech, Voice Convert, Speech Generator, voice cloning, zero-shot, stability, style exaggeration, similarity boost, SSML, vocoder, artifacts, room tone, EQ, compression, dynamic range, de-essing, reverb, noise gate, sample rate, bit depth | `research/09-sound/voice-and-ai-speech.md`, `skills/natural-voice-sound` |
 | Export | H.264, HEVC, AV1, ProRes, bitrate, YouTube, Shorts, Reels, TikTok, archive | `research/11-export-and-checks/export.md`, `skills/video-formats-delivery` |
 | Depth and masks | Depth Map, Magic Mask, text behind person, background blur, Relight, Cinematic Haze, CineFocus | `research/06-effects-and-depth/effects-masks-and-depth.md`, `skills/shorts-color-depth-grading` |
 | Realism in 3D | procedural noise, normal mapping, roughness, ambient occlusion, subsurface scattering, Fresnel, caustics, fog, bloom, Blender | `research/05-animation/3d-and-realism.md` |
@@ -50,6 +51,7 @@ These are the texts Claude uses to decide when to load each skill.
 | Skill | Description |
 |---|---|
 | `clip-style-library` | Pick and apply an editing style that suits the footage for Shorts, Reels, clips and YouTube videos, including hooks, clipping, Vox-style explainers, mixed media and animation. Use before any non-travel edit or when adding a style. |
+| `natural-voice-sound` | Make narration sound human instead of AI-generated. Use for any text-to-speech, cloned, converted or recorded voice-over, a voice that sounds robotic, flat, harsh or pasted on, or synthetic music and effects. |
 | `python-motion-graphics` | Make animated overlays and analyse footage with Python for DaVinci Resolve. Use for moving text, maps, counters, lists, paper stickers, maths-based motion, cut detection, render checks or batch video jobs. |
 | `reference-style-study` | Study reference videos (Instagram/TikTok/Shorts downloads) and turn them into a measured style spec — typography, motion, colour, grade, depth tricks, pacing and loudness — for the Shorts clipper to reproduce with original assets. |
 | `resolve-edit-automation` | Edit in DaVinci Resolve Studio on a Mac, by hand or through Claude's Resolve connection. Use for importing, trimming, transitions, speed, titles, Fusion nodes, audio, depth effects, first cuts and explaining any Resolve page. |
@@ -212,6 +214,10 @@ Decide and plan · Speech · Music · Effects and silence · Rights
 **[09-sound/sound-in-resolve.md](09-sound/sound-in-resolve.md)**: Sound in Resolve
 
 Fairlight page: sound · The six words you need · Clip effects and track effects · Recording a voice-over · The tools, one by one · Automation · Briefly: ADR, foley, sound library · Resolve tools · Two beginner mixes · A. Speech video (talking, tutorial, narration) · B. Music-led video (travel montage, promo)
+
+**[09-sound/voice-and-ai-speech.md](09-sound/voice-and-ai-speech.md)**: Voice and AI speech
+
+What was wrong in the test video · Speech and vocal expression · AI voice and synthesis · Mixing and post-production · Music and effects that sound artificial · Which voice to try · Consent, labels and licence · Can listeners tell? · Still open · Sources
 
 **[10-resolve/fusion.md](10-resolve/fusion.md)**: Fusion
 
