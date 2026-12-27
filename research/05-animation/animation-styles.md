@@ -66,12 +66,14 @@ One reel shows the same person walking in ten styles. The layout and timing are 
 | 9 | Storybook | Fine brown lines, pale watercolour | Folk tales, memories, gentle travel |
 | 10 | Toy bricks | Studded floor, blocky person, bright primary colours | Playful building or process ideas |
 
-### Recipe: same action, changing style [craft; not rendered yet]
+### Recipe: same action, changing style [craft; rendered 28 December 2026 with a drawn walker in five simple styles]
 1. Make one short looping action from a fixed side view.
 2. Make every style from that same movement and framing.
 3. Line up head, feet and stride. Cut at the same point in the step.
 4. Hold each style about 1.2 s; wipe in 3-4 frames; bring in the name with it.
 5. End with a grid of the best results.
+
+**Tested timing:** at 24 fps, a walk loop of 24 frames and a change every 24 frames puts every cut on the same point of the step without lining anything up by hand. That is 1 s a style. For 1.2 s, make the loop 29 frames.
 
 It also works for places, seasons, colour grades, or then and now. For real footage, repeat the same framing and match the action.
 

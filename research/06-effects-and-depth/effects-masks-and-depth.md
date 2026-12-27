@@ -178,7 +178,7 @@ MediaIn2 (new screen) ►(Corner Pin 1) PlanarTracker1
 
 **6b. Label that follows an object**
 
-[built from documented tools, untested]
+[built from documented tools, untested. A script could add the Tracker but could not start the tracking on 28 December 2026, so 6a and 6b need a person]
 
 ```
 MediaIn1 ─► Tracker1                (side branch, supplies movement only)
@@ -192,7 +192,7 @@ Track a clear detail. Right-click **Merge1 Center > Connect To > Tracker1: Offse
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[built from documented tools, untested]
+[tested: 28 December 2026, Resolve 21.2.2, generated clips. Values work as written]
 
 A **picture-in-picture** is a small video over a larger one.
 
@@ -205,7 +205,7 @@ MediaIn2 (small) ─► Transform1 ─► Shadow1 ─►(G) Merge1
 1. Stack both clips on the timeline and make a **Fusion clip**, so both have the same size.
 2. Rectangle1 on MediaIn2: Width 1, Height 1, Corner Radius 0.08.
 3. Transform1: Size 0.30, Center 0.81, 0.80. Edges **Canvas**.
-4. Shadow1 **after** Transform1, so there is empty space for it: Softness 0.02, dark colour, alpha 0.5, offset slightly down and right.
+4. Shadow1 **after** Transform1, so there is empty space for it: Softness 0.02, dark colour, alpha 0.5, Shadow Offset 0.51, 0.48 (down and right; 0.5, 0.5 is no offset).
 5. Entrance: Transform1 Size 0 to 0.30 over 10 frames, smoothed.
 
 For a plain box, the Edit page is quicker: V2, Zoom 0.30, change Position.

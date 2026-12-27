@@ -27,6 +27,25 @@ except the trims, which used Resolve's own Trim menu. Picture results were check
 
 **After an update:** the old Claude connection kept saying it was version 21.1.1 and that Resolve had opened when it had not. Restart Claude so that the new connection program is used.
 
+## Third round: tools that were still untried
+
+28 December 2026, 21.2.2, generated clips, no downloads.
+
+| Feature | State | Note |
+|---|---|---|
+| Motion Deblur | Worked | `MediaPoolItem.RemoveMotionBlur`. A blurred pan became clearly sharper, with slightly wobbly edges. It makes a new file in Resolve's project folder. 45 HD frames took between 1 and 2 minutes, and Resolve did not answer meanwhile |
+| Blemish Removal | Partly | Runs. It faded one of five drawn spots at its default setting. Needs a real face, and its settings are by hand |
+| Multicam SmartSwitch | Partly | Ran for up to 17 seconds, chose the wide angle and made no cuts. The people were drawings, so it needs real faces |
+| Slip, slide, ripple trim, blade | Worked | From the Trim and Timeline menus. Read back, exact to the frame |
+| Photo page: album, square crop, black and white look, zoom, flip, rating, auto colour, copy a grade | Worked | All by script (`CreatePhotoAlbumFromPhotos`, `SetProperties`) |
+| Photo export: JPEG, HEIC, TIFF | Worked | `RenderPhotosWithQuickExport` |
+| IntelliScript, Music Remixer | By hand | No script call or menu item found |
+| Cut page's own buttons (Smart Insert, Close Up, Source Overwrite, Sync Bin) | By hand | Not in the menus or the script calls |
+| Fusion recipes 1, 2, 3, 4, 5, 7 and 8 | Worked | Corrections are in each recipe. Parts not tried are named there |
+| Fusion recipe 6 (tracking) | By hand | A script could not start the tracker |
+| Fusion transitions by script | Worked | `AddTransition` with category `fusion`; the nodes inside can then be edited |
+| Red silhouette over footage; one walk in five styles | Worked | Graphics made in Python, joined and exported in Resolve at 24 fps |
+
 ## Media, Cut, Edit
 
 | Feature | State | Note |
@@ -36,7 +55,7 @@ except the trims, which used Resolve's own Trim menu. Picture results were check
 | Sound sync by waveform | Worked | Found a 2 second offset exactly |
 | Multicam clip | Partly | Created and placed. Angle switching not tried |
 | Roll trim | Worked | Trim menu: Select Nearest Edit To > Roll, move the playhead, Extend Edit |
-| Ripple, slip, slide, blade | Not tried | |
+| Ripple, slip, slide, blade | Worked | See the third round |
 | Transitions: Cross, Additive and Dip To Color Dissolve, Smooth Cut, Push, Slide | Worked | Center Wipe was placed, but its still was inconclusive |
 | Size, position, rotation, crop, flip, opacity, blend mode, lens correction, 3D tilt | Worked | Multiply was tried over an empty track only |
 | Constant speed, reverse, freeze | Worked | |
@@ -50,7 +69,7 @@ except the trims, which used Resolve's own Trim menu. Picture results were check
 | Stabilise | Partly | Ran. The test clip had no shake, so nothing to judge |
 | Smart Reframe | Worked | Only after setting Scaling to Fill; before that it reported success and changed nothing |
 | Super Scale | Partly | Setting accepted, picture not judged |
-| Cut page tools, Photo page tools | By hand | Only opened. Photo needs real photos |
+| Cut page tools | By hand | Only opened. The Photo page is in the third round |
 | Exchange files: EDL, FCPXML, FCP 7 XML, OTIO, AAF, DRT, CSV | Partly | All exported. OTIO imported back; the FCPXML import did not finish |
 
 ## Fusion
@@ -109,7 +128,7 @@ Resolve 21.2.2 lists six optional AI packages (`Resolve.GetExtrasPackages()`). N
 | AI IntelliSearch, Faster | 1.1 GB |
 | AI Voice Training, for Voice Convert | 0.3 GB |
 
-Not on that list and still not tried: Motion Deblur, Blemish Removal, IntelliScript, Multicam SmartSwitch, Music Remixer.
+Motion Deblur, Blemish Removal and Multicam SmartSwitch ran without a download. IntelliScript and Music Remixer are by hand, not tried.
 
 ## Not planned unless asked
 
@@ -125,6 +144,10 @@ VR and immersive video, remote grading, shared projects, camera tethering, hardw
 | Atmos, HDR10+, stereo 3D | Not planned: little or nothing reaches a Reels or YouTube viewer on a phone | [What survives upload](../11-export-and-checks/platform-rules.md#hdr-surround-and-3d-what-survives-upload) |
 
 ## Traps found
+
+- **Locked composition:** nodes built between `comp.Lock()` and `comp.Unlock()` read back correctly but changed nothing in the picture. Build unlocked.
+- **Loader node:** adding one unlocked opens a file window, and Resolve stops answering until it is cancelled. Lock only while adding the Loader and setting its file, then unlock.
+- **Numbered photos:** `photo_0.jpg`, `photo_1.jpg` and so on are read as one moving clip, both on import and in a Loader. Import them one at a time, and give a Loader a name without a number.
 
 - **Freeze:** changing a timeline's size after Fusion had been used locked Resolve, twice. Make and size vertical timelines first, straight after opening Resolve. Duplicating one that is already vertical was safe.
 - **SRT:** on a timeline that already had clips, captions were added after the last clip and `recordFrame` was ignored. Resolve then closed by itself when they were deleted and added again

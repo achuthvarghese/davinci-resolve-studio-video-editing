@@ -180,7 +180,7 @@ Color page: new node > key the sky > drag **Sky Replacement** (Resolve FX Styliz
 
 **7a. Zoom**
 
-[from source: M `fusion-nodes/modifiers/anim-curves-and-bezier-spline.md`, for the method. My values are untested.]
+[from source: M `fusion-nodes/modifiers/anim-curves-and-bezier-spline.md`, for the method. Values tested: 28 December 2026, Resolve 21.2.2, generated clips. The sizes come out exactly as in the table.]
 
 ```
 MediaIn1 ─► Transform1 ─► Dissolve (existing) ─► MediaOut1
@@ -197,13 +197,14 @@ MediaIn2 ─► Transform2 ─► Dissolve (existing)
 | Transform2 | 0.5 | 0.5 | 0.5 to 1 |
 
 4. Use matching ease In and Out, so that speed peaks in the middle.
-5. Both Transforms: Edges **Mirror**. Settings > Motion Blur on, Quality 6, Shutter Angle 180.
+5. On the existing dissolve's own Anim Curves, set **Scale 5, Offset −2**. The pictures then mix for about 2 frames in the middle. Left alone, they show through each other for all 12.
+6. Both Transforms: Edges **Mirror**. Settings > Motion Blur on, Quality 6, Shutter Angle 180.
 
 **7b. Whip (slide with blur)**
 
-[built from documented tools, untested]
+[tested: 28 December 2026, Resolve 21.2.2, generated clips. The movement is right, but the Edges setting is corrected below]
 
-Replace the dissolve with a Merge: Transform1 to orange, Transform2 to green. On each Center: Modify With > **XY Path**, then put Anim Curves on **X**. Transform1: Offset 0.5, Scale −1. Transform2: Offset 1.5, Scale −1. Edges **Canvas** on both. Motion Blur Quality 10, Shutter Angle 270.
+Replace the dissolve with a Merge: Transform1 to orange, Transform2 to green. On each Center: Modify With > **XY Path**, then put Anim Curves on **X**. Transform1: Offset 0.5, Scale −1. Transform2: Offset 1.5, Scale −1. Edges **Mirror** on Transform1 and **Canvas** on Transform2. With Canvas on both, motion blur leaves a dark stripe at the join. Motion Blur Quality 10, Shutter Angle 270.
 
 **Check:** both pictures travel the same way. Step through frame by frame for gaps. Add a soft whoosh. Save as a transition template.
 

@@ -33,7 +33,9 @@ Inspector > **Dynamic Zoom**, or Zoom 1.00 > 1.08 with Ease In and Out. Fine for
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[built from documented tools, untested]
+[tested: 28 December 2026, Resolve 21.2.2, generated clips, with a ready-made cut-out and clean background, so steps 1 and 2 were not tried. The scale formula is right]
+
+**Tested numbers:** with Camera3D left as it comes, a 16:9 photo fills the frame at **D = 1.66**. The far plane's scale is then 1.30, or **1.37** with 5% extra. Camera X −0.03 to 0.03 showed no empty edges.
 
 **Parallax** means near things move more than far things. It makes a still photo feel deep.
 
@@ -57,7 +59,7 @@ Camera3D1 ───────────────────────�
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[from source: https://readray.ai/en/notes/map-animation-20260119/davinci-resolve-animated-travel-map] This is an automatic summary of a video made for 18.5. The Write On control is confirmed in M `fusion/paint/`.
+[from source: https://readray.ai/en/notes/map-animation-20260119/davinci-resolve-animated-travel-map] This is an automatic summary of a video made for 18.5. The Write On control is confirmed in M `fusion/paint/`. [tested: 28 December 2026, Resolve 21.2.2, generated clips: line, size 0.006, dots at spacing 2, End 0 to 1 and the slow push all work. The moving dot and labels were not tried. A new stroke starts at size 0.02 and full softness, so change both]
 
 ```
 MediaIn1 (map) ─► Paint1 ─► Transform1 ─► MediaOut1

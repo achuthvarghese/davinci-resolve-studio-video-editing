@@ -80,11 +80,12 @@ These sit beside R2 to R4. The timing of the reel itself is in [reference videos
 | Scribble outline | Loose crayon line around a real person, redrawn on each held picture; cream-yellow changes to pink-red. | Outline from the person mask, roughened; new variation every second frame. See R4. |
 | Torn paper window | Grey paper frame (about #999088) with a hole that changes shape on each held picture; white flame-like lines around the person. | Three or four scanned torn-paper mattes, alternated every second frame; flame lines drawn or made from the mask edge. |
 
-**Recipe [craft; not rendered yet]**
+**Recipe [craft; red silhouette rendered in Python and laid over a clip in Resolve, 24 fps, drawn person, 28 December 2026]**
 1. Pick a 1-2 s shot with one clear person and a clean outline.
 2. Keep the original on V1. Make the person mask and check hair, hands and straps.
 3. Choose **one** look from the table and three or four colours for the whole video.
-4. Put the treated layer at 12 pictures a second in a 24 fps timeline (every second frame). In a 25 or 30 fps timeline, still hold each picture for two frames.
+4. Put the treated layer at 12 pictures a second in a 24 fps timeline (every second frame). In a 25 or 30 fps timeline, still hold each picture for two frames. **Hold the footage under it for the same two frames during the burst.** With the footage left smooth, the real arm and leg slid out from under the silhouette on every second frame.
+   Dry-brush gaps show the person's own clothes, not the street, unless there is a clean background behind.
 5. Change edge, texture and torn shape only when the picture changes, never in between.
 6. Keep titles and slow camera moves smooth.
 7. Show a little of the real clip first, or beside it, so the change is understood.

@@ -145,6 +145,8 @@ Mac folder: `~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fus
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`, section 7. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
+The recipes now sit with their topics: [1 lower third, 2 text behind a person, 3 blurred text](../04-text/text-animations.md#recipe-1-animated-lower-third), [4 parallax, 5 map route](../05-animation/maps-and-moving-photos.md#recipe-4-picture-parallax-from-a-photo), [6 tracking, 8 picture-in-picture](../06-effects-and-depth/effects-masks-and-depth.md#recipe-6-screen-replacement-and-tracked-label), [7 zoom and whip](../03-cuts-and-transitions/transitions.md#recipe-7-zoom-and-whip-transition). All but 6 were tested on 28 December 2026.
+
 Assume a 1920x1080, 30 fps timeline. **(O)** orange, **(G)** green, **(B)** blue input. Numbers are [start] unless a source is named.
 
 ## Build paths in Resolve

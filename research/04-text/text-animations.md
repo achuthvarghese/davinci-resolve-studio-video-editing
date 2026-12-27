@@ -221,7 +221,7 @@ Edit-page alternatives with no Fusion comp: MultiText, animated subtitle templat
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[built from documented tools, untested]
+[tested: 28 December 2026, Resolve 21.2.2, generated clips. The start values work as written]
 
 A **lower third** is a name or place strip low in the picture.
 
@@ -233,9 +233,9 @@ MediaIn1 ───────────────────────�
 
 1. Background1: bar colour. Rectangle1: Height 0.09, Corner Radius 0.2.
 2. Frame 0: Rectangle1 **Width 0**. Frame 15: **Width 0.34**. Smooth in Spline.
-3. The rectangle grows from its middle. To grow from the left, give its Center this expression: `Point(0.06 + Rectangle1.Width/2, 0.16)`.
+3. The rectangle grows from its middle. To grow from the left, give its Center this expression: `Point(0.06 + Width/2, 0.16)` (tested; inside the rectangle its own name is not needed).
 4. Text1: size 0.045, positioned over the bar. In **Merge1**, Blend 0 at frame 8, 1 at frame 18.
-5. Exit: repeat the values in reverse over the last 15 frames.
+5. Exit: text Blend 1 to 0 from frame end − 18 to end − 8, then bar Width 0.34 to 0 from end − 15 to end. The text is gone before the bar.
 
 **Check:** the text is never on screen without its bar. For a template, add Keyframe Stretcher to both animated values.
 
@@ -243,7 +243,7 @@ MediaIn1 ───────────────────────�
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[from source: https://davinciresolveclub.com/davinci-resolve-text-behind-person.md]
+[from source: https://davinciresolveclub.com/davinci-resolve-text-behind-person.md] [node layout tested: 28 December 2026, Resolve 21.2.2, generated clips, with a ready-made cut-out in place of MagicMask1. Magic Mask itself needs a click on a real person]
 
 The person is placed on top of the text a second time.
 
@@ -257,7 +257,7 @@ MediaIn1 ─► MagicMask1 ─►(B)──┘
 1. Build Merge1 first: the text covers the person.
 2. Draw a second pipe from MediaIn1 to Merge2 green.
 3. MagicMask1: click the person, track both directions, connect to Merge2 **blue**.
-4. Text1: large and bold, 1 or 2 short words, size 0.25 [start].
+4. Text1: large and bold, 1 or 2 short words, size 0.25 [start]. At that size a five-letter word fills a little under half the width; use 0.35 to 0.45 for one that fills the frame [judgement].
 
 Without Magic Mask, use an animated Polygon. **Check:** play at full size and watch hair and hands. Keep enough letters visible to read the word.
 
@@ -265,7 +265,7 @@ Without Magic Mask, use an animated Polygon. **Check:** play at full size and wa
 
 *From `editing-craft/guide-resolve-1-media-cut-edit-fusion.md`. [Sources and marks](../13-evidence/sources-and-labels.md#editing-craftguide-resolve-1-media-cut-edit-fusionmd)*
 
-[built from documented tools, untested]
+[tested: 28 December 2026, Resolve 21.2.2, generated clips, the table only. At frame 8 the word is still a soft smear, and it is sharp at 12. The drift and letter-by-letter parts are untested]
 
 ```
 MediaIn1 ───────────────►(O) Merge1 ─► MediaOut1
