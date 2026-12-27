@@ -66,6 +66,34 @@ A Procreate tutorial uses a short clip, 12 fps, onion skin under 40%, low-jitter
 5. Composite over full-rate footage. For fast limbs, step the footage too during that short burst or the outline will slide off.
 6. Automatic version: outline from a person mask, simplified and roughened. Looks more regular than hand work.
 
+### Looks from the mixed media reel
+
+*From `animation-reels.md`, 27 December 2026. [Sources and marks](../13-evidence/sources-and-labels.md#animation-reels)*
+
+These sit beside R2 to R4. The timing of the reel itself is in [reference videos](../02-styles/reference-videos.md).
+
+| Look | What is seen | How to make it [craft] |
+|---|---|---|
+| Red silhouette | Person filled with flat dark red (about #7c1218), rough off-white edge, dry-brush gaps at the bottom, over real street video. It wipes on from left to right, piece by piece. | Person mask in Resolve (Magic Mask); fill red; expanded rough copy in off-white behind; dry-brush matte at the bottom; animated wipe mask. |
+| Real person, painted world | Person stays real with a white torn edge; street becomes flat colour blocks without signs or windows. | Mask and border as above. The background needs hand-painted frames or an AI restyle; a blur or posterise filter only approximates it. |
+| Oil-paint landscape | White edge arrives on the person first; paint then spreads from foreground to sky over about 1 s. | Make one painted version, then reveal it with a rough brush matte in depth order. A nearly still camera is easiest. |
+| Scribble outline | Loose crayon line around a real person, redrawn on each held picture; cream-yellow changes to pink-red. | Outline from the person mask, roughened; new variation every second frame. See R4. |
+| Torn paper window | Grey paper frame (about #999088) with a hole that changes shape on each held picture; white flame-like lines around the person. | Three or four scanned torn-paper mattes, alternated every second frame; flame lines drawn or made from the mask edge. |
+
+**Recipe [craft; not rendered yet]**
+1. Pick a 1-2 s shot with one clear person and a clean outline.
+2. Keep the original on V1. Make the person mask and check hair, hands and straps.
+3. Choose **one** look from the table and three or four colours for the whole video.
+4. Put the treated layer at 12 pictures a second in a 24 fps timeline (every second frame). In a 25 or 30 fps timeline, still hold each picture for two frames.
+5. Change edge, texture and torn shape only when the picture changes, never in between.
+6. Keep titles and slow camera moves smooth.
+7. Show a little of the real clip first, or beside it, so the change is understood.
+8. Watch once at normal speed: face readable, border not crawling, no flicker that is tiring.
+
+**Without AI:** silhouette, white edge, scribble outline and torn window. **Needs painting or AI:** the painted street and landscape. The caption credits invideo's AI agent for the frames [claim]. Check platform rules before posting realistic AI-altered footage.
+
+**Good for:** openings, travel moments, dance, fashion, a change of time or mood. **Avoid for:** shots the viewer must study, crowds, or the whole length of a long video. [craft]
+
 ### R5. Photo scrapbook (D2) [craft; good for travel]
 1. 5-12 photos with one story order. Add real tickets, map, handwritten place and date. Hide booking codes, addresses and faces that should not be public.
 2. Scan or shoot them on real paper, or place on a paper scan with border, tape and shadow.

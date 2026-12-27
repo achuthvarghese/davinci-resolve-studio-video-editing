@@ -485,3 +485,11 @@ The introduction and sources of this set stayed with its text.
 ## forest-drive-demo/forest-drive.md
 
 The introduction and sources of this set stayed with its text.
+
+## animation-reels
+
+**Original title:** Two animation reels, studied 27 December 2026
+
+Labels: **[measured]** by script on the file; **[seen]** in still frames; **[craft]** our advice, not yet rendered; **[claim]** said by the maker. Neither soundtrack was listened to. Copy the principles, not the creators' footage, characters, handles or layouts. Do not commit the videos or stills from them.
+
+Reels: instagram.com/reel/Ddbz2ZYIOnb (its caption says an AI video tool, invideo, rebuilt a normal clip at 12 pictures a second with paper textures, rough cut-outs and oil paint) and instagram.com/reel/DgKRNgPSUid.

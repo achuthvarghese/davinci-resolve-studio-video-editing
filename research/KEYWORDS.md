@@ -39,7 +39,7 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Viewer safety | flashing, three flashes a second, red strobe, motion sickness | `research/11-export-and-checks/viewer-safety.md` |
 | Rights and platform rules | copyright, music licence, reused content, AI labels, Content ID | `research/11-export-and-checks/platform-rules.md`, `research/09-sound/sound-and-music.md` |
 | Named effects | cut-out subject, guidelines, crosshairs, macro push in, pixel block dissolve, hard smash, detailed crops, curved path, letters popping, black to white, glyph mosaic, ASCII art, image in a box, cube | `research/06-effects-and-depth/effects-breakdown.md` |
-| Looks drawn in code | papercraft, paper cutout puppet, cardboard diorama, sketchnote, stick figure, woodcut, silent film, shadow puppetry, Tholpavakoothu, clay, pixel art, low poly, counter | `research/05-animation/animation-styles.md` |
+| Looks drawn in code | papercraft, storybook watercolour, toy bricks, cartoon, anime, red silhouette, torn paper window, paper cutout puppet, cardboard diorama, sketchnote, stick figure, woodcut, silent film, shadow puppetry, Tholpavakoothu, clay, pixel art, low poly, counter | `research/05-animation/animation-styles.md` |
 | Outside tools | ffmpeg-skill, HyperFrames, Lemo-Opuscar, rea-video, AutoClip, video-use, Remotion, OpenMontage, OpenMotion | `research/12-python-and-tools/repositories.md` |
 | Fact-check | claims checked again, corrections, myths | `research/13-evidence/` |
 
@@ -99,7 +99,7 @@ Style taxonomy (24) · A. Speech-led · B. Story and explanation · C. Energy an
 
 **[02-styles/reference-videos.md](02-styles/reference-videos.md)**: Reference videos studied
 
-Travel reels, measured · What they have in common · Himachal trek (C-PDt3hJXKg) · Slovenia & Austria (DNypS7j2NkJ) · Mountain road trip with song words (DaJbEJmjRIP) · The colours of India (DE2qJXSgR47) · Milan (Db-2JcWsGb3) · A week in Kathmandu (DWlsxM0AUe7) · Waterfall jumps (probably DOQa0rhje1a) · How to make them in Resolve · Animation reels · Reference reels: content UNKNOWN · Pelican on a bicycle (27 s): made with code, but not Python alone · Boy cycling through Giza (10 s): probably AI video · Full list · All references studied · Travel reels · Clip styles · Colour · Python, 3D and animation · GitHub repositories
+Travel reels, measured · What they have in common · Himachal trek (C-PDt3hJXKg) · Slovenia & Austria (DNypS7j2NkJ) · Mountain road trip with song words (DaJbEJmjRIP) · The colours of India (DE2qJXSgR47) · Milan (Db-2JcWsGb3) · A week in Kathmandu (DWlsxM0AUe7) · Waterfall jumps (probably DOQa0rhje1a) · How to make them in Resolve · Animation reels · Mixed media animation (Ddbz2ZYIOnb) · Ten animation styles (DgKRNgPSUid) · Pelican on a bicycle (27 s): made with code, but not Python alone · Boy cycling through Giza (10 s): probably AI video · Full list · All references studied · Travel reels · Clip styles · Colour · Python, 3D and animation · GitHub repositories
 
 **[02-styles/styles-by-kind-of-video.md](02-styles/styles-by-kind-of-video.md)**: Styles by kind of video
 
@@ -147,7 +147,7 @@ Eleven words that make 3D look real · D materials · D in Fusion · Sunset fore
 
 **[05-animation/animation-styles.md](05-animation/animation-styles.md)**: Animation styles
 
-The full list · The short version [craft unless linked] · Map of animation styles · How to choose [craft] · Overused or tiring · Claude animation styles
+The full list · Ten styles from one walk · The short version [craft unless linked] · Map of animation styles · How to choose [craft] · Overused or tiring · Claude animation styles
 
 **[05-animation/maps-and-moving-photos.md](05-animation/maps-and-moving-photos.md)**: Maps and moving photos
 
@@ -155,7 +155,7 @@ D photo moves and maps · Layered photo (cleanest) · Depth-map photo (fast) · 
 
 **[05-animation/mixed-media-and-explainers.md](05-animation/mixed-media-and-explainers.md)**: Mixed media, paper looks and image-led explainers
 
-Mixed media in depth · What makers actually report · R1. Real print-and-scan (D3-4) [craft, built from the accounts above] · R2. Printed-frame look, fully digital (D2) [craft] · R3. Cut-out on paper (D3) [craft] · R4. Hand-drawn outlines and doodles over footage (D2-4) · R5. Photo scrapbook (D2) [craft; good for travel] · Textures and licences · Vox-style, image-led explainer · Makers' own accounts · Working method [craft]
+Mixed media in depth · What makers actually report · R1. Real print-and-scan (D3-4) [craft, built from the accounts above] · R2. Printed-frame look, fully digital (D2) [craft] · R3. Cut-out on paper (D3) [craft] · R4. Hand-drawn outlines and doodles over footage (D2-4) · Looks from the mixed media reel · R5. Photo scrapbook (D2) [craft; good for travel] · Textures and licences · Vox-style, image-led explainer · Makers' own accounts · Working method [craft]
 
 **[05-animation/motion-basics.md](05-animation/motion-basics.md)**: Motion basics
 

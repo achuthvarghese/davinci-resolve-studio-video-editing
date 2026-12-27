@@ -205,7 +205,7 @@ Test the key recipes in Resolve 21.1.1 on real clips: sideways wide video, strip
 
 *From `clips-and-motion/README.md`. [Sources and marks](sources-and-labels.md#clips-and-motionreadmemd)*
 
-- Study the two reels: "mixed media animation" (Ddbz2ZYIOnb) and "animation styles" (DgKRNgPSUid). Instagram does not allow automated collection, so they need the video files or screen recordings. The first was opened briefly in the browser before we stopped: its caption says an AI video tool (invideo) rebuilt a normal clip at 12 pictures a second with paper textures, rough cut-outs and oil paint. Its animation was not studied. The second was not opened.
+- The two animation reels (Ddbz2ZYIOnb and DgKRNgPSUid): **studied on 27 December 2026** from files, see [reference videos](../02-styles/reference-videos.md). Still open: their sound was not heard, no recipe from them has been rendered, and how the ten-style reel was made is unknown.
 - Run `motion/` and `video-toolkit/` on the Mac: one still from each works (27 December 2026); full renders still open. Importing a transparent file into Resolve: **done, works**.
 - How Resolve draws Malayalam in Text+: **done, correct**. Still open: how a Malayalam subtitle track looks, and whether automatic subtitles now support Malayalam.
 - Install or find a safe way to add Raqm on the Mac.

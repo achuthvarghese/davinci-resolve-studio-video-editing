@@ -132,13 +132,42 @@ Written from the stills and general Resolve knowledge. **Not tested in Resolve y
 
 ## Animation reels
 
-### Reference reels: content UNKNOWN
+### Mixed media animation (Ddbz2ZYIOnb)
 
-*From `clips-and-motion/06-animation-styles.md`. [Sources and marks](../13-evidence/sources-and-labels.md#clips-and-motion06-animation-stylesmd)*
+*From `animation-reels.md`, 27 December 2026. [Sources and marks](../13-evidence/sources-and-labels.md#animation-reels)*
 
-`Ddbz2ZYIOnb` (sender's label: mixed media animation) and `DgKRNgPSUid` (sender's label: animation styles). Instagram refused automated reading (robots rule); one search per ID found no caption. Nothing below describes or is based on them. To study them: a screen recording or a few screenshots from the person, then the reference-style-study skill.
+**File:** 43.6 s, 960x720, 24 fps, -14.2 LUFS, LRA 3.1. The end card starts near 39.6 s. [measured]
 
----
+**Main lesson:** show the real clip and the treated clip together, use one treatment per shot, and step the treatment while titles stay smooth. [seen, measured]
+
+**Structure [seen]:** result first, 0-2.3 s; before/after panels to 3.6 s; presenter to 4.9 s; two examples to 8.3 s; then presenter mixed with tilted close-ups of the editing screen; three before/after pairs at 27.1-30.5 s; presenter and editor to the end. Treated examples last roughly 0.6-2 s each.
+
+**Timing [measured]:** the treated picture changes about every second frame, so 12 pictures a second in a 24 fps video, with occasional irregular holds. In one before/after pair the original changes on every frame while the paper version is stepped. In the snow shot the background is stepped too.
+
+**Titles [seen; colours measured]**
+- Tight heavy sans in cream (#f7e7d9), with one word in a condensed italic serif, dark red (#891a11) or cream.
+- Words arrive one by one with a very short fade or blur. Large title words pass behind the presenter's head. One phrase follows a curve.
+- Dark red on dark footage is hard to read ("show you"). Use a lighter red there. [craft]
+
+The five looks and the recipe are in [mixed media](../05-animation/mixed-media-and-explainers.md#looks-from-the-mixed-media-reel).
+
+### Ten animation styles (DgKRNgPSUid)
+
+*From `animation-reels.md`, 27 December 2026. [Sources and marks](../13-evidence/sources-and-labels.md#animation-reels)*
+
+**File:** 20.4 s, 720x1280, 30 fps, -13.2 LUFS, LRA 7.1. The end card starts near 16.3 s. [measured]
+
+**Main lesson:** keep the person, action, size and position the same and change only the style. The comparison is then instantly clear. [seen]
+
+**Layout [seen]:** near-black background with drifting dust; title at the top; numbers 1-10 at left; one rounded card at right. Each name appears as its style arrives: current name white with a coral number, earlier names grey. The empty numbers show how much is left.
+
+**Timing [measured]:** changes at about 1.25, 2.45, 3.65, 4.85, 6.03, 7.6, 8.8, 10.8 and 12.0 s; the list ends at 13.1 s. Most styles last about 1.2 s; 3D about 1.6 s and low-poly 2.0 s. Each change is a right-to-left wipe of about 0.1 s with a thin bright line. The name begins to appear just before the wipe. The walk stays closely matched across it. [seen]
+
+**Movement [measured]:** all ten change on every frame at 30 fps. The clay, comic and pixel versions are therefore not stepped and feel less handmade. For our versions try 12 pictures a second for clay and comic, and 8-12 for pixel art. [craft]
+
+**Not proved:** the title calls these Claude styles and says "to go viral". The file does not show how they were made or how they performed. Use generic bricks without a toy maker's logo or figure design.
+
+The ten styles and the recipe are in [animation styles](../05-animation/animation-styles.md#ten-styles-from-one-walk).
 
 ### Pelican on a bicycle (27 s): made with code, but not Python alone
 
@@ -199,8 +228,8 @@ Its slide design could also suit a Short: textured white paper, a photo with a s
 | instagram.com/reel/DhOY5pPzmkU, pelican on a bicycle | [`python-made-reels.md`](reference-videos.md) |
 | instagram.com/reel/DSacr7zk3JN, boy cycling through Giza | [`python-made-reels.md`](reference-videos.md) |
 | instagram.com/reel/DhVKMwOzeMP, realism words | [`realism-words/`](../05-animation/3d-and-realism.md). The caption says twelve words; eleven are known |
-| instagram.com/reel/Ddbz2ZYIOnb, mixed media animation | **Not studied.** Needs a video file. Its caption says an AI tool, invideo, made the look |
-| instagram.com/reel/DgKRNgPSUid, animation styles | **Not studied.** Needs a video file |
+| instagram.com/reel/Ddbz2ZYIOnb, mixed media animation | Studied 27 December 2026, above. Its caption says an AI tool, invideo, made the look |
+| instagram.com/reel/DgKRNgPSUid, animation styles | Studied 27 December 2026, above |
 
 #### GitHub repositories
 kajisho5/ffmpeg-skill, kajisho5/remotion-ffmpeg-skill and remotion-dev/skills: [`skill-repos.md`](../12-python-and-tools/repositories.md)

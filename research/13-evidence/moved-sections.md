@@ -98,7 +98,7 @@ The research was sorted by topic on 27 December 2026. Text inside a section may 
 | Section | Heading | Now in |
 |---|---|---|
 | 0 | The short version [craft unless linked] | [05-animation/animation-styles.md](../05-animation/animation-styles.md#the-short-version-craft-unless-linked) |
-| - | Reference reels: content UNKNOWN | [02-styles/reference-videos.md](../02-styles/reference-videos.md#reference-reels-content-unknown) |
+| - | Reference reels: content UNKNOWN | [02-styles/reference-videos.md](../02-styles/reference-videos.md#animation-reels) |
 | 1 | Motion graphics from zero | [05-animation/motion-basics.md](../05-animation/motion-basics.md#motion-graphics-from-zero) |
 | 2 | Map of animation styles | [05-animation/animation-styles.md](../05-animation/animation-styles.md#map-of-animation-styles) |
 | - | AI animation: disclosure (re-check on the day of upload) | [11-export-and-checks/platform-rules.md](../11-export-and-checks/platform-rules.md#ai-animation-disclosure-re-check-on-the-day-of-upload) |
@@ -529,3 +529,10 @@ The research was sorted by topic on 27 December 2026. Text inside a section may 
 |---|---|---|
 | - | Sunset forest drive: a 3D film made only with code | [05-animation/3d-and-realism.md](../05-animation/3d-and-realism.md#sunset-forest-drive-a-3d-film-made-only-with-code) |
 | - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
+## Changes after the sorting
+
+| Date | Change |
+|---|---|
+| 27 December 2026 | "Reference reels: content UNKNOWN" (from `06-animation-styles.md`) was replaced by two studies in [reference videos](../02-styles/reference-videos.md). The earlier note said Instagram refused automated reading and one search per ID found no caption |
+| 27 December 2026 | The Resolve tests were added to [Malayalam and Hindi text](../04-text/malayalam-hindi-manglish.md), [Python](../12-python-and-tools/python-and-resolve.md) and [scripting](../10-resolve/scripting-and-claude.md) |

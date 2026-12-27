@@ -4,33 +4,37 @@ Every animation style in one place: the general map, then the 17 styles Claude c
 
 ## The full list
 
-Merged on 27 December 2026 from the general map, the 17 styles Claude can draw in code, and the mixed-media recipes. Similar looks share one row. A number such as #9 is the style line to paste in "The 17 styles" below; R numbers are recipes in [mixed media](mixed-media-and-explainers.md). Effort: 1 quick, 5 slow. A pair such as 3 / 5 is the general map's difficulty, then the 17-style list's effort.
+Merged on 27 December 2026 from the general map, the 17 styles Claude can draw in code, the mixed-media recipes and the ten-style reel. Similar looks share one row. A number such as #9 is the style line to paste in "The 17 styles" below; "Ten" means the table "Ten styles from one walk" below; R numbers are recipes in [mixed media](mixed-media-and-explainers.md). Effort: 1 quick, 5 slow. A pair such as 3 / 5 is the general map's difficulty, then the 17-style list's effort.
 
 | Family | Style | Similar names | Good for | Effort | Detail |
 |---|---|---|---|---|---|
-| Drawn | 2D vector, flat | Motion graphics | Systems, ideas without footage | 3 | Map |
+| Drawn | 2D vector, flat | Motion graphics, flat vector | Systems, ideas without footage | 3 | Map, Ten |
 | Drawn | Line drawing | Stick Figure Story, doodle | Personal stories, one route or idea | 2 / 1 | Map, #2 |
 | Drawn | Whiteboard | Whiteboard Explainer | Steps, how something works | 2 / 2 | Map, #8 |
 | Drawn | Sketchnote | Notebook page | Itineraries, packing lists, tips | 1 | #13 |
 | Drawn | Character animation | Keyframed 2D | Situations without footage | 4 | Map |
-| Drawn | Frame by frame | Cel; Limited Animation (TV anime look) | Short accents, one dramatic moment | 5 / 3 | Map, #10 |
+| Drawn | Frame by frame | Cel; anime; Limited Animation (TV anime look) | Short accents, one emotional or dramatic moment | 5 / 3 | Map, #10, Ten |
+| Drawn | Cartoon | Bold outlines, flat bright colours | Comedy, children, quick reactions | - | Ten |
+| Drawn | Storybook watercolour | Fine brown lines, pale paint | Folk tales, memories, gentle travel | - | Ten |
 | Drawn | Rotoscope | Traced footage | Dance, walking, sport | 4 | Map |
 | Paper | Cut-out, collage | Paper Cutout Puppet | People, history, folk tales | 3 / 2 | Map, #3, R3 |
 | Paper | Papercraft | Pop-up book | Trip openers, landmarks | 4 | #17 |
 | Paper | Cardboard Diorama | Shoebox set | Explaining a place or process | 4 | #5 |
-| Paper | Mixed media on live footage | Printed frames, doodles over video | Dance, fashion, travel moments | 3-4 | Map, R1, R2, R4 |
+| Paper | Mixed media on live footage | Printed frames, doodles over video, red silhouette, painted world, torn paper window | Dance, fashion, travel moments | 3-4 | Map, R1, R2, R4, [reel looks](mixed-media-and-explainers.md#looks-from-the-mixed-media-reel) |
 | Paper | Photo scrapbook | Memory book | Travel, family | 2 | Map, R5 |
 | Objects | Stop motion | Stepped motion | Food, products | 3 | Map |
-| Objects | Clay | Claymation, Stop Motion Clay | Very short food or character moment | 5 / 5 | Map, #15 |
+| Objects | Clay | Claymation, Stop Motion Clay | Very short food or character moment | 5 / 5 | Map, #15, Ten |
+| Objects | Toy bricks | Blocky figures, studded floor | Playful building or process ideas | - | Ten |
 | Theatre | Hand Puppet Theatre | - | Comedy, children's stories | 4 | #7 |
 | Theatre | Coloured Shadow Puppetry | Tholpavakoothu, Tholu Bommalata | Indian legends, festivals, temples | 3 | #14 |
 | Photo | 2.5D photo | Parallax | Archive, landscapes, portraits | 3 | Map, [moving photos](maps-and-moving-photos.md) |
 | 3D | Isometric | - | Processes, buildings | 4 | Map |
-| 3D | Low-poly, 3D product | Low Poly Neon 3D | Mechanisms; city nights, music | 4-5 / 3 | Map, #11 |
+| 3D | Low-poly, 3D product | Low Poly Neon 3D, retro low-poly | Mechanisms; city nights, music; game nostalgia, landscapes | 4-5 / 3 | Map, #11, Ten |
+| 3D | Stylised 3D character | 3D animation, soft rounded people | Characters and stories | - | Ten |
 | 3D | Realistic 3D scene | Blender film | Places that cannot be filmed | - | [3D and realism](3d-and-realism.md) |
 | 3D | 3D type | Type tower | 1-4 word titles | 3 | Map, [text animations](../04-text/text-animations.md) |
 | Shape | Liquid, morph | - | Music, drinks, true transformations | 3-4 | Map |
-| Digital | Pixel art | Dark Pixel Grunge | Games, maps, jokes; dark, tense hooks | 3 / 2 | Map, #9, #1 |
+| Digital | Pixel art | Dark Pixel Grunge | Games, maps, jokes; dark, tense hooks | 3 / 2 | Map, #9, #1, Ten |
 | Digital | HD Pixel Sprite 3D | "HD-2D" (trademark, keep out of titles) | Atmospheric place openers | 4 | #4 |
 | Digital | Glitch | - | Tech failure, interruption | 2 | Map |
 | Digital | Interface animation | UI, screen mock-up | Apps, tutorials | 2-3 | Map |
@@ -38,10 +42,40 @@ Merged on 27 December 2026 from the general map, the 17 styles Claude can draw i
 | Information | Kinetic type | Moving text | Strong short lines | 2-3 | Map, [text animations](../04-text/text-animations.md) |
 | Information | Counter | Minimal Counter Story | Distance, height, cost, time | 1 | #6 |
 | Information | Data, map | Route map | Routes, comparisons | 3-4 | Map, [maps](maps-and-moving-photos.md) |
-| Print | Comic, halftone | Pop art | Action, humour | 3 | Map |
+| Print | Comic, halftone | Pop art, comic book | Action, humour | 3 | Map, Ten |
 | Print | Two-ink print | Risograph, Woodcut Print | Posters, history, temples, titles | 2-3 / 3 | Map, #12 |
 | Film | Silent Film | Sepia, 1915 look | Then and now, comedy | 2 | #16 |
 | Generated | AI-generated | - | Backgrounds, impossible scenes | 2 | Map; label it, see [platform rules](../11-export-and-checks/platform-rules.md) |
+
+## Ten styles from one walk
+
+*From `animation-reels.md`, 27 December 2026. [Sources and marks](../13-evidence/sources-and-labels.md#animation-reels)*
+
+One reel shows the same person walking in ten styles. The layout and timing are in [reference videos](../02-styles/reference-videos.md). Its versions move on every frame; for ours try 12 pictures a second for clay and comic, and 8-12 for pixel art. [craft]
+
+| # | Style | What makes it recognisable [seen] | Suits [craft] |
+|---|---|---|---|
+| 1 | Claymation | Rounded forms, dented clay surfaces, warm light | Food, small character moments |
+| 2 | Anime | Thin lines, clean shading, detailed room | Emotional or dramatic moments |
+| 3 | Pixel art | Square pixels, neon purple and cyan night | Games, maps, jokes, technology |
+| 4 | Flat vector | Solid shapes, few details, no outlines | Clear explanations |
+| 5 | Comic book | Heavy ink, hatching, dots, hard shadows | Action, humour, strong statements |
+| 6 | 3D animation | Soft rounded person, film-like night lighting | Characters and stories |
+| 7 | Cartoon | Bold outlines, saturated flat colours | Comedy, children, quick reactions |
+| 8 | Retro low-poly | Visible flat facets, simple light | Game nostalgia, landscapes |
+| 9 | Storybook | Fine brown lines, pale watercolour | Folk tales, memories, gentle travel |
+| 10 | Toy bricks | Studded floor, blocky person, bright primary colours | Playful building or process ideas |
+
+### Recipe: same action, changing style [craft; not rendered yet]
+1. Make one short looping action from a fixed side view.
+2. Make every style from that same movement and framing.
+3. Line up head, feet and stride. Cut at the same point in the step.
+4. Hold each style about 1.2 s; wipe in 3-4 frames; bring in the name with it.
+5. End with a grid of the best results.
+
+It also works for places, seasons, colour grades, or then and now. For real footage, repeat the same framing and match the action.
+
+Use generic bricks without a toy maker's logo or figure design.
 
 ## The short version [craft unless linked]
 

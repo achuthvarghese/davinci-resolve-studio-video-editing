@@ -173,6 +173,6 @@ The scripts that made them are beside them. [`archive/`](archive) holds the firs
 3. Try the travel recipes: sideways wide video, strip build, four-frame burst, title behind person, speed ramp.
 4. Look at a Malayalam subtitle track in the viewer or a burnt-in render, and add Raqm on the Mac. (Transparent import and Malayalam in Text+ were tested on 27 December 2026 and work.)
 5. Check the Apple Log 2 menu name, and white titles in a colour-managed export.
-6. Study the two animation reels that were not opened. They need video files.
+6. Render one recipe from each of the two animation reels, which were studied on 27 December 2026.
 7. Find the twelfth realism word.
 8. Test ffmpeg-skill on one short clip, in its own environment.
