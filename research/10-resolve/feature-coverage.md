@@ -113,7 +113,15 @@ Not on that list and still not tried: Motion Deblur, Blemish Removal, IntelliScr
 
 ## Not planned unless asked
 
-VR and immersive video, stereo 3D, Dolby Vision, HDR10+, Atmos, remote grading, shared projects, camera tethering, hardware panels.
+VR and immersive video, remote grading, shared projects, camera tethering, hardware panels.
+
+## Researched, waiting for a test in Resolve
+
+| Feature | Plan | Where |
+|---|---|---|
+| Dolby Vision 8.4 and HLG export | Test with a real iPhone HDR clip. First see whether the option appears without a licence | [HDR kinds](../08-colour/3-colour-management.md#hdr-kinds-and-which-one-to-use) |
+| iPhone Spatial Audio import, binaural listening | Test with an iPhone 17 Pro clip | [3D sound](../09-sound/sound-in-resolve.md#surround-atmos-and-sound-that-feels-3d) |
+| Atmos, HDR10+, stereo 3D | Not planned: little or nothing reaches a Reels or YouTube viewer on a phone | [What survives upload](../11-export-and-checks/platform-rules.md#hdr-surround-and-3d-what-survives-upload) |
 
 ## Traps found
 

@@ -169,3 +169,37 @@ Numbers are starting points (J). Fuller evidence is in `sound.md`.
 9. Watch once with eyes closed, once muted.
 
 ---
+
+## Surround, Atmos and sound that feels 3D
+
+*Added 27 December 2026. [Sources](../13-evidence/sources-and-labels.md#hdr-surround-and-3d-27-december-2026). What survives upload is in [platform rules](../11-export-and-checks/platform-rules.md#hdr-surround-and-3d-what-survives-upload).*
+
+| Name | Plain meaning | Needs | Worth it here? |
+|---|---|---|---|
+| Stereo | Left and right | Anything | Always |
+| Binaural (also: 3D audio, 8D audio) | Stereo shaped the way a head hears, so sounds seem to be around you | Headphones | **Yes**: the only 3D effect that reaches Reels and YouTube listeners |
+| 5.1 | Six speakers | A TV sound system | Rarely |
+| Dolby Atmos | Sounds are placed as objects; the player fits them to the speakers or headphones | An app that supports Atmos | Not for Reels or YouTube |
+| Ambisonics | A recording of the whole sphere of sound | A tool that can turn it | iPhone Spatial Audio uses it |
+| Eclipsa (IAMF), ASAF and APAC | Google's and Apple's own systems | Matching devices | Not yet |
+
+### iPhone recordings
+- **iPhone 17 Pro** records Spatial Audio: a normal stereo track plus a four-channel ambisonic track, and data for Apple's Audio Mix. **iPhone 13 mini** records stereo only.
+- Resolve 21.2.1 and later imports it as one spatial track. Listen, and use the stereo track if anything sounds hollow (J).
+- Audio Mix in the Photos app can separate voice from background. Export an unmodified original as well (J).
+
+### Making stereo feel 3D
+1. Speech stays in the centre, dry and clear.
+2. A wide, quiet bed: rain, forest, sea or a crowd that differs in each ear.
+3. One or two sounds that move or sit to the side, matched to something seen: a car passing, steps, a bird. Not everything at once.
+4. Near sounds are bright and dry. Far sounds are quieter, duller and have more room.
+5. Check on headphones, on a phone speaker and in mono. Meaning must never depend on direction.
+
+These steps are J. By script: `video-toolkit/space_audio.py`. In tests a sound at the side reached the far ear 0.67 ms later and 12 dB quieter, which is about what a head does. A scene of rain, steps and a car lost 2 dB in mono. Nobody has judged it by ear yet.
+By hand in Resolve: pan and automate clips in Fairlight; IntelliTrack can make a sound follow a tracked object.
+
+### Atmos in Resolve, if a client asks (Studio, D)
+1. Preferences > Video and Audio I/O > Immersive Audio: enable Atmos and its renderer, then restart.
+2. Make an Atmos bus and place sounds with the 3D panner. Monitoring set to **Binaural** lets you hear it on headphones.
+3. Export: Deliver > Audio Only > Wave > **ADM BWF**. This is a studio master, not something a phone can play. No documented way to export a finished Atmos MP4 from Resolve was found.
+4. **Timeline > Audio > Bounce Mix to Track** makes a stereo version. Resolve has no documented Eclipsa export.

@@ -215,3 +215,10 @@ Test the key recipes in Resolve 21.1.1 on real clips: sideways wide video, strip
 ## Still open: voice and AI speech
 
 Listed in [voice and AI speech](../09-sound/voice-and-ai-speech.md#still-open).
+
+## Still open: HDR and 3D sound, 27 December 2026
+
+- Does Resolve 21.2.2 show Dolby Vision Profile 8.4 without a Dolby licence, and does the export carry Apple's ambient-light label?
+- Does an HLG or 8.4 file made in Resolve stay HDR when uploaded to Instagram from the iPhone, and does it from a computer?
+- Are YouTube Shorts shown in HDR on an iPhone now?
+- Does the stereo made by `space_audio.py` feel three-dimensional to a listener?

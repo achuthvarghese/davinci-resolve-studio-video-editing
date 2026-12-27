@@ -93,6 +93,50 @@ The source-to-timeline step does not clip. The timeline-to-output step does, unl
 - Instagram accepts HDR from phones and makes both versions (D). Uploading an HDR master from a computer is not described there, so test first.
 - If HDR is wanted: HLG, 10-bit HEVC, white text at about 203 nits, and check the platform's SDR version.
 
+## HDR kinds, and which one to use
+
+*Added 27 December 2026. [Sources](../13-evidence/sources-and-labels.md#hdr-surround-and-3d-27-december-2026). What each app shows after upload is in [platform rules](../11-export-and-checks/platform-rules.md#hdr-surround-and-3d-what-survives-upload).*
+
+| Name | Plain meaning | For this project |
+|---|---|---|
+| HLG | HDR that older screens can partly understand. Values are relative to the screen | The base of iPhone HDR. **Use this** |
+| Dolby Vision 8.4 | HLG plus notes for every frame that tell the screen how to show it (D) | What the iPhone 13 mini and 17 Pro record (D), up to 4K 60 and 4K 120. **Use for Instagram on iPhone** |
+| HDR10 (also: PQ, ST 2084) | Exact brightness values, one note for the whole video | TV and YouTube jobs |
+| HDR10+ | HDR10 with notes for each scene; Dolby Vision's rival | Skip. Apple lists it for the 17 Pro but not the 13 mini (D) |
+| Dolby Vision 5, 8.1 | Versions for TV streaming and for HDR10 screens | Not needed |
+
+Dolby Vision is therefore not an extra to add to iPhone clips. They already have it; the job is **not to lose it**.
+
+### HLG levels (ITU-R BT.2408-9)
+
+| Thing | Nits | HLG | PQ |
+|---|---|---|---|
+| Grey card | 26 | 38% | 38% |
+| White paper, titles, graphics | 203 | 75% | 58% |
+| Light skin | 65-110 | 55-65% | 45-55% |
+| Medium skin | 40-85 | 45-60% | 40-50% |
+| Dark skin | 10-40 | 25-45% | 30-40% |
+
+Skin rows are indicative ranges in the report, not targets. Above 75% is for sun, lamps and glints (J). A normal white converted with FFmpeg `npl=203` landed on 74.8% HLG (T).
+
+### HDR master in Resolve, from iPhone clips (D, not yet tested here)
+
+1. Duplicate the finished timeline. Never change the colour science of a graded project without a copy.
+2. DaVinci YRGB Color Managed, output **Rec.2100 HLG**. Check each clip's Input Color Space.
+3. Grade on an HDR screen. Dolby's guide uses an external HDR monitor through Blackmagic hardware; for a personal Reel, exporting ten seconds and watching on the iPhone is a workable check (J).
+4. Deliver: QuickTime, H.265, encoding profile **Main 10**, Advanced > **Dolby Vision Profile 8.4**. The frame notes are made during export; a separate analysis or trim is not used for 8.4.
+5. No such option: export plain HLG with the same settings.
+
+**Conflict:** Dolby's general FAQ lists "Export a Dolby Vision Profile 8.4 file" under what needs no licence, and says only the trim controls need its $1,000 licence. Dolby's Resolve page lists the licence as needed for encoding. Test before believing either, and buy nothing.
+
+**Ambient-light label:** Apple says an 8.4 file must carry one (`amve`), and that losing it makes the picture too bright on its devices. Whether Resolve writes it is not known.
+**21.2.1** fixed HDR10 brightness information in H.265 renders.
+
+### When HDR is not worth it
+- Generated or SDR clips, such as the sunset test video: there is no extra highlight detail to show.
+- A mix of mostly SDR and a few HDR clips.
+- "Professional look": exposure, matched shots, steady movement and clean sound matter more than the HDR label (J).
+
 ## FFmpeg: HDR to SDR
 
 *From `colour/3-colour-management.md`. [Sources and marks](../13-evidence/sources-and-labels.md#colour3-colour-managementmd)*
