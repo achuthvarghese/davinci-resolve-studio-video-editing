@@ -44,6 +44,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 | Skill | Use it to |
 |---|---|
 | [`video-editing-craft`](skills/video-editing-craft/SKILL.md) | Plan and judge any edit: purpose, style, storyboard, story, cuts, pace, sound |
+| [`camera-footage-prep`](skills/camera-footage-prep/SKILL.md) | Copy, identify and prepare Insta360 ONE RS and iPhone files, with the colour input for each |
 | [`resolve-edit-automation`](skills/resolve-edit-automation/SKILL.md) | Do it in Resolve, by hand or through Claude, and see what can be scripted |
 | [`video-colour-grading`](skills/video-colour-grading/SKILL.md) | Correct, match and grade; palettes, colour management, nodes, scopes |
 | [`clip-style-library`](skills/clip-style-library/SKILL.md) | Choose a style for clips, Shorts, explainers, mixed media and animation |
@@ -56,6 +57,7 @@ git clone -b research https://github.com/achuthvarghese/davinci-resolve-studio-v
 
 ### Prompts to start with
 - "Look at these clips and tell me which style suits them and why. Make a 10 second test before the full edit."
+- "These are Insta360 and iPhone clips. Tell me what each file is and what to do before importing."
 - "Explain this Resolve page to me in plain words."
 - "Correct and match these shots, then add one gentle look. Protect skin."
 - "Give me three openings for this clip from different moments."
@@ -82,8 +84,9 @@ Try one, from the repository folder:
 ```
 
 ## What has been tested
-- Written for DaVinci Resolve Studio 21.1.1 on macOS, in December 2026. Menus and scripting change between versions.
-- The guidance comes from published sources and measured reference videos. **It has not been tried on real footage yet**, and most Resolve steps have not been tried in the app.
+- Written for DaVinci Resolve Studio 21.1.1 and 21.2.2 on macOS, in December 2026. Menus and scripting change between versions.
+- The guidance comes from published sources and measured reference videos. **It has not been tried on real footage yet**, and many Resolve steps have not been tried in the app. What was tested, on generated clips, is listed in [feature coverage](https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/blob/research/research/10-resolve/feature-coverage.md).
+- The Insta360 ONE RS and iPhone advice comes from makers' pages and reviews. No file from these cameras has been tested.
 - On a Mac, `python/route_title.py` ran in full, and `moving_text.py` and `route_map.py` made one test still each. The other tools ran in Linux only.
 - Malayalam and Hindi text needs Pillow with Raqm. Check with `features.check("raqm")`; it was missing on the Mac tested. Resolve's own Text+ joined still Malayalam and Hindi text correctly.
 - A transparent overlay from `moving_text.py` imported into Resolve 21.1.1 with clean edges and no setting changes.

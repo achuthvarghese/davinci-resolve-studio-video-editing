@@ -5,12 +5,12 @@ description: "Edit in DaVinci Resolve Studio on a Mac, by hand or through Claude
 
 # DaVinci Resolve: editing and automation
 
-Written for **DaVinci Resolve Studio 21.1.1 on macOS**. Read the real version first; what scripts can do
-changes between small updates. For creative choices use `video-editing-craft`; for colour `video-colour-grading`; for export `video-formats-delivery`.
+Written for **DaVinci Resolve Studio 21.2.2 on macOS**, first checked on 21.1.1. Read the real version first; what scripts can do
+changes between small updates. Prepare Insta360 and iPhone files with `camera-footage-prep`. For creative choices use `video-editing-craft`; for colour `video-colour-grading`; for export `video-formats-delivery`.
 
 Full beginner guides, page by page, with node recipes, Studio tools and troubleshooting: `research/10-resolve/`
 on the `research` branch of this repository (https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research). `pages-guide.md` covers Media, Cut, Edit and Photo, `fusion.md` the nodes,
-`versions-studio-and-ai-tools.md` the Studio and AI tools, `setup-and-troubleshooting.md` fixes, and `scripting-and-claude.md` exact script calls. Sound is in `09-sound/`, export in `11-export-and-checks/`. The person is new to Resolve: explain terms plainly.
+`feature-coverage.md` lists what was really tested, `card-to-finished-film.md` the whole job in order, `versions-studio-and-ai-tools.md` the Studio and AI tools, `setup-and-troubleshooting.md` fixes, and `scripting-and-claude.md` exact script calls. Sound is in `09-sound/`, export in `11-export-and-checks/`. The person is new to Resolve: explain terms plainly.
 
 ## 1. Safety rules
 
@@ -36,11 +36,15 @@ If no Resolve tools are present in the session, do not claim to control Resolve.
 
 ## 3. What can be scripted
 
-| Task | 21.1.1 | Note |
+"Tested" means tried on generated clips in 21.2.2 on 28 December 2026. Never on real camera footage.
+
+| Task | Script | Note |
 |---|---|---|
 | Import, bins, metadata, markers | Yes | Marker frames count from the timeline start. Smart and Power Bins: by hand |
 | Build a timeline from in/out points | Yes | `AppendToTimeline`: source end frame is not included, `recordFrame` is absolute, overlaps are dropped silently. Create tracks first |
-| Trim, split or move a clip already placed | No direct call | Rebuild that section from source ranges, or do by hand. Move and trim arrived in 21.1.2 |
+| Trim or move a clip already placed, close gaps | Yes, tested | `SetStart`, `SetEnd`, `SetPosition`, `MoveItems`, `DeleteGaps`. **Moving a clip onto another overwrites it.** In 21.1.1 there is no direct call: rebuild from source ranges. Splitting: by hand, or rebuild |
+| Copy attributes; add or remove a picture effect; label a node | Yes, tested | `CopyAttributes`, `AddEffect("ofx", id)` with ids from `GetEffectsList("video")`, `SetNodeLabel` |
+| Cut silence from a voice clip | Yes, tested | `RippleDeleteSilence` |
 | Add a transition | Yes, new in 21.1 | Cross Dissolve community-tested; test others. Needs handles, an exact name and a duration. Type cannot be read back |
 | Fades, constant speed | Yes, new in 21.1 | Reverse, ripple and pitch are untested |
 | Speed ramps | No | Retime curve, by hand. The retime process can be set by script |
@@ -53,14 +57,14 @@ If no Resolve tools are present in the session, do not claim to control Resolve.
 | Depth Map | Apply by hand, or test a saved grade | Not verified by script |
 | Normalize audio | Yes, new in 21.1 | List the modes first. This evens clips; it does not set final loudness |
 | Clip volume, pan, pitch, voice isolation, dialogue leveler | Yes, new in 21.1 | Check against a real meter |
-| Ducking, Fairlight EQ and automation | No | By hand |
-| Subtitles from speech | Yes | Text corrections by hand. **Malayalam was not in the language list found**: make an SRT elsewhere and import it by hand. Do not append an SRT by script; it crashed other builds |
+| Fairlight EQ, Vocal Channel, De-Esser, Reverb | Add only | They can be added to a clip; no call was found to change their settings |
+| Ducking, automation, compressor settings | No | By hand |
+| Subtitles from speech | Yes | Text corrections by hand. **Malayalam was not in the language list found**: make an SRT elsewhere and import it by hand. An SRT by script is safe only on an **empty** timeline: add the subtitle track, append the SRT alone, then the clips. On a full one captions landed in the wrong place and Resolve later closed. Size and style: by hand |
 | Check frame | Yes | `ExportCurrentFrameAsStill` |
 | Duplicate a timeline | Yes | The copy becomes the current one |
 | Render | Yes | Load a preset first, read the job back, then inspect the finished file |
 
-Later versions add more: 21.1.2 moves and trims placed clips, adds effects and node labels; 21.2 improves compound clips; 21.2.1 fixes iPhone spatial-audio import.
-Not needed for a first video, but 21.1.2 or later is worth it if Claude must adjust clips after assembly. Before any update, back up the project library and projects: a project opened
+Moving and trimming placed clips, effects and node labels arrived in 21.1.2; 21.2.1 fixes iPhone spatial-audio import. After an update, restart Claude: the old connection kept reporting the old version. Before any update, back up the project library and projects: a project opened
 in a newer version may not open in an older one.
 
 Some community guides, including part of `samuelgursky/davinci-resolve-mcp`, still say clip speed has no
@@ -171,12 +175,12 @@ Eight full recipes are in `guide-resolve-1-...`. Most are untested on this Mac: 
 
 ## 8. Other workflows
 
-- **Vertical version**: duplicate the timeline, set 1080 x 1920, then **Smart Reframe** (Studio). Check every shot.
+- **Vertical version**: make the 1080 x 1920 timeline **straight after opening Resolve, before using Fusion**: resizing one after Fusion froze Resolve twice. Set Scaling to Fill, then **Smart Reframe** (Studio); before that it reported success and changed nothing. Check every shot.
 - **Multicam**: sync angles by timecode or sound, then switch in the multicam viewer.
 - **Collaboration**: bins and timelines lock to the person using them. Use Blackmagic Cloud or a shared library; do not
   put a live project database in iCloud Drive.
 - **VR 180/360**: before importing, Project Settings > Master Settings > Immersive workflows > **Standard Immersive**.
-  VR180 is 1:1, VR360 is 2:1. Needs footage from a suitable camera.
+  VR180 is 1:1, VR360 is 2:1. Needs footage from a suitable camera. Insta360 `.insv` files go through Insta360 Studio first: see `camera-footage-prep`.
 - **Slow playback**: generate proxies at half or quarter size. Turn proxies off for the final render.
 
 ## 9. If the person wants more automation
@@ -188,4 +192,4 @@ the current version first and test on a throwaway project. Avoid running two Res
 Blackmagic release 8 Sept 2026 (21.1) and scripting change log 21.1; DaVinci Resolve 20.3 manual and Resolve 21 guide, read as a
 rewritten third-party reference (LevyBytes/AI-SKILL-davinci-resolve); limits list in samuelgursky/davinci-resolve-mcp v11.7.0.
 Rechecked 23 December 2026 against the 21.1 scripting definitions, release notes, a rewrite of the 20.3 manual and community tests; sources are in `resolve.md` and the two guides.
-Resolve 21.1.1 answered a status check through the connection on this Mac. **The steps and calls above are not yet tested there**; `resolve.md` lists 12 tests for a throwaway project. Correct this file when real use disagrees with it.
+Rows marked tested, and the traps, come from `research/10-resolve/feature-coverage.md`: 21.1.1 and 21.2.2 on this Mac, generated clips. Other steps and calls are not yet tested there. Correct this file when real use disagrees with it.

@@ -26,6 +26,7 @@ other people's videos, Resolve project files, or paths that contain a person's u
 |---|---|
 | Plan, cut, pace, storyboard, sound, travel video | `video-editing-craft` |
 | Clip, Short, explainer, animation style | `clip-style-library` |
+| Insta360 or iPhone files, copying, 360 | `camera-footage-prep` |
 | Work in Resolve | `resolve-edit-automation` |
 | Colour | `video-colour-grading` |
 | Titles, captions, moving text | `shorts-typography-motion` |

@@ -40,7 +40,8 @@ A look cannot repair a bad correction. Get lightness right first, then colour st
 | SDR clips with many graphics | DaVinci YRGB, Rec.709 (Scene) |
 
 - Never convert twice. Check Input Color Space on every clip.
-- iPhone HDR: Rec.2020 / Rec.2100 HLG. Apple Log: Rec.2020 / Apple Log. Apple Log 2: read the menu for its own colour space, gamma Apple Log.
+- iPhone HDR: Rec.2020 / Rec.2100 HLG. Apple Log: Rec.2020 / Apple Log. Apple Log 2: colour space "Apple Log 2", gamma Apple Log (menu name reported by users; never use Rec.2020).
+- Insta360 ONE RS: Standard or Vivid is Rec.709. Its LOG has **no confirmed input setting**: use Insta360's own LUT once, and do not assume it is Resolve's "Insta360 I-Log". File checks and the full input table: `camera-footage-prep`.
 - Samsung Log has its own entry. DJI D-Log M has none: use DJI's LUT. Other Android HDR may be PQ or HLG: read the tags.
 - Do not change an existing project's colour science without asking: it changes every grade in it.
 - **Deliver SDR** unless HDR is asked for. HDR is a second, separate master.
