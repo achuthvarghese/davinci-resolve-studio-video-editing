@@ -128,11 +128,11 @@ Read what a file really holds first: `video-toolkit/hdr_check.py clip.mov` in th
 | 5.1 | Nothing found | Yes, heard on TVs and consoles | Rarely |
 | **Stereo mixed to feel 3D** | Yes | Yes | **Yes**, best on headphones |
 
-**Resolve, Dolby Vision 8.4 for iPhone and Instagram** (documented, not yet tested here):
+**Resolve, Dolby Vision 8.4 for iPhone and Instagram** (export tested in 21.2.2 on a generated clip; look and phone playback not yet tested):
 1. Duplicate the timeline. Color Managed, output **Rec.2100 HLG**, clips' Input Color Space Rec.2100 HLG.
 2. Grade. Plain white titles near 75% HLG (203 nits), not full white. Keep brighter values for sun, lamps and glints.
 3. Deliver: QuickTime, H.265, **Main 10**, Advanced > **Dolby Vision Profile 8.4**. This profile needs no separate analysis or trims.
-4. Dolby's pages disagree on whether this needs its paid licence. If the option is missing, do not buy anything: export plain HLG.
+4. Scripts cannot choose the profile, so a person sets it by hand. It worked with no Dolby licence added. If the option is missing, buy nothing: export plain HLG.
 5. Run the checker, watch on the iPhone, then upload from the Instagram **iPhone app**. Look at the published post on an HDR and an SDR phone.
 
 For YouTube: HLG, 10-bit, Rec.2020, at the HDR bitrates above. It makes the SDR version itself, so check both after processing.
