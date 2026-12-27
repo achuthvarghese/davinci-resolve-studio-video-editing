@@ -55,8 +55,9 @@ Frame rate: use the rate most clips were recorded at. iPhone is usually 30 or 60
 **before importing media**, because Resolve can lock it afterwards. Record 60 fps or more for slow motion: 60 on a 30 timeline gives smooth half speed.
 Phone video often has a slightly **variable** frame rate. If sound drifts, make a constant-rate copy and keep the original.
 
-**HDR or SDR**: choose SDR (Rec.709) unless the person has an HDR display to check on and wants HDR. SDR looks predictable everywhere.
-HDR needs 10-bit, correct metadata and a check of both versions.
+**HDR or SDR**: choose SDR (Rec.709) unless the person wants HDR, the clips are really HDR, and there is an HDR screen to check on.
+An iPhone counts for the final check. SDR looks predictable everywhere. HDR is a second, separate master: see section 8.
+Turning SDR or generated clips into HDR adds no detail. HDR alone does not make a video look professional; exposure, matching and sound do more.
 
 ## 4. Getting originals from iCloud
 
@@ -115,8 +116,37 @@ In Resolve: Deliver page, choose format, set **Restrict to** the bitrate, confir
 | Slow editing | HEVC 4K | Proxies |
 | Huge file | ProRes or high bitrate | H.264 or HEVC for sharing |
 
+## 8. HDR, surround and 3D: what to make
+
+Read what a file really holds first: `video-toolkit/hdr_check.py clip.mov` in this repository.
+
+| Format | Instagram Reels | YouTube | Do it? |
+|---|---|---|---|
+| **HLG / Dolby Vision 8.4** (what an iPhone records) | Dolby Vision plays in the iPhone app; other phones get HDR or SDR | HDR as HLG. Its help page does not mention Dolby Vision or Shorts | **Yes**, for real iPhone HDR clips |
+| HDR10 (PQ) | One user report says PQ was refused and HLG accepted | Yes, with mastering information | Only for TV or YouTube jobs |
+| HDR10+ | Nothing found | Optional extra | No |
+| Stereo 3D, spatial video | Nothing found | Accepted. Only headsets show depth; others see flat 2D | Only for a headset project |
+| Dolby Atmos | No upload support found | Not supported; it becomes stereo or 5.1 | No, unless a client asks |
+| 5.1 | Nothing found | Yes, heard on TVs and consoles | Rarely |
+| **Stereo mixed to feel 3D** | Yes | Yes | **Yes**, best on headphones |
+
+**Resolve, Dolby Vision 8.4 for iPhone and Instagram** (export tested in 21.2.2 on a generated clip; look and phone playback not yet tested):
+1. Duplicate the timeline. Color Managed, output **Rec.2100 HLG**, clips' Input Color Space Rec.2100 HLG.
+   In the project settings turn on Dolby Vision and HDR mastering, as in the export that worked. A script can do this.
+2. Grade. Plain white titles near 75% HLG (203 nits), not full white. Keep brighter values for sun, lamps and glints.
+3. Deliver: QuickTime, H.265, **Main 10**, Advanced > **Dolby Vision Profile 8.4**. This profile needs no separate analysis or trims.
+4. Scripts cannot choose the profile, so a person sets it by hand. It worked with no Dolby licence added. If the option is missing, buy nothing: export plain HLG.
+5. Run the checker, watch on the iPhone, then upload from the Instagram **iPhone app**. Look at the published post on an HDR and an SDR phone.
+
+For YouTube: HLG, 10-bit, Rec.2020, at the HDR bitrates above. It makes the SDR version itself, so check both after processing.
+
+**Sound that feels 3D:** `video-toolkit/space_audio.py` puts effects and ambience around the listener in normal stereo. Speech stays in the centre.
+Phone speakers lose most of it, so nothing important may depend on it.
+
 Platform limits change. Look them up again if this page is more than about three months old.
 
 ## Sources
 YouTube Help 1722171 (encoding), 7126552 (HDR), 15424877 (three-minute Shorts); Apple Support 102207 (ProRes) and 111762 (iCloud);
 DaVinci Resolve 20.3 manual. Reels limits second-hand, as noted. Checked 23 December 2026.
+Section 8, checked 27 December 2026: YouTube Help 7126552, 1722171, 7278886, 11904456; Dolby Professional Support (Instagram FAQ, Dolby Vision FAQ, Profile 8.4 in Resolve);
+Meta Engineering 17 November 2025; Apple TN3145; ITU-R BT.2408-9. Details are in the research branch.
