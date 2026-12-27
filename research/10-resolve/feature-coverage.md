@@ -120,7 +120,7 @@ VR and immersive video, remote grading, shared projects, camera tethering, hardw
 | Feature | Plan | Where |
 |---|---|---|
 | HLG export, 10-bit H.265 | Partly done in 21.2.2: a generated clip exported with the right labels. Picture not judged; needs a real iPhone HDR clip | [HDR kinds](../08-colour/3-colour-management.md#hdr-kinds-and-which-one-to-use) |
-| Dolby Vision 8.4 export | By hand: scripts cannot choose the profile. Whether it needs a licence is open | [HDR kinds](../08-colour/3-colour-management.md#hdr-kinds-and-which-one-to-use) |
+| Dolby Vision 8.4 export | Worked in 21.2.2, by hand: scripts cannot choose the profile. No licence was added. Look and phone playback need a real iPhone clip | [HDR kinds](../08-colour/3-colour-management.md#hdr-kinds-and-which-one-to-use) |
 | iPhone Spatial Audio import, binaural listening | Test with an iPhone 17 Pro clip | [3D sound](../09-sound/sound-in-resolve.md#surround-atmos-and-sound-that-feels-3d) |
 | Atmos, HDR10+, stereo 3D | Not planned: little or nothing reaches a Reels or YouTube viewer on a phone | [What survives upload](../11-export-and-checks/platform-rules.md#hdr-surround-and-3d-what-survives-upload) |
 

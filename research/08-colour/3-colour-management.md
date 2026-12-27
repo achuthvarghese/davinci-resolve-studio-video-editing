@@ -119,7 +119,7 @@ Dolby Vision is therefore not an extra to add to iPhone clips. They already have
 
 Skin rows are indicative ranges in the report, not targets. Above 75% is for sun, lamps and glints (J). A normal white converted with FFmpeg `npl=203` landed on 74.8% HLG (T).
 
-### HDR master in Resolve, from iPhone clips (D; only the plain HLG export was tried)
+### HDR master in Resolve, from iPhone clips (D; the export itself is tested, the look is not)
 
 1. Duplicate the finished timeline. Never change the colour science of a graded project without a copy.
 2. DaVinci YRGB Color Managed, output **Rec.2100 HLG**. Check each clip's Input Color Space.
@@ -127,9 +127,9 @@ Skin rows are indicative ranges in the report, not targets. Above 75% is for sun
 4. Deliver: QuickTime, H.265, encoding profile **Main 10**, Advanced > **Dolby Vision Profile 8.4**. The frame notes are made during export; a separate analysis or trim is not used for 8.4.
 5. No such option: export plain HLG with the same settings.
 
-**Conflict:** Dolby's general FAQ lists "Export a Dolby Vision Profile 8.4 file" under what needs no licence, and says only the trim controls need its $1,000 licence. Dolby's Resolve page lists the licence as needed for encoding. Test before believing either, and buy nothing.
+**Licence, settled for 21.2.2:** Dolby's general FAQ lists "Export a Dolby Vision Profile 8.4 file" under what needs no licence, and says only the trim controls need its $1,000 licence. Dolby's Resolve page lists the licence as needed for encoding. The test below worked with no licence added, so buy nothing.
 
-**Tried in 21.2.2, 27 December 2026:** a 2 second HLG, 10-bit H.265 export from a generated clip finished with the right HDR labels (T). The picture was not judged. Scripts cannot choose the Dolby Vision profile. Resolve's program files list 5.0, 8.1 and 8.4; whether 8.4 can be picked without a licence is still open.
+**Tried in 21.2.2, 27 December 2026:** a 2 second HLG, 10-bit H.265 export from a generated clip finished with the right HDR labels (T). The picture was not judged. A second export, with Profile 8.4 chosen by hand, was labelled 8.4, carried Dolby Vision data on all 60 frames and opened without errors (T). Scripts cannot choose the profile. Resolve's program files also list 5.0 and 8.1. Phone playback is not tested.
 
 **Ambient-light label:** Apple says an 8.4 file must carry one (`amve`), and that losing it makes the picture too bright on its devices. Whether Resolve writes it is not known.
 **21.2.1** fixed HDR10 brightness information in H.265 renders.
