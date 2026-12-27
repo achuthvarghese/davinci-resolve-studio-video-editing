@@ -1,6 +1,6 @@
 # Video toolkit
 
-Five small Python tools for the jobs around a Resolve edit. They need Python 3.9 or newer and
+Seven small Python tools for the jobs around a Resolve edit. They need Python 3.9 or newer and
 the packages in `requirements.txt` (NumPy, Pillow, OpenCV, imageio-ffmpeg). No accounts, no internet.
 They never change a source file and will not replace an existing output unless you add `--overwrite`
 (the checker's own `NAME.check.png` is refreshed each time).
@@ -13,6 +13,8 @@ Run from the repository folder. `PY` below means the Python in your virtual envi
 | `check_render.py` | Any export or overlay is finished, before using or uploading it | `PY video-toolkit/check_render.py renders/clip.mp4 --for shorts` |
 | `fix_loudness.py` | A finished clip is too quiet or too loud | `PY video-toolkit/fix_loudness.py renders/clip.mp4` |
 | `voice_check.py` | A narration sounds artificial, flat, harsh or dull | `PY video-toolkit/voice_check.py voice.wav` |
+| `hdr_check.py` | You need to know if a file is SDR, HLG, HDR10 or Dolby Vision, before editing or uploading | `PY video-toolkit/hdr_check.py clip.mov` |
+| `space_audio.py` | Rain, footsteps or a passing car should feel around the listener on headphones | `PY video-toolkit/space_audio.py scene.json -o renders/space.wav` |
 | `layers.py` | An animation has several parts that should stay separate in Resolve | `PY video-toolkit/examples/title_layers.py` |
 
 ## Route map
@@ -49,6 +51,13 @@ Give it the voice **without music**. It measures pitch movement, pause lengths, 
 harsh "s" and level, then lists what to fix. The limits are working values. It cannot hear wrong stress or a missing breath, so also listen.
 What to do about each result is in `skills/natural-voice-sound`.
 
+## HDR check
+Reads labels only: codec, bit depth, HDR type, Dolby Vision profile and each sound track. `LOOK` lines name what is missing. It cannot judge the grade.
+
+## 3D-feeling sound
+Write a small scene file: which sounds, from what angle, moving or still, near or far. The format is at the top of the script. Keep speech at `"place": "centre"`.
+The output is normal stereo, not Dolby Atmos. Left, right and movement work best; front against behind is weak. It prints how much a mono listener loses.
+
 ## Layers in Resolve
 Every layer is full frame and the same length. Put them all at the same start time, one track above another. `layers.json`
 says when each is visible.
@@ -57,6 +66,8 @@ says when each is visible.
 22 December 2026, in a Linux container with Python 3.9.25 and the Mac's versions of the four packages. Checked: the Kerala map and a multi-country map with a flight,
 vertical and transparent stills, a GPX track, Malayalam names, separate layers, quiet and spiky sound, and refusing to overwrite.
 `voice_check.py` was added on 28 December 2026 and tested in Linux with Python 3.13, on one synthetic narration, plain tones, silence and a missing file.
+`hdr_check.py` and `space_audio.py` were added on 27 December 2026 and tested in Linux with Python 3.13: made-up SDR, HLG and HDR10 files, and noise placed left, right, front and behind.
+The Dolby Vision line was tested on a written example of FFmpeg's text, not on a real file. Nobody has listened to the 3D sound yet.
 **Not yet tested**: running on the Mac itself, and import into Resolve.
 
 See `CREDITS.md` for where the ideas and map data come from.
