@@ -44,6 +44,8 @@ A look cannot repair a bad correction. Get lightness right first, then colour st
 - Samsung Log has its own entry. DJI D-Log M has none: use DJI's LUT. Other Android HDR may be PQ or HLG: read the tags.
 - Do not change an existing project's colour science without asking: it changes every grade in it.
 - **Deliver SDR** unless HDR is asked for. HDR is a second, separate master.
+- **HDR master from iPhone clips:** output Rec.2100 HLG. BT.2408 levels on HLG: titles and white 75%, grey card 38%, light skin 55 to 65, medium 45 to 60, dark 25 to 45.
+  These are indicative ranges, not targets to force skin to. Save the space above 75% for sun, lamps and glints. Export steps are in `video-formats-delivery`, section 8.
 - White titles can turn grey under colour management. Export a test frame and sample it. Fixes: disable tone mapping for Fusion conversions, or add graphics after conversion.
 - An export looking lighter in QuickTime is Apple's display gamma, not a bad grade. Confirm tags are 1-1-1. Never add a correction LUT for it.
 
