@@ -169,3 +169,50 @@ Numbers are starting points (J). Fuller evidence is in `sound.md`.
 9. Watch once with eyes closed, once muted.
 
 ---
+
+## Sound order and phone or action-camera sound
+
+*From `cinematic-terms/files_storyboard_editing_sound.md`, section 5. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsfiles_storyboard_editing_soundmd)*
+
+**In short.** Speech first, then real place sound, then music, then effects. Loudness is measured last. EQ, compression and ducking have no script calls, so a person must set them on the Fairlight page.
+
+**What the sources say**
+
+- **Edition check** (Blackmagic's Studio 21 list). *Studio:* Voice Isolation, Dialogue Separator, Dialogue Matcher, Music Remixer, Music Editor, Show Music Beats, IntelliCut, Audio Assistant, Speech Generator, Voice Convert, transcription and subtitles from audio. *Free too:* Dialogue Leveler, ADR and Sound Library. *Not on the list:* Ducker, Foley Sampler, Smooth Cut. [Doc] — [Studio 21 features](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf)
+  - This settles a point left open in `sound-in-resolve.md`: silence removal and checkerboarding are IntelliCut, which is **Studio**.
+- **Voiceover:** Edit > Timeline > **Record Voiceover** or the microphone icon. On Cut, load a `.txt` script as a prompter and switch on Voice Isolation or Dialogue Leveler while recording. [Doc, 20 guide pp. 38-41, 50] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- **Music length:** select music > Inspector > Audio > AI Music Editor > Target Length > **Adjust** > pick one of four versions. For an exact time the guide suggests Elastic Wave in Fairlight. [Doc, 20 guide pp. 26-27] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- **Beats:** right-click music > **Detect Music Beats**; best in 4/4 or 3/4. [Doc, 20 guide p. 29] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- 21: folder tracks (p. 105) and sub-frame audio keyframes and markers (p. 67). [Doc, contents list] — [21 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+- 21.1: waveform zoom and auto-scale, clear and restore solo, scripts can normalise timeline clips. [Doc] — [Newsshooter 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/)
+- Evening out clips, clip volume and fades worked: a clip 8 dB too quiet was raised to match. Voice Isolation and Dialogue Leveler settings were accepted, but not listened to. The full test mix was rejected by the viewer, partly because of the stand-in computer voice. [Tested]
+- **Loudness targets:** European TV -23 LUFS. Music and place sound under speech: at least 10 LU and 15 LU lower. YouTube publishes no figure; about -14 LUFS with true peak no higher than -1 dBTP is common practice only. [Notes: loudness.md, sound-and-music.md] — [EBU R 128](https://tech-qual.ebu.ch/files/live/sites/tech/files/shared/r/r128v5_0.pdf); [Salford study](https://salford-repository.worktribe.com/OutputFile/1488623); [Production Advice](https://productionadvice.co.uk/youtube-music/)
+- Wind gusts and clipped sound are listed as not truly fixable afterwards. [Notes: sound-and-music.md] — [RODE](https://rode.com/blog/all/what-sound-can-and-can-t-you-fix-in-post)
+
+**Advice and working**
+
+**Using sound from these cameras** [Judgement]
+- **Pick one main sound per moment.** Usually the phone nearest the person speaking, or a separate microphone. Mute the others; two microphones together sound hollow.
+- **Action camera:** treat as a sync reference and for close sounds (water, footsteps, engine). In a case or in wind, assume the speech is unusable.
+- **360 camera:** record a minute of still room tone at each place.
+- **iPhone 17 Pro:** clips may arrive with extra or spatial audio tracks. Open Clip Attributes > Audio, listen to each channel, keep the plain stereo pair.
+- **Every place:** 30-60 seconds of nobody talking. This hides cuts.
+
+**Wind, in order:** choose another take or camera; high-pass at about 80-120 Hz; Voice Isolation at a moderate setting if there is speech; cover with clean ambience of the same kind; or replace with voice-over or music.
+
+**First mix, short form**
+1. Duplicate the locked timeline as `MIX_v01`.
+2. One kind of sound per track; name and colour them.
+3. Right-click speech clips > Normalize Audio Levels, each on its own.
+4. Clean only what hides words. Then leveller, EQ, gentle compression.
+5. Fill holes with room tone. Fade 2-10 ms at speech cuts.
+6. Bring in place sound, then music, then a few effects.
+7. Start music about 15 LU under speech; add the Ducker to the **music** track or draw the volume.
+8. Fairlight > loudness meter > reset > play the whole film > read *Integrated* and *True Peak*.
+9. Adjust the main bus. Listen on headphones and on a phone speaker.
+
+**Not known**
+
+- Ducker's edition is still unstated by Blackmagic in the pages read.
+- Exporting sound alone as WAV closed Resolve during a batch test (tried once). Export one job at a time.
+- No measurement of these cameras' real audio was made.

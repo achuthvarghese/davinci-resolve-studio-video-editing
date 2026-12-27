@@ -100,3 +100,35 @@ Method: look at the last frame of A and the first frame of B. Put a finger where
 | Cutting on action | Cut in the middle of a movement | Hiding a change of angle |
 | Hyperlapse | Time-lapse while the camera travels a long way | Streets, long walks |
 | Light wrap | Background light spills on the edge of a cut-out person | Making a green-screen or sticker subject belong |
+
+## Cutting and pacing: steps and passes
+
+*From `cinematic-terms/files_storyboard_editing_sound.md`, section 4. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsfiles_storyboard_editing_soundmd)*
+
+**In short.** A plain cut is the default. Learn four trims (ripple, roll, slip, slide) and two sound overlaps (J and L), then add effects only for a reason. The project's notes in `03-cuts-and-transitions/` already hold the evidence on pace; only additions are given here.
+
+**What the sources say**
+
+- **Roll trim** worked: Trim menu > Select Nearest Edit To > Roll, move the playhead, Extend Edit. Ripple, slip, slide and blade were not tried. [Tested]
+- Worked: Cross, Additive and Dip To Color Dissolve, Smooth Cut, Push, Slide. Centre Wipe was placed, but its picture was inconclusive. Constant speed, reverse and freeze worked. Speed ramps must be made by hand. [Tested]
+- Speeding up a clip brought its whole source back, so it became too long. Trim afterwards. [Tested]
+- **Trim with Safe Edit** (20): timeline options. A trim stops at the next clip instead of covering it. [Doc, 20 guide p. 45] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- 20: Smooth Cut can use AI Speed Warp; the Cut page got JKL dynamic trimming. [Doc] — [Blackmagic 20.0 notes](https://www.blackmagicdesign.com/us/support/content/readme/a6e2bbb59c294d728d131fa21d18676b)
+- 21: retime curves edited with four-point Bezier handles; more easing choices; select all transitions at once. [Doc] — [Newsshooter 21](https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/); [21 guide, pp. 62-80](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+- 21.1: better trim editor (mouse drag, nudge, looped playback while trimming); **gaps can be cut, copied and pasted**; transitions on adjustment clips; Shift-dragging a clip keeps its transitions. [Doc] — [Newsshooter 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/)
+- Pace evidence: in 24 films the mean shot was 5.5 s but the middle value 3.1 s and the most common 1.5 s. So mix many short shots with a few long ones. [Notes: pacing.md] — [Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5849648)
+
+**Advice and working**
+
+**Pass order for a first edit** [Judgement]
+1. Order only. No effects, no music trimming.
+2. Remove whole shots that repeat an idea.
+3. Ripple each shot to its best part.
+4. Roll and slip to put cuts on movement.
+5. Overlap sound (J and L) between scenes.
+6. Add at most two or three special transitions, each with a reason.
+7. Watch once without stopping, once muted, once with eyes closed.
+
+**Not known**
+
+- No official source gives ideal lengths for transitions or shots; all such numbers are taste.

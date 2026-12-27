@@ -189,3 +189,59 @@ The assistant should build from **real stills**, not invented pictures, when foo
 The Python environment described for this project already includes OpenCV, Pillow and scene detection, so steps 2 and 3 need no new software. No script has been written or tested for this guide.
 
 ---
+
+## Storyboarding inside Resolve
+
+*From `cinematic-terms/files_storyboard_editing_sound.md`, section 2. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsfiles_storyboard_editing_soundmd)*
+
+**In short.** No dedicated storyboard page was found in the pages and feature lists read. Resolve comes close in two ways: a free-form thumbnail wall (Media Pool **Custom** sort, since 20) and a timeline of stills, titles and markers, which is an animatic.
+
+**What the sources say**
+
+- **Thumbnail wall:** Media Pool > Thumbnail view > sort menu > **Custom** > drag pictures into any order. Turn off *Snap to Grid* to place them freely or overlap them. The layout stays when you change page or try another sort. [Doc, 20 guide pp. 30-31] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- **Poster frame:** 21 lets you choose project poster frames (p. 86). [Doc, contents list] — [21 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+- **Paper trail:** 21 added a PDF of Media Pool thumbnails; 21.1 added the marker list as a **PDF**, and presentation markers with annotations and replies. [Doc] — [Newsshooter 21](https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/); [Newsshooter 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/)
+- **Stacked timelines:** timeline view options > *Display Stacked Timelines*. Right-click a timeline > *Open in Timeline with Source Viewer* shows it as a read-only source. **Q** switches viewers; Option-Q toggles the source timeline. [Doc, 20 guide pp. 55-56] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- **IntelliScript (Studio):** builds a first timeline from a script. Save plain `.txt`; transcribe the clips; right-click > AI Tools > **Create New Timeline Using IntelliScript**. Best takes go on track 1, others on switched-off tracks. 21 also reads Final Draft files (p. 80). [Doc] — [20 guide, p. 24](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf); [21 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+- A shot list is technical and quick to change; a storyboard shows the visual intent. [Notes: storyboards.md] — [StudioBinder](https://www.studiobinder.com/blog/shot-list-vs-storyboard/)
+- Still length: Preferences > User > Editing > **Standard still duration**, 5 s by default, applies only to stills added later. [Notes: speed-and-slow-motion.md]
+
+**Advice and working**
+
+**The stages in order** [Craft]
+
+| Stage | What you have | Done when |
+|---|---|---|
+| Promise | One sentence: what the viewer will know or feel | You can say it aloud |
+| Script or beat sheet | Words, or one line per story event | Each beat changes something |
+| Mood board | Pictures, colours, music | Two people describe the same feeling |
+| Shot list | Table of shots to film | Each beat has a shot |
+| Storyboard | One picture per shot | A stranger can tell the story |
+| Animatic | Board pictures with timing and rough sound | The timing feels right |
+| Stringout | All usable footage in one long timeline | Nothing good is missing |
+| Selects | Only the good parts | You would miss each one |
+| Paper edit | Chosen spoken lines in order | It reads well |
+| Assembly | Selects in story order, too long | The whole story is there |
+| Rough cut | Real length and shape, unfinished sound and colour | The order stops changing |
+| Fine cut | Every cut adjusted | Only small notes remain |
+| Picture lock | No more changes to timing | Sound and colour can start |
+
+**Build a board inside Resolve** [Judgement; not tested as one workflow]
+1. Set frame rate and shape. Make a bin `04 Board`.
+2. On the Color page, save a still from each candidate clip, or import drawings or photos.
+3. Media Pool > Thumbnail > Custom. Lay the pictures in rows, one row per scene.
+4. When the order feels right, select them in order and append them to a new timeline `01_BOARD_v01`.
+5. Trim each to its planned length. Put the shot number and note in a Text title above it.
+6. For a missing shot use a plain title: "GAP: wide view, 3 s".
+7. Add a marker per panel: name = shot number, note = purpose. Use one colour for "have it", another for "gap".
+8. Record a rough voice (Timeline > Record Voiceover) and add rough music. This is now an animatic.
+9. Get approval with a quick export or the marker PDF.
+10. Duplicate it to `02_ASSEMBLY_v01`. Put real clips on V2 above each still, so the plan stays underneath. Or show the board as a stacked timeline above the edit.
+
+- The thumbnail wall shows order only. It has no lengths and no sound, so move to a timeline as soon as timing matters.
+- A real storyboard program is better if you need to draw, show camera arrows or print panels with several captions.
+
+**Not known**
+
+- Nobody has checked on this Mac whether appending from a Custom layout follows the visible order. Test with five clips; if it does not, number the clip names.
+- No Blackmagic statement saying "there is no storyboard feature" was found. This is absence from the material read.

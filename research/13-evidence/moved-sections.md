@@ -530,9 +530,92 @@ The research was sorted by topic on 27 December 2026. Text inside a section may 
 | - | Sunset forest drive: a 3D film made only with code | [05-animation/3d-and-realism.md](../05-animation/3d-and-realism.md#sunset-forest-drive-a-3d-film-made-only-with-code) |
 | - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
 
+## cinematic-terms/insta360_one_rs_files.md
+
+Added 27 December 2026.
+
+| Section | Heading | Now in |
+|---|---|---|
+| 1 | What does each lens record, and how do I tell the files apart? | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#what-does-each-lens-record-and-how-do-i-tell-the-files-apart) |
+| 2 | File names and types: what must stay together? | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#file-names-and-types-what-must-stay-together) |
+| 3 | What opens directly in Resolve, and does Resolve support `.insv`? | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#what-opens-directly-in-resolve-and-does-resolve-support-insv) |
+| 4 | Insta360 Studio: what to do there and how to export | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#insta360-studio-what-to-do-there-and-how-to-export) |
+| 5 | 360 editing in Resolve | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#360-editing-in-resolve) |
+| 6 | Stabilisation: camera, Studio, Gyroflow or Resolve? | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#stabilisation-camera-studio-gyroflow-or-resolve) |
+| 7 | Known problems and fixes | [07-camera-light-framing/insta360-one-rs-files.md](../07-camera-light-framing/insta360-one-rs-files.md#known-problems-and-fixes) |
+| - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
+## cinematic-terms/iphone_files.md
+
+Added 27 December 2026.
+
+| Section | Heading | Now in |
+|---|---|---|
+| 1 | iPhone 13 mini: what it records | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#iphone-13-mini-what-it-records) |
+| 2 | iPhone 17 Pro: modes, and which app each needs | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#iphone-17-pro-modes-and-which-app-each-needs) |
+| 3 | Getting files to the Mac without loss | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#getting-files-to-the-mac-without-loss) |
+| 4 | What Resolve supports, and since when | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#what-resolve-supports-and-since-when) |
+| 5 | Colour settings (adds to `08-colour/3-colour-management.md`) | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#colour-settings-adds-to-08-colour3-colour-managementmd) |
+| 6 | Variable frame rate and "30 or 29.97" | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#variable-frame-rate-and-30-or-2997) |
+| 7 | Slow motion, shutter and 50 Hz light | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#slow-motion-shutter-and-50-hz-light) |
+| 8 | File sizes and Mac decoding | [07-camera-light-framing/iphone-files.md](../07-camera-light-framing/iphone-files.md#file-sizes-and-mac-decoding) |
+| - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
+## cinematic-terms/shot_camera_light_terms.md
+
+Added 27 December 2026.
+
+| Section | Heading | Now in |
+|---|---|---|
+| 1 | Shot sizes and angles (tables) | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| 1 | Shot sizes and angles (advice) | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#shots-movement-lens-light-and-composition-advice) |
+| 2 | Camera movement (tables) | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| 2 | Camera movement (advice) | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#shots-movement-lens-light-and-composition-advice) |
+| 3 | Lens and image (tables) | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| 3 | Lens and image (advice) | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#shots-movement-lens-light-and-composition-advice) |
+| 4 | Light and mood (tables) | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| 4 | Light and mood (advice) | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#shots-movement-lens-light-and-composition-advice) |
+| 5 | Composition and continuity (tables) | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| 5 | Composition and continuity (advice) | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#shots-movement-lens-light-and-composition-advice) |
+| 6 | Which terms suit these cameras? | [07-camera-light-framing/camera-and-light-terms.md](../07-camera-light-framing/camera-and-light-terms.md#which-shots-suit-the-one-rs-and-the-iphones) |
+| 7 | Resolve 21.x tools and edition | [10-resolve/versions-studio-and-ai-tools.md](../10-resolve/versions-studio-and-ai-tools.md#camera-and-lens-tools-which-edition) |
+| - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
+## cinematic-terms/files_storyboard_editing_sound.md
+
+Added 27 December 2026.
+
+| Section | Heading | Now in |
+|---|---|---|
+| 1 | File management: from card to a safe, sorted project | [10-resolve/files-and-backup.md](../10-resolve/files-and-backup.md#file-management-from-card-to-a-safe-sorted-project) |
+| 2 | Storyboarding, and whether Resolve can do it | [01-plan-and-story/storyboards.md](../01-plan-and-story/storyboards.md#storyboarding-inside-resolve) |
+| 3 | Timeline set-up | [10-resolve/pages-guide.md](../10-resolve/pages-guide.md#timeline-set-up) |
+| 4 | Cutting, transitions and pacing | [03-cuts-and-transitions/cuts.md](../03-cuts-and-transitions/cuts.md#cutting-and-pacing-steps-and-passes) |
+| 5 | Sound | [09-sound/sound-in-resolve.md](../09-sound/sound-in-resolve.md#sound-order-and-phone-or-action-camera-sound) |
+| 7 | What is new in 20 and 21, and what needs Studio | [10-resolve/versions-studio-and-ai-tools.md](../10-resolve/versions-studio-and-ai-tools.md#files-cutting-and-sound-what-is-new-in-20-and-21) |
+| 6 | End-to-end workflow: card to finished mix | [10-resolve/card-to-finished-film.md](../10-resolve/card-to-finished-film.md#the-16-steps-in-one-table) |
+| 8 | Glossary | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
+## cinematic-terms/colour_effects_delivery.md
+
+Added 27 December 2026.
+
+| Section | Heading | Now in |
+|---|---|---|
+| - | Colour management: what input setting does each camera file need? | [08-colour/5-matching-mixed-cameras.md](../08-colour/5-matching-mixed-cameras.md#input-setting-for-each-camera-file) |
+| - | Which node order suits 8-bit action footage and 10-bit log, and how far can 8-bit go? | [08-colour/5-matching-mixed-cameras.md](../08-colour/5-matching-mixed-cameras.md#node-order-for-8-bit-and-10-bit-files) |
+| - | How do you match a wide action camera to a phone, step by step? | [08-colour/5-matching-mixed-cameras.md](../08-colour/5-matching-mixed-cameras.md#match-an-action-camera-to-a-phone) |
+| - | Effects: which Resolve page and tool, and Studio or free? | [06-effects-and-depth/effects-masks-and-depth.md](../06-effects-and-depth/effects-masks-and-depth.md#which-tool-for-which-effect) |
+| - | Delivery: which settings suit YouTube, Reels, Shorts, 360 and an archive? | [11-export-and-checks/export.md](../11-export-and-checks/export.md#settings-for-youtube-reels-shorts-360-and-an-archive) |
+| - | What changed in Resolve 20 and 21 for these tools? | [10-resolve/versions-studio-and-ai-tools.md](../10-resolve/versions-studio-and-ai-tools.md#colour-effects-and-delivery-what-changed-in-20-and-21) |
+| - | Glossary | [13-evidence/glossary.md](../13-evidence/glossary.md#full-term-list) |
+| - | Introduction, marks and sources | [sources-and-labels.md](sources-and-labels.md) |
+
 ## Changes after the sorting
 
 | Date | Change |
 |---|---|
 | 27 December 2026 | "Reference reels: content UNKNOWN" (from `06-animation-styles.md`) was replaced by two studies in [reference videos](../02-styles/reference-videos.md). The earlier note said Instagram refused automated reading and one search per ID found no caption |
 | 27 December 2026 | The Resolve tests were added to [Malayalam and Hindi text](../04-text/malayalam-hindi-manglish.md), [Python](../12-python-and-tools/python-and-resolve.md) and [scripting](../10-resolve/scripting-and-claude.md) |
+| 27 December 2026 | 27 terms that appeared twice in the new term tables were joined into one row each, with the second wording after "Also:" |

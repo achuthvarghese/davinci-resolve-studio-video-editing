@@ -13,6 +13,10 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Editing theory | continuity, Kuleshov effect, Soviet montage, Bazin, long take, eye trace, Rule of Six | `research/01-plan-and-story/editing-theory.md` |
 | Cuts | straight, jump, match, J-cut, L-cut, cutaway, insert, reaction, cross-cut, smash, hidden cut, cut on action | `research/03-cuts-and-transitions/cuts.md` |
 | Transitions and speed | dissolve, fade, whip pan, zoom, mask wipe, Smooth Cut, speed ramp, slow motion, Optical Flow, Speed Warp, freeze frame | `research/03-cuts-and-transitions/transitions.md`, `speed-and-slow-motion.md` |
+| Cameras and files | Insta360, ONE RS, 4K Boost, 1-Inch, 360, .insv, .insp, .lrv, PRO_, Insta360 Studio, FlowState, Gyroflow, Deep Track, equirectangular, iPhone 13 mini, iPhone 17 Pro, ProRes RAW, Cinematic mode, spatial audio | `research/07-camera-light-framing/insta360-one-rs-files.md`, `iphone-files.md`, `skills/camera-footage-prep` |
+| Copying and backup | offload, checksum, Clone Tool, 3-2-1, folder names, bins, metadata, relink, proxy, AirDrop, Image Capture | `research/10-resolve/files-and-backup.md` |
+| Whole job in order | card to export, steps, by hand or by script | `research/10-resolve/card-to-finished-film.md` |
+| Any film word | glossary, 400 terms | `research/13-evidence/glossary.md` |
 | Frames | frame rate, fps, keyframe, easing, drop-frame timecode, variable frame rate, 24, 25, 30, 60 | `research/07-camera-light-framing/frames-and-frame-rates.md`, `skills/video-formats-delivery` |
 | Framing | shot size, rule of thirds, leading lines, negative space, foreground framing, safe area, vertical video | `research/07-camera-light-framing/framing-and-composition.md` |
 | Kinds of video | vlog, documentary, interview, tutorial, recipe, wedding, event, sport, podcast, advert, property, music video, photo film | `research/02-styles/styles-by-kind-of-video.md` |
@@ -29,6 +33,7 @@ Search this page for a word, then open the file beside it. Paths are relative to
 | Colour theory | hue, saturation, luminance, complementary, analogous, triadic, monochrome, Itten, colour blindness, emotion | `research/08-colour/1-colour-theory.md` |
 | Grading | node tree, lift, gamma, gain, curves, qualifier, power window, Magic Mask, ColorSlice, Film Look Creator, shot match, skin | `research/08-colour/2-grading-nodes-scopes.md` |
 | Scopes | waveform, parade, vectorscope, histogram, CIE, clipping, colour cast | `research/08-colour/2-grading-nodes-scopes.md` |
+| Matching cameras | ONE RS LOG, I-Log, Apple Log 2, 8-bit, node order, hero shot | `research/08-colour/5-matching-mixed-cameras.md` |
 | Colour management | CST, DaVinci Wide Gamut, Intermediate, Rec.709, Rec.2020, HLG, PQ, HDR, SDR, Apple Log, D-Log M, ACES, tone mapping, QuickTime gamma | `research/08-colour/3-colour-management.md` |
 | Palettes and looks | teal and orange, muted, pastel, film look, golden hour, food, thumbnails, LUT | `research/08-colour/4-palettes-and-looks.md` |
 | Sound | dialogue, Voice Isolation, Dialogue Leveler, ducking, LUFS, true peak, loudness, music rights, beat detection | `research/09-sound/` |
@@ -50,6 +55,7 @@ These are the texts Claude uses to decide when to load each skill.
 
 | Skill | Description |
 |---|---|
+| `camera-footage-prep` | Prepare Insta360 ONE RS (wide or 360) and iPhone footage for DaVinci Resolve. Use before importing or matching these cameras, for .insv, PRO_, LOG, Apple Log, ProRes RAW, Cinematic or HDR clips, 360 reframing and safe copying. |
 | `clip-style-library` | Pick and apply an editing style that suits the footage for Shorts, Reels, clips and YouTube videos, including hooks, clipping, Vox-style explainers, mixed media and animation. Use before any non-travel edit or when adding a style. |
 | `natural-voice-sound` | Make narration sound human instead of AI-generated. Use for any text-to-speech, cloned, converted or recorded voice-over, a voice that sounds robotic, flat, harsh or pasted on, or synthetic music and effects. |
 | `python-motion-graphics` | Make animated overlays and analyse footage with Python for DaVinci Resolve. Use for moving text, maps, counters, lists, paper stickers, maths-based motion, cut detection, render checks or batch video jobs. |

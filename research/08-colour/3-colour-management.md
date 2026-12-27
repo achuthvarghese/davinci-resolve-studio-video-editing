@@ -53,7 +53,8 @@ The source-to-timeline step does not clip. The timeline-to-output step does, unl
 | iPhone HDR (Dolby Vision, HLG) | Rec.2020 / Rec.2100 HLG | High |
 | iPhone SDR, most Android SDR | Rec.709 (Scene); keep the choice consistent | Medium |
 | Apple Log | Rec.2020 / Apple Log | High |
-| Apple Log 2 | "Apple Log 2" or "Apple Wide Gamut" / Apple Log. Sources use different names: read the menu | Medium |
+| Apple Log 2 | "Apple Log 2" / Apple Log. "Apple Wide Gamut" is the name of the colour range, not another entry. Three sources agree, one does not: see [iPhone files](../07-camera-light-framing/iphone-files.md) | Medium: user-reported, not seen on screen |
+| Insta360 ONE RS LOG | No confirmed setting. See [mixed cameras](5-matching-mixed-cameras.md) | - |
 | Samsung Log | Samsung Log (Resolve 20 or later) | High |
 | Other Android HDR | Read the file's tags: could be PQ or HLG | High |
 | DJI D-Log | DJI D-Gamut / D-Log | High |

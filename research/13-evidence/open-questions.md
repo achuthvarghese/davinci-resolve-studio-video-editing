@@ -215,3 +215,7 @@ Test the key recipes in Resolve 21.1.1 on real clips: sideways wide video, strip
 ## Still open: voice and AI speech
 
 Listed in [voice and AI speech](../09-sound/voice-and-ai-speech.md#still-open).
+
+## Insta360 and iPhone footage
+
+The list and how to settle each point is in [card to finished film](../10-resolve/card-to-finished-film.md#these-points-still-need-a-real-file). Each camera page also has a "Not known" part.

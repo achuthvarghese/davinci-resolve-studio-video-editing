@@ -331,3 +331,46 @@ Use short copies of your own clips in a project named `practice`.
 Leave 3D and particles until these feel ordinary.
 
 ---
+
+## Timeline set-up
+
+*From `cinematic-terms/files_storyboard_editing_sound.md`, section 3. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsfiles_storyboard_editing_soundmd)*
+
+**In short.** Choose the timeline frame rate before importing anything. It is the one decision that is hard to undo; resolution can be changed later.
+
+**What the sources say**
+
+- After media is imported, the project frame rate is locked, and clips at other rates are converted automatically. A reader adds that the **setting** matters, not the first clip, if you refuse the prompt offering to match it. [Doc; Dec 2024, Resolve 19 period] — [Larry Jordan](https://larryjordan.com/articles/the-importance-of-first-import-into-davinci-resolve/)
+- A way round: a **new timeline** with *Use Project Settings* off can have its own rate. [Notes: speed-and-slow-motion.md]
+- With *mixed frame rate format* set to **None**, clips are conformed to the timeline rate, so a 60 fps clip in a 24 timeline plays at changed speed. [Doc, 18.6] — [Manual](https://www.steakunderwater.com/VFXPedia/__man/Resolve18-6/DaVinciResolve18_Manual_files/part177.htm)
+- Slowest clean slow motion = timeline rate ÷ source rate: 60 in 30 is 50%; 120 in 24 is 20%. [Arithmetic; Notes]
+- Compound clips, nested timelines, takes and Fusion clips worked. [Tested]
+- Sound sync by waveform found a 2-second offset exactly. A multicam clip was created and placed; switching angles was not tried. [Tested]
+- **Sync Bin** (Cut page) needs a shared timecode and a different **Camera #** for each camera, set in the Metadata Editor. Without shared timecode: *Sync Clips Window* icon > Timecode, Audio, In Point or Out Point > **Sync** > **Save Sync**. Sync by audio needs the same sound clearly recorded on each clip. [Doc, 18.6] — [Manual](https://www.steakunderwater.com/VFXPedia/__man/Resolve18-6/DaVinciResolve18_Manual_files/part702.htm)
+- **Source Tape** now works on the Edit page: choose a bin, click its icon at the upper right of the Source Viewer, or **Shift-Q**. [Doc, 20 guide p. 54] — [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf)
+- 21: multicam clips can keep all audio tracks of every angle and use the full length of clips when created (p. 72). [Doc, contents list] — [21 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+- 21.1: multicams can be **split at timecode gaps**, useful for cameras that stop and start. [Doc] — [Newsshooter 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/)
+- 20 added a screen layout for vertical video. [Doc] — [Blackmagic 20.0 notes](https://www.blackmagicdesign.com/us/support/content/readme/a6e2bbb59c294d728d131fa21d18676b)
+- **Trap:** changing a timeline's size after Fusion had been used froze Resolve twice. Make vertical timelines first, straight after opening. Smart Reframe worked only after Scaling was set to **Fill**. [Tested] — feature-coverage.md
+
+**Advice and working**
+
+**Which frame rate?** [Judgement]
+
+| Situation | Choose |
+|---|---|
+| Phones and action camera mostly at 30 or 60 | 29.97/30 |
+| Film-like travel piece with planned slow motion | 23.976/24 |
+| Filmed at 25 or 50, or under 50 Hz lamps | 25 |
+| Sport or fast action, smooth look | 59.94/60 |
+
+- Set all four cameras to the same family (30/60/120, or 25/50/100, or 24/120). Mixing them gives uneven motion.
+- Resolution: 3840 x 2160 for wide. For vertical, a separate 1080 x 1920 or 2160 x 3840 timeline. Finish the wide version first, unless vertical is the main one.
+- Names: `T_wide_v01`, `T_vert_v01`. Duplicate before every big change.
+- Track plan: V1 story, V2 cutaways, V3 effects and adjustment clips, V4 titles, subtitle track; A1-A2 speech, A3 camera sound, A4 ambience, A5 effects, A6-A7 music.
+- **Multicam or not?** Use it only when two cameras filmed the same moment. For travel clips from different times, bins sorted by date are simpler.
+
+**Not known**
+
+- Whether 21.1.1 still refuses a project frame-rate change after import was not tested. Try it in a throwaway project.
+- iPhone clips can have a variable frame rate. No Blackmagic statement on 21 behaviour was opened.

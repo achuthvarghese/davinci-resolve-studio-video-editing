@@ -173,3 +173,119 @@ S1 was read as a **contents list with page numbers** (Fusion section pp. 108–1
 Dates: 21.0 final, article 2 June 2026 (S11); 21.1, articles 7–8 Sept 2026 (S10, S12).
 
 ---
+
+## Camera and lens tools: which edition
+
+*From `cinematic-terms/shot_camera_light_terms.md`, section 7. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsshot_camera_light_termsmd)*
+
+**In short.** The owner of Studio has every tool below. Transform, Dynamic Zoom and ordinary stabilisation work in the free edition; most believable lens, depth, noise and film effects need Studio.
+
+**What the sources say**
+
+The most useful source is Blackmagic's own list, titled "DaVinci Resolve 21.1 Studio and iPad Features" [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf).
+
+| Tool | Where | Main job | Edition | Basis |
+|---|---|---|---|---|
+| Transform keyframes | Edit > Inspector > Video | Zoom, Position, Rotation, Pitch, Yaw, Flip | Free | [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) |
+| Dynamic Zoom | Edit > Inspector; viewer overlay | Quick push, pull or pan; Swap, Ease | Free | [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) |
+| Stabilization | Edit > Inspector; Color > Tracker | Smooth or lock a shot | Free | [CS](https://davinciresolveclub.com/davinci-resolve-stabilize-video.md) |
+| Gyroscopic stabilisation | Stabilization | Uses camera movement data | Free. The guide says it appears for compatible Blackmagic cameras, so do not expect it for these files | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [CS](https://davinciresolveclub.com/davinci-resolve-stabilize-video.md) |
+| Lens Correction | Edit > Inspector | Straighten bowed lines | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) |
+| Smart Reframe | Edit > Inspector, below Transform | Other frame shapes | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) |
+| Super Scale | Inspector or Clip Attributes | 2x, 3x, 4x enlargement | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) |
+| Speed Warp | Retime Process > Optical Flow, Motion Estimation | AI in-between frames | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [Notes] |
+| CineFocus | Color, on a node | Focus, bokeh, rack focus | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [N21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) |
+| Lens Blur, Tilt Shift Blur | Resolve FX Blur | Defocus; miniature | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Depth Map | Color, Fusion | Near/far matte | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [Notes] |
+| Relight | Color | Added false light | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Film Look Creator, Film Grain, Halation | Effects | Film colour and texture | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [FI](https://blog.frame.io/2024/08/15/what-is-resolves-new-film-look-creator-plugin/) |
+| Temporal and Spatial NR, UltraNR | Color > Motion Effects | Noise | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Deflicker | Resolve FX | Timelapse and lamp flicker | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Motion Deblur | Media Pool > AI Tools | Less movement smear, new file | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [N21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) |
+| UltraSharpen, Sharpen | Resolve FX | Mild softness | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) [N21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) |
+| Lens Flare, Lens Reflections, Aperture Diffraction | Resolve FX Light | Artificial lens light | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Cinematic Haze, Dehaze | Resolve FX | Add / reduce haze | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Light Rays, Glow | Resolve FX Light | Beams / soft glow | No Studio mark in the old manual; 21.x not confirmed | [FX17](https://ltbits.github.io/davinci-resolve-manuals/DR17/DR17-RM-12–ResolveFXOverview.pdf) |
+| Vignette by Power Window | Color > Window | Darker edges | Free, unconfirmed here [K] | [K] |
+| Magic Mask, Object Removal, IntelliTrack | Color | Select, erase, track | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+| Fusion VR and immersive tools | Fusion | 360 reframing and repair | Studio | [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) |
+
+**Advice and working**
+
+- **Conflict:** a third-party tutorial says PanoMap, Spherical Camera and 21's immersive viewing work in the free edition [TU](https://tryuncle.com/learn/davinci-resolve/davinci-resolve-360-video-editing-tutorial.md). Blackmagic lists "Fusion VR and Immersive toolset" and immersive workflows as Studio [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf). Prefer Blackmagic. It makes no difference to a Studio owner.
+- **Conflict:** Lens Flare has no clear Studio mark in one part of the old manual, but does in its contents [FX17](https://ltbits.github.io/davinci-resolve-manuals/DR17/DR17-RM-12–ResolveFXOverview.pdf), and the current list says Studio [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf).
+- [J] First choices: Transform, Stabilization, Dynamic Zoom, noise reduction, Film Look Creator. Then CineFocus and Relight, only on shots that need them.
+
+**Not known**
+
+- Blackmagic documents could be read only through a page reader that summarises text, not as full files. Tool wording should be checked in the app.
+- The full Resolve 21 reference manual was not found or opened. Steps for older tools use version 17 documents, third-party guides or [K].
+- The free edition's full list of effects was not found.
+- Page reading stopped at the shared hourly limit, so some suggested sources (ARRI, RED, Zeiss, ASC, Adobe, Yale) were not used as evidence.
+
+## Files, cutting and sound: what is new in 20 and 21
+
+*From `cinematic-terms/files_storyboard_editing_sound.md`, section 7. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsfiles_storyboard_editing_soundmd)*
+
+**In short.** For editing, the most useful additions are Source Tape on the Edit page, the free thumbnail layout, the voice-over tool, folder tracks, bulk timecode, and copy/paste of gaps. Most AI tools need Studio.
+
+**What the sources say**
+
+| Area | 20 | 21.0 | 21.1 |
+|---|---|---|---|
+| Files | Chosen folder for media made in Resolve; automatic cache clean-up; free thumbnail layout | Tabs in Media Pool, view per bin, star ratings, offline Smart Bin, custom metadata, thumbnail PDF | Bulk start timecode, editable list view, sub-bin search, `.drp` with media management, archive options |
+| Edit | Source Tape on Edit, timelines in source viewer, curve editor, safe trim, IntelliScript, SmartSwitch, vertical layout | New retime curves, easing, multicam audio choices, compare with backups, Final Draft scripts, folder tracks | Inspector presets, gap copy/paste, transitions on adjustment clips, multicam split at gaps, marker PDF, better trim editor |
+| Sound | Voice-over tool, Music Editor, beats, Dialogue Matcher, IntelliCut, Audio Assistant, six-band clip EQ, Level Matcher, Chain FX | Folder tracks, sub-frame keyframes, Speech Generator | Better Music Editor, waveform zoom, clear/restore solo |
+
+Sources: [20.0 notes](https://www.blackmagicdesign.com/us/support/content/readme/a6e2bbb59c294d728d131fa21d18676b); [20 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_20_New_Features_Guide.pdf); [21 guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf); [21.0 list](https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/); [21.1 notes](https://www.blackmagicdesign.com/us/support/content/readme/baf7c071c0524fbf8ccc961925c9f443); [21.1 list](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/).
+
+**Studio only, for this topic** [Doc] — [Studio 21 features](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf)
+- Finding: IntelliSearch, SlateID, Analyze for People, audio classification, scene cut detection.
+- Editing: IntelliScript, Multicam SmartSwitch, Smart Reframe, Speed Warp, Super Scale, transcription, automatic and animated subtitles, Motion Deblur.
+- Sound: the Studio tools in section 5.
+- System: scripting, AI assistants, background rendering.
+
+**Free as well** [Doc, same list]: creating multicam clips, automatic sync in a Sync Bin, ordinary subtitles, Dialogue Leveler, ADR, Sound Library, project collaboration.
+
+**Advice and working**
+
+- Since the user has Studio, none of these limits apply. They matter only if the project is opened on a free copy.
+
+**Not known**
+
+- 21.1.2 was read only through the project's earlier notes. Versions after that were not checked.
+
+## Colour, effects and delivery: what changed in 20 and 21
+
+*From `cinematic-terms/colour_effects_delivery.md`. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termscolour_effects_deliverymd)*
+
+**In short.** The useful changes for this project are Magic Mask v2 and Depth Map v2 (20), ProRes RAW and new HLG conversion (20.2), and Insta360 I-Log, MultiMaster, layer view and new AI repair tools (21).
+
+**What the sources say**
+
+| Version | Date | Change that matters here |
+|---|---|---|
+| 20 | May 2025 | Magic Mask v2 with paint brush; Depth Map v2; Chroma Warp; spline controls in Warper; Super Scale 3x and 4x Enhanced; ACES 2.0; Samsung Log; vector warping and deep compositing in Fusion |
+| 20.1 | Aug 2025 | ColorTone Diffuser; separate Split Tone effect; second glow; Magic Mask v2 in Fusion; option to downscale clip compositions |
+| 20.2 | Sep 2025 | **ProRes RAW decode**; Cinematic Haze; **BT.2408 for HLG and PQ in colour management and CST** |
+| 20.2.2 | Oct 2025 | Better Mac viewer colour management for Rec.709 (Scene) |
+| 20.3 | Dec 2025 | Faster noise reduction; alpha support in Film Look Creator, Film Damage and Analog Damage |
+| 20.3.2 | Feb 2026 | ProRes RAW decode fix in ACES; faster Super Scale Enhanced on Apple Neural Engine |
+| 21 | 3 Jun 2026 | **Insta360 I-Log in colour management**; MultiMaster trim pass; Magic Mask render in place; versions for clip groups; layer-list view of nodes; up to 8 node stack layers; Aurora preset; CineFocus; UltraSharpen; Motion Deblur; Blemish Removal; better UltraNR above UHD; Picture in Picture; VR180/VR360; faster Relight and Depth Map in Fusion; per-job override of managed output colour |
+| 21.0.3 | Jul 2026 | Fix for window shape when changing smoothness; manual updated for 21 |
+| 21.1 | Sep 2026 | Separate MultiMaster trims for Dolby Vision, HDR10+ and HDR Vivid; per-trim output sizing; DJI D-Log2, GoPro Log, Leica L-Log, Vivo Log; relink missing LUTs; CineFocus natural effect and high precision; softness controls for Beauty, CineFocus and Film Grain; Panomap as Resolve FX |
+
+Sources: Changelog (20 to 21.0.4); [Newsshooter, Resolve 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/) for 21.1. ColorSlice and Film Look Creator arrived in 19, so they are not new here (existing notes).
+
+- MultiMaster: Color > MultiMaster Trim Manager. Turn trims on, grade over the hero, then choose the Trim Pass in Deliver's video settings. (D) — [21 guide, MultiMaster](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-21/color-and-keyframing/color-and-multimaster-trim-manager.md)
+- UltraSharpen has one control, Sharpen Amount, and can help slightly soft shots. (D) — [Resolve 21 New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
+
+**Advice and working**
+
+- For ONE RS clips, UltraSharpen, Motion Deblur and Super Scale can invent or harden detail. Judge on faces at 100% (J).
+- MultiMaster is worth using only if you truly deliver both SDR and HDR (J).
+
+**Not known**
+
+- Items in 21.1.1 beyond the existing notes were not found in the changelog returned by Resolve.
+- Whether these tools need extra downloads on this Mac was not checked (see the test sheet).

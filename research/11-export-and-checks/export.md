@@ -83,3 +83,48 @@ The Deliver page, presets and common mistakes.
 Sources: MAN `delivery/`; `resolve-21/general-improvements/`; R2111. Preset advice and the checklist are (J).
 
 ---
+
+## Settings for YouTube, Reels, Shorts, 360 and an archive
+
+*From `cinematic-terms/colour_effects_delivery.md`. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termscolour_effects_deliverymd)*
+
+**In short.** For this mix, deliver SDR Rec.709 H.264 or H.265 at the timeline's frame rate, plus one ProRes master and separate SRT files. Make HDR only as a deliberate second version.
+
+**What the sources say**
+
+- YouTube SDR: MP4, H.264 High Profile, progressive, 4:2:0, BT.709, AAC-LC at 48 kHz, same frame rate as filmed. 4K at 24 to 30 fps: 35 to 45 Mbps; at 48 to 60 fps: 53 to 68. 1080p: 8 or 12. (D) — [YouTube encoding settings](https://support.google.com/youtube/answer/1722171?hl=en)
+- YouTube HDR: 4K 44 to 56 Mbps, or 66 to 85 at high frame rates. (D) — [YouTube encoding settings](https://support.google.com/youtube/answer/1722171?hl=en)
+- YouTube HDR files need 10- or 12-bit, Rec.2020, and PQ or HLG, correctly tagged. HEVC, AV1 and VP9 Profile 2 are recommended. PQ should also carry mastering data. The page does not mention Dolby Vision or Shorts. YouTube makes the SDR version itself. (D) — [YouTube HDR](https://support.google.com/youtube/answer/7126552?hl=en)
+- YouTube 360: stitch first, add 360 information with Google's spatial-media tool or an app that supports it, then check on a computer. Processing the 360 view can take up to an hour. (D) — [YouTube 360](https://support.google.com/youtube/answer/6178631?hl=en)
+- Resolve 21 added VR180 and VR360 deliver presets for Meta Quest and YouTube. (D) — Changelog 21. The preset adds VR information to the **file name**. (D) — [21 guide, immersive](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-21/color-and-keyframing/resolve-fx-and-immersive.md)
+- A 360 timeline is set at Project Settings > Master Settings > Immersive workflows > **Standard Immersive**, before import, at 2:1. Then set Projection Format in Clip Attributes. (D) — same source
+- Captions: Deliver > Video > Subtitle Settings. As a separate file (SRT, WebVTT, IMSC1, DFXP), burned in, or embedded. (D) — [manual, subtitles](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/delivery/rendering-media/dcp-and-imf-composition-settings-and-subtitle-controls.md)
+- Data Levels: leave on Auto. Color Space Tag and Gamma Tag: Same as Project. (D) — [manual, Advanced](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/delivery/rendering-media/advanced-controls-overview.md)
+- On this Mac, H.264, H.265, ProRes 422 HQ and 4444, DNxHR, PNG and GIF exported. **AV1 was not in the MP4, MOV or MKV lists.** Burnt-in subtitles came out far too large in vertical. A sound-only job was followed by a crash, once. (T)
+- Dolby Vision and HDR10+ workflows need Studio. (D) — [Studio 21 Features list](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf)
+
+**Settings to start with**
+
+| Version | Format | Colour | Bit rate | Mark |
+|---|---|---|---|---|
+| YouTube 4K | MP4, H.264 or H.265, 3840x2160 | Rec.709, 8-bit 4:2:0; 10-bit is fine in H.265 | 45 Mbps, or 68 at 50/60 fps | D for rates |
+| YouTube 1080p | MP4, H.264 | Rec.709 | 12 to 20 Mbps, above YouTube's minimum advice | J |
+| Shorts and Reels | MP4, H.264, 1080x1920, usually 30 fps | Rec.709 SDR | 12 to 20 Mbps, AAC 48 kHz | J; not confirmed on Instagram's page |
+| 360 | MP4, H.265, 5760x2880 from a 5.7K source, or the source size | Rec.709 | 80 to 100 Mbps | J |
+| HDR | MP4 or MOV, H.265 10-bit | Rec.2100 HLG | 44 to 56 Mbps at 4K | D for rates |
+| Archive master | MOV, ProRes 422 HQ; 4444 only if you need transparency | Same as finished grade | Set by codec | C |
+| Clean master | Same, without titles and captions | Same | Same | C |
+
+**Archive set (J):** original files untouched, project archive (.dra) or project export (.drp), ProRes master, clean master, SRT files, LUTs and DCTLs used, fonts list, and a note of Resolve's version and colour settings.
+
+**Advice and working**
+
+- A reframed 360 shot is a **normal** video. Do not add 360 metadata to it.
+- Mixed 8-bit SDR and HDR phone clips favour an SDR master. Turning ONE RS clips into HDR stretches noise.
+- Do not trust the file name as 360 proof on YouTube. Upload privately and drag the picture. If it does not turn, use Google's tool.
+
+**Not known**
+
+- Instagram's official Reels page was found but could not be opened: [Instagram, Reels Resolution and Size](https://help.instagram.com/1038071743007909). So Reels numbers are judgement. The existing notes cover length and originality rules.
+- Whether Resolve's VR preset writes the metadata YouTube needs was not confirmed.
+- No current official YouTube bit-rate advice special to Shorts was found.

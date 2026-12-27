@@ -1,6 +1,6 @@
 # Research
 
-All the research behind the skills in this repository, for DaVinci Resolve Studio 21.1.1 on macOS. Collected 22 to 25 December 2026 and sorted by topic on 27 December 2026.
+All the research behind the skills in this repository, for DaVinci Resolve Studio 21.1.1 to 21.2.2 on macOS. Collected 22 to 27 December 2026 and sorted by topic on 27 December 2026.
 Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 
 ## How it is organised
@@ -72,6 +72,8 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 |---|---|
 | [Framing and composition](07-camera-light-framing/framing-and-composition.md) | Shot sizes, angles, layout and vertical video. |
 | [Camera and light words, and how to ask for them](07-camera-light-framing/camera-and-light-terms.md) | Terms, prompts to copy and words people mix up. |
+| [Insta360 ONE RS files](07-camera-light-framing/insta360-one-rs-files.md) | Wide and 360 lenses, file names, Insta360 Studio, 360 editing and stabilising. |
+| [iPhone 13 mini and 17 Pro files](07-camera-light-framing/iphone-files.md) | Modes, copying without loss, what Resolve reads, frame timing and file sizes. |
 | [Frames and frame rates](07-camera-light-framing/frames-and-frame-rates.md) | What a frame is, choosing a rate, conversions and timecode. |
 
 ### 08 Colour
@@ -82,6 +84,7 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 | [Colour theory](08-colour/1-colour-theory.md) | Hue, contrast, schemes, how eyes work and feeling. |
 | [Grading, nodes and scopes](08-colour/2-grading-nodes-scopes.md) | The order of work and every colour tool. |
 | [Colour management](08-colour/3-colour-management.md) | CST, camera settings, Mac viewing, HDR and SDR. |
+| [Matching the ONE RS and the iPhones](08-colour/5-matching-mixed-cameras.md) | Input setting for each camera, node order for 8-bit and log files, matching steps. |
 | [Palettes and looks](08-colour/4-palettes-and-looks.md) | Colour by type of video, place and light, and colour for text. |
 
 ### 09 Sound
@@ -97,6 +100,8 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 
 | Page | What is in it |
 |---|---|
+| [From the card to a finished film](10-resolve/card-to-finished-film.md) | **Start here for a whole project.** Every stage in order, with the terms you need. |
+| [Files, copying and backup](10-resolve/files-and-backup.md) | Clone Tool, folders, names, bins, metadata, relinking and proxies. |
 | [Resolve page by page](10-resolve/pages-guide.md) | What Resolve is, and the Media, Cut, Edit and Photo pages. |
 | [Fusion](10-resolve/fusion.md) | Nodes explained, the building blocks and the recipes. |
 | [Scripting, and working through Claude](10-resolve/scripting-and-claude.md) | What a script can do, silent failures and the official Claude connection. |
@@ -128,7 +133,7 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 | [Popular claims that did not hold up](13-evidence/popular-claims.md) | Myths collected from every guide. |
 | [Corrections to earlier drafts](13-evidence/corrections.md) | What was wrong in earlier notes and skills, and the right version. |
 | [Gaps and open questions](13-evidence/open-questions.md) | What is still unknown, unconfirmed or untested. |
-| [Word lists](13-evidence/glossary.md) | Glossaries from the three long guides. |
+| [Word lists](13-evidence/glossary.md) | **400 terms** with meaning, use and place in Resolve, then the three short lists from the long guides. |
 | [Sources and labels](13-evidence/sources-and-labels.md) | How each original set of notes was made, what its marks mean, and its source list. Marks such as [J], (D), [U] or S4 are only valid for text from that set. |
 | [Where each section went](13-evidence/moved-sections.md) | Old file and section number to new page |
 
@@ -137,6 +142,7 @@ Looking for one word? Use [`KEYWORDS.md`](KEYWORDS.md).
 | Skill | Research |
 |---|---|
 | `video-editing-craft` | 01, 02, 03, 07, 09 |
+| `camera-footage-prep` | 07 (camera files), 08 (mixed cameras), 10 (files and backup) |
 | `resolve-edit-automation` | 10, and the Resolve parts of 03, 06, 09 and 11 |
 | `video-colour-grading` | 08 |
 | `clip-style-library` | 01, 02, 05, 06 |
@@ -174,7 +180,8 @@ The scripts that made them are beside them. [`archive/`](archive) holds the firs
 2. Build the eight Fusion node recipes once and correct the numbers.
 3. Try the travel recipes: sideways wide video, strip build, four-frame burst, title behind person, speed ramp.
 4. Look at a Malayalam subtitle track in the viewer or a burnt-in render, and add Raqm on the Mac. (Transparent import and Malayalam in Text+ were tested on 27 December 2026 and work.)
-5. Check the Apple Log 2 menu name, and white titles in a colour-managed export.
+5. Look once at the Apple Log 2 menu name (sources now agree on "Apple Log 2"), and check white titles in a colour-managed export.
 6. Render one recipe from each of the two animation reels, which were studied on 27 December 2026.
 7. Find the twelfth realism word.
 8. Test ffmpeg-skill on one short clip, in its own environment.
+9. Film one 10-second scene with every camera, with a face, something white and some sky. It answers most open questions about the ONE RS and iPhone files, listed at the end of [card to finished film](10-resolve/card-to-finished-film.md).

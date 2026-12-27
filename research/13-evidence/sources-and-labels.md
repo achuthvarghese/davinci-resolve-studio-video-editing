@@ -493,3 +493,94 @@ The introduction and sources of this set stayed with its text.
 Labels: **[measured]** by script on the file; **[seen]** in still frames; **[craft]** our advice, not yet rendered; **[claim]** said by the maker. Neither soundtrack was listened to. Copy the principles, not the creators' footage, characters, handles or layouts. Do not commit the videos or stills from them.
 
 Reels: instagram.com/reel/Ddbz2ZYIOnb (its caption says an AI video tool, invideo, rebuilt a normal clip at 12 pictures a second with paper textures, rough cut-outs and oil paint) and instagram.com/reel/DgKRNgPSUid.
+
+## cinematic-terms/shot_camera_light_terms.md
+
+**Original title:** Shot, camera, lens, light and composition terms, and what to do with each in DaVinci Resolve Studio
+
+Checked 27 December 2026. Web pages were read through a tool that returns extracts, so check wording before quoting.
+
+141 merged glossary rows. Checked 27 December 2026. Target: Resolve Studio 21.x on a Mac. **Nothing here was tried in Resolve.** This builds on the existing notes in `research/07-camera-light-framing/`, `research/10-resolve/versions-studio-and-ai-tools.md`, `research/05-animation/3d-and-realism.md` and `research/13-evidence/glossary.md`, called [Notes] below.
+
+**How to read the marks**
+
+| Mark | Meaning |
+|---|---|
+| A linked code, such as [SB](https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots) | Documented: the linked page was read and supports the meaning or the tool step |
+| [Notes] | Taken from the existing notes, which hold their own sources |
+| [C] | Craft convention: common film-school usage, no page opened for it |
+| [K] | Resolve step from general product knowledge. No manual page opened; check the menu name in the app |
+| [J] | Judgement |
+| [A] | Arithmetic |
+
+**After filming?** POST = can be made in Resolve. PART = can be imitated or improved, with a visible limit. FILM = must be filmed. FIX = Resolve only repairs or protects it.
+
+**Source codes:** [SB](https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots) StudioBinder shots; [SL](https://www.studiobinder.com/blog/film-lighting-terms/) StudioBinder lighting; [CU](https://filmglossary.ccnmtl.columbia.edu/term) Columbia Film Language Glossary (term list only, used for names); [WK](https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms) Wikipedia film glossary; [ST21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf) Blackmagic's 21.1 Studio feature list; [N21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) Blackmagic 21 New Features Guide; [FX17](https://ltbits.github.io/davinci-resolve-manuals/DR17/DR17-RM-12–ResolveFXOverview.pdf) Blackmagic Resolve 17 manual, Resolve FX part (old, but official); [CI](https://davinciresolveclub.com/davinci-resolve-inspector.md) and [CS](https://davinciresolveclub.com/davinci-resolve-stabilize-video.md) DaVinci Resolve Club, a third-party guide; [FI](https://blog.frame.io/2024/08/15/what-is-resolves-new-film-look-creator-plugin/) Frame.io; [A17](https://www.apple.com/qa/iphone-17-pro/specs/) [A13](https://support.apple.com/en-ie/111873) [FCC](https://www.apple.com/newsroom/2025/09/apple-announces-final-cut-camera-2-0/) Apple; [I360](https://www.insta360.com/product/insta360-oners) [BT](https://onlinemanual.insta360.com/oner/en-us/editing/bullettime) Insta360; [TU](https://tryuncle.com/learn/davinci-resolve/davinci-resolve-360-video-editing-tutorial.md) third-party 360 tutorial; [FT](https://forum.blackmagicdesign.com/viewtopic.php?p=733857) Blackmagic forum.
+
+## cinematic-terms/files_storyboard_editing_sound.md
+
+**Original title:** File management, storyboarding, timeline, cutting, pacing and sound in DaVinci Resolve Studio 21.x (Mac)
+
+Checked 27 December 2026. Web pages were read through a tool that returns extracts, so check wording before quoting.
+
+
+
+### How to read these notes
+
+**In short.** Every claim carries a mark. Resolve 21.1.1 is the version tested on this Mac; the newest feature lists read were for 21.0 and 21.1. Menu names from the 18.6 manual should be checked on screen before they are taught as exact.
+
+**What the sources say**
+
+| Mark | Meaning |
+|---|---|
+| **[Doc]** | Read this session in the linked page. "18.6" means the older official manual on a mirror |
+| **[Notes]** | Already in this project's notes, taken there from the 20.3/21 manual or another named source. File named; not reopened |
+| **[Tested]** | Done in Resolve 21.1.1 on this Mac with generated clips, per `10-resolve/feature-coverage.md`. It means the **function** worked, mostly by script. The menu words and keys beside it come from the notes or manual, and were not themselves tested |
+| **[Craft]** | Normal film-trade usage. No opened source unless linked |
+| **[Judgement]** | A recommendation made here |
+| **[Check]** | General knowledge of Resolve, no page opened that confirms it. Check on screen before relying on it |
+
+**Advice and working**
+
+- Nothing here was tested with real Insta360 or iPhone files. Camera-specific advice is [Judgement] unless linked.
+
+**Not known**
+
+- Direct downloads from `blackmagicdesign.com` and `documents.blackmagicdesign.com` were blocked. They were read through a web reader that returns extracts and stops part-way through long PDFs, and may contain reading slips. The 21 New Features Guide body was cut near page 48, so for its Cut/Edit, Media and Fairlight chapters only the contents list was seen.
+- The shared page-reading allowance ran out. Pages found but **not opened**: StudioBinder film editing techniques, No Film School editor glossary, Frame.io editing stages, Pressbooks sound chapter, Insta360 forum INSV/LRV thread, Apple thread on extra iPhone audio tracks. They are not used as evidence.
+
+## cinematic-terms/colour_effects_delivery.md
+
+**Original title:** Colour, effects and delivery: terms and Resolve 21.x workflow for Insta360 ONE RS, iPhone 13 mini and iPhone 17 Pro
+
+Checked 27 December 2026. Web pages were read through a tool that returns extracts, so check wording before quoting.
+
+**Written:** 27 December 2026. **Marks:** **D** documented (source linked), **T** tested in this project on Resolve Studio 21.1.1 on a Mac, with generated clips only, **C** craft convention or standard industry meaning, **J** my judgement or arithmetic.
+
+**Read this first**
+- No step below was tried on real footage from these three cameras. The project's test sheet covers generated clips only (T: `10-resolve/feature-coverage.md`).
+- "manual" links go to a third-party rewrite of Blackmagic's 20.3 manual and 21 New Features Guide. The project found it faithful in spot checks. Blackmagic's own PDFs could not be downloaded here; one was partly read through a fetch tool. Treat exact menu wording as "check on screen".
+- "Changelog" means Blackmagic's entries returned by Resolve's own connection on the Mac (versions 19.1.1 to 21.0.4). The nearest public page is [Blackmagic, About DaVinci Resolve 21](https://www.blackmagicdesign.com/us/support/content/readme/59dd4eef1f4941c29fb8dc48b33f5c87), which was found but not opened. The changelog returned no entries after 21.0.4, so 21.1 comes from [Newsshooter, Resolve 21.1](https://www.newsshooter.com/2026/09/07/blackmagic-design-davinci-resolve-21-1/).
+- Existing notes already cover basic theory, palettes, skin, Mac gamma and matching basics. This file adds to them.
+- **Updates to the older notes:** Insta360 was not covered there. HLG conversion changed in 20.2. Apple now documents that Log 2 uses its own gamut, not Rec.2020. Picture in Picture is a ready effect since 21. ProRes RAW decodes since 20.2.
+- Most web pages were read through a fetch tool that summarises them, so short quotes are from those summaries. The Studio list is for version 21, not 21.1.
+
+## cinematic-terms/insta360_one_rs_files.md
+
+**Original title:** Insta360 ONE RS files in DaVinci Resolve Studio (wide lenses and 360 lenses)
+
+Checked 27 December 2026. Web pages were read through a tool that returns extracts, so check wording before quoting.
+
+**How to read this.** All pages were checked on 27 December 2026. "Page date" is the date printed on the page, where there is one. Labels: **[Doc]** = the maker documents it. **[User]** = a reviewer, forum or third party reports it. **[Judgement]** = my reasoning, not tested. Nothing here was tested in Resolve or on real ONE RS files. Pages were read through a fetch tool that summarises them, so check exact wording before quoting. Pages that could not be opened are listed under Gaps.
+
+## cinematic-terms/iphone_files.md
+
+**Original title:** iPhone 13 mini and iPhone 17 Pro files in DaVinci Resolve Studio 21.x
+
+Checked 27 December 2026. Web pages were read through a tool that returns extracts, so check wording before quoting.
+
+Checked 27 December 2026. Labels: **[D]** documented by the maker (or in its manual or release notes), **[R]** reported by reviewers, users or independent sites, **[J]** judgement or arithmetic. Nothing here was tested on real footage in Resolve.
+
+How sources were read: pages were read through a fetch tool that returns summaries, often from stored copies, so wording is paraphrased unless in quotes. Direct download of support.apple.com and documents.blackmagicdesign.com was blocked. The Resolve 21 manual was read on a mirror (docs.imaster.org). Resolve release notes for 18.0.1 to 21.0.4 came from the changelog built into Blackmagic's Resolve connection ("Resolve changelog" below, no URL). Later versions came from Newsshooter and RedShark.
+
+Latest version found: **Resolve 21.2.1**, reported 2 Dec 2026 — [Newsshooter](https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/).

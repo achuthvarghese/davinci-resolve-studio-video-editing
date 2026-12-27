@@ -261,3 +261,40 @@ Do 9.4 step 1 with **Scale full frame with crop**. Select clips > Inspector > Vi
 - Needs separate clips, not one finished movie [S36]. Do not change Project Settings; that affects every timeline [S36]. Wide landscapes: use 9.4 or 9.5 instead `[J]`. 1080p sources go soft; 4K does not.
 
 ---
+
+## Which tool for which effect
+
+*From `cinematic-terms/colour_effects_delivery.md`. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termscolour_effects_deliverymd)*
+
+**In short.** Use the Color page for masks and light, Fusion for tracking and layers, and the Edit page for simple boxes and overlays. Most AI tools need Studio. The project already has Studio.
+
+**What the sources say**
+
+- Magic Mask v2 needs only **clicks**, handles people and objects together, and has a paint tool for fixes. It is weak on soft, see-through edges. (D) — [manual, Magic Mask v2](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/color/magic-mask/magic-mask-v2-tracking.md), [limits](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/color/magic-mask/magic-mask-v2-and-magic-mask-v1-legacy-version.md)
+- Object Removal works best on a small object moving across a steady background. Grey areas mean it found nothing to fill with. (D) — [manual, Object Removal](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-fx/resolve-fx-revival/denoising-object-removal-and-patch-replacement.md)
+- Sky Replacement does **not** select the sky. You select it with a qualifier, window or Magic Mask, then add the effect. (D) — [manual, Sky Replacement](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-fx/resolve-fx-stylize/scanlines-and-sky-replacement.md)
+- Blackmagic says match move is handled better in Fusion than with the Match Move effect. (D) — [manual, Match Move](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-fx/resolve-fx-transform/match-move-a-tracker-control-in-the-match-move-filter.md)
+- Picture in Picture on the Color page needs **Add Alpha Output**, or the background is black. On Edit or Cut it is simply dropped on the upper clip. (D) — [21 guide, PiP](https://github.com/LevyBytes/AI-SKILL-davinci-resolve/blob/main/references/resolve-21/color-and-keyframing/resolve-fx-and-resolve-fx-video-collage-updated.md)
+- Tested here (T): masks, Text+, Ultra Keyer on clean generated green, Depth Map, glow and 3D text worked. Particles showed nothing. Relight and Motion Trails gave no still when added in Fusion by script. Optical Flow, Speed Warp, Super Scale and stabilise ran, but quality was not judged. Trackers were not tried.
+
+**Quick chooser**
+
+| Job | First choice | Backup |
+|---|---|---|
+| Words behind a person | Magic Mask with Alpha Output, person copied on the track above the text | Fusion Magic Mask or rotoscoped mask |
+| Remove a small thing | Object Removal | Patch Replacer, or clean plate in Fusion Paint |
+| Remove a tripod or drone shadow in 360 | Patch in Fusion with LatLong Patcher and Paint | Reframe to avoid it |
+| New phone screen | Fusion Planar Tracker, Corner Pin | Surface Tracker |
+| New sky | Selection, then Sky Replacement | Soft gradient on the old sky |
+| Photo with depth | Fusion image planes with Camera 3D | Depth Map with small moves |
+| Several videos at once | Video Collage | Edit page Zoom, Position and Crop |
+
+**Advice and working**
+
+- 8-bit compressed clips give noisy keys. Prefer Magic Mask or a window with feathering to a colour key (J).
+- Track and clean up **before** creative blur and grain. Add grain last so patches blend (C).
+
+**Not known**
+
+- No effect was tested on real footage, so no quality claim is made.
+- Edge quality of Magic Mask on the ONE RS lens is unknown.
