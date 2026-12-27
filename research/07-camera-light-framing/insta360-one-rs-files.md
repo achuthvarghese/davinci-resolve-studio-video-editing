@@ -6,7 +6,7 @@ What each wide and 360 lens records, which files go straight into Resolve, and w
 
 *From `cinematic-terms/insta360_one_rs_files.md`, section 1. [Sources and marks](../13-evidence/sources-and-labels.md#cinematic-termsinsta360_one_rs_filesmd)*
 
-**In short.** The two wide lenses record `.mp4`. The two 360 lenses record `.insv`. Between the two wide lenses, frame size is the best clue (4000x3000 and 6016x2560 = 4K Boost; 5312x2988 and 5472x2328 = 1-Inch Wide Angle). "Wide camera" in the user's request could be either, so check one file first.
+**In short.** The two wide lenses record `.mp4`. The two 360 lenses record `.insv`. Between the two wide lenses, frame size is the best clue (4000x3000 and 6016x2560 = 4K Boost; 5312x2988 and 5472x2328 = 1-Inch Wide Angle). Check one file first.
 
 **What the sources say**
 
