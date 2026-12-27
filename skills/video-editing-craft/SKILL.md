@@ -9,8 +9,8 @@ Decides **what** the edit should do. Other skills, if installed:
 `resolve-edit-automation` (how, in Resolve), `video-colour-grading` (all colour), `clip-style-library` (Shorts, talking heads, explainers, quotes, promos),
 `video-formats-delivery` (export), `python-motion-graphics` (animated overlays), `reference-style-study` (measuring a reference).
 
-Full detail and sources: `research/editing-craft/` (start with README.md) on the `research` branch of this repository
-(https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research). Read the matching file when a job needs more than this page.
+Full detail and sources: `research/` (start with README.md) on the `research` branch of this repository
+(https://github.com/achuthvarghese/davinci-resolve-studio-video-editing/tree/research/research), sorted by topic: `01-plan-and-story`, `02-styles`, `03-cuts-and-transitions`, `07-camera-light-framing`, `09-sound`. Read the matching file when a job needs more than this page.
 
 The person is new to editing. Explain each term in one plain sentence the first time. They cannot list what they do not know, so suggest options.
 
@@ -71,7 +71,7 @@ For clips and Shorts choose from `clip-style-library`. VR and 360 need footage f
 - Default order: hook, where we are, arrival, details and people, escalation, peak, breath, ending.
 - Montage, reel, trailer: choose music first. Vlog, documentary, essay: speech or scene first.
 - Two patterns from the person's references: wide footage turned 90 degrees to fill a vertical frame, a shot about every 0.7 s; and a calm opening of about 3 s, then a rapid burst.
-- All 27 travel styles: `research/travel-styles/` on the `research` branch (styles.md, resolve.md, reels.md).
+- All 27 travel styles: `research/02-styles/travel-styles.md` and `reference-videos.md` on the `research` branch.
 
 ## 3. Storyboard first
 
@@ -145,6 +145,9 @@ Beat length in frames = fps x 60 / BPM.
 | Object or mask wipe | Hidden or playful join | Something crosses the full frame |
 | Morph, Smooth Cut | Tiny tidy in a still talking head | Nearly the same pose; reject if the face melts |
 | Wipe, shape, page | Part of a graphic design | Reuse the same one |
+| Macro push in | Link the whole to a detail | Sharp source; cut at the fastest moment |
+| Pixel block dissolve | Digital subject, change of place | Large squares, about 60 px |
+| Hard smash | Reveal on a beat | Calm before it; once per video |
 
 - Use a straight cut unless there is a reason. D: at most two other types in a video.
 - A centred transition of N frames needs N/2 spare frames on each side.

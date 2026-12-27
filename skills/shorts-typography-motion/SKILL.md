@@ -6,7 +6,7 @@ description: "Choose fonts, pair them, set type hierarchy, style captions and an
 # Typography and text motion for video
 
 Choose type for the footage and purpose, not from habit. Examples in this skill are a starting shelf. Values without a source are starting points to check by eye.
-Full detail with sources: `research/clips-and-motion/03-captions-type.md` and `06-animation-styles.md` (section 5) on the `research` branch of this repository.
+Full detail with sources: `research/04-text/` on the `research` branch of this repository: `text-animations.md` (the full list of ways to move words), `captions-and-subtitles.md`, `fonts-and-typography.md` and `malayalam-hindi-manglish.md`.
 
 ## 1. Which kind of type
 
@@ -124,6 +124,10 @@ For 1920x1080 use about three quarters of these sizes. Sizes are true letter-em 
 | Slow drift | Life during a hold | 1-2 % of the frame over the shot |
 | Strike-through | "Not this, that" | Line 5-8, new word 3 later |
 | Marker, circle, underline | Points at a word | 8-20 |
+| Letters popping | Play, one or two hero words | 7 each, 1-2 apart, Latin only |
+| Curved path | Journey, process | 30-60 along one bend; lean the letters only slightly |
+| Black to white | Turning point: the whole screen and text reverse | 20-25; never repeat quickly |
+| Letters that make a picture | Code, AI, mystery | About 1 s, then show the real picture |
 
 1. Enter fast and settle; leave slowly then fast. Leaving takes a little less time than arriving. In spoken captions keep the entrance under 250 ms.
 2. Text is still and sharp for at least two thirds of its time.
@@ -145,7 +149,7 @@ Recipes are in `references/ass-recipes.md`: `pop`, `blur_in`, `karaoke`, `typewr
 4. **Font size is not pixels.** `Fontsize = wanted pixels / factor`: Inter 0.70, Montserrat 0.64, Poppins 0.57, DM Sans 0.76, Anton 0.58, Bebas Neue 0.77, Instrument Serif 0.77,
    Playfair 0.71, Manjari 0.61, Anek Malayalam 0.65, Noto Malayalam 0.80, Hind 0.62, Mukta 0.60. So 64 px Inter is 91.
 5. A missing font is swapped silently. Run with `-v verbose` and read the `fontselect` line.
-6. Variable fonts ignore weight here. Make a fixed one first with `research/clips-and-motion/type-tests/make_static_font.py` (`research` branch).
+6. Variable fonts ignore weight here. Make a fixed one first with `research/04-text/type-tests/make_static_font.py` (`research` branch).
 7. Look at frames at entry, middle and exit of each animated line.
 
 ## 6. Malayalam, Hindi and Manglish

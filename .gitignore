@@ -17,6 +17,20 @@ credentials*.json
 /footage/
 /references/
 /uploads/
+# All media is ignored everywhere, so a clip dropped in any folder is never uploaded by accident.
+# To publish a test render on purpose: git add -f FILE
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[iI][nN][sS][vV]
+*.[bB][rR][aA][wW]
+*.zip
 *.mxf
 *.heic
 *.HEIC
@@ -29,3 +43,7 @@ CacheClip/
 # Output. Selected test renders are kept under research/ on the research branch
 /renders/
 *.check.png
+
+# Kept on the computer only
+/private/
+CLAUDE.local.md

@@ -34,6 +34,12 @@ other people's videos, Resolve project files, or paths that contain a person's u
 | LUT, contrast and person-mask scripts | `shorts-color-depth-grading` |
 | Measure a reference video | `reference-style-study` |
 
+## One topic, one place
+- `research/` is sorted by topic in numbered folders. Before adding a note, find the topic in `research/README.md` and add to the list that is there.
+- When a new item is similar to one already listed, even under another name, put both in one row with the other name beside it. Do not make a second heading.
+- Never drop a point when merging. Record moves in `research/13-evidence/moved-sections.md`.
+- Private files go in `private/`, which git ignores.
+
 ## Editing rules
 - Look at every clip and find its purpose first, then choose the style. Never carry over the last video's style by habit.
 - Never move, change or delete original photos and videos. Write output to `renders/`.
