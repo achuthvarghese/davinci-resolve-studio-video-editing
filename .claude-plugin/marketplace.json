@@ -6,7 +6,7 @@
     {
       "name": "davinci-resolve-video-editing",
       "source": "./",
-      "description": "Ten skills plus Python tools for editing video with Claude and DaVinci Resolve Studio."
+      "description": "Eleven skills plus Python tools for editing video with Claude and DaVinci Resolve Studio."
     }
   ]
 }

@@ -60,6 +60,8 @@ HDR needs 10-bit, correct metadata and a check of both versions.
 
 ## 4. Getting originals from iCloud
 
+For copying straight from an iPhone or an Insta360 card, use `camera-footage-prep`.
+
 - **Mac Photos**: File > Export > **Export Unmodified Originals**. Gives the camera files, without edits made in Photos.
 - To keep a Photos edit, export that item the normal way as well.
 - **iCloud.com**: choose the Unmodified Originals download. Up to 1,000 items at a time.

@@ -89,6 +89,9 @@ Each panel: number, picture, file and time, shot size, movement, action, speech,
 7. Show one page and ask: right order? anything missing or private? text correct?
 8. Build it, watch it moving, and change the board where the footage disagrees. Stills cannot show rhythm, voice or sound.
 
+**In Resolve**: no storyboard page was found. Two parts do the job: Media Pool > Thumbnail view > sort **Custom** (since 20, D), where pictures drag into any order,
+and a `01_BOARD` timeline of stills trimmed to their planned length, with titles such as "GAP: wide view, 3 s" and a rough voice. Then duplicate it and swap stills for clips. The parts were tested, not the whole method.
+
 **Animated or graphics-led**: script, split into ideas, one picture per idea, time the voice (about 2.5 words a second, D), key poses, one finished style frame,
 then an animatic (the still panels timed to the voice) before animating.
 
