@@ -127,6 +127,8 @@ Teach these only as far as the video needs. Changing one number and rendering ag
 - On this Mac, 22 December 2026: the packages import, and `route_title.py` renders with working transparency.
 - In a Linux container with Python 3.9.25 and matching packages: `moving_text.py` in four looks including Malayalam, all nine examples, and transparency.
   Text took about 0.4-1 second per second of video; zoom-through and 3D-looking text about 3.
-- **Not yet tested**: `motion/` and `video-toolkit/` on this Mac, Raqm and cut detection on this Mac, and import into Resolve.
+- On this Mac, 27 December 2026: `moving_text.py` (one English still) and `route_map.py` (one still) ran and looked right.
+  **Raqm is missing there**, so do not use Python for Malayalam or Hindi text on this Mac until that is fixed.
+- **Not yet tested**: full renders with `motion/` and `video-toolkit/` on this Mac, cut detection on this Mac, and import into Resolve.
 
 Details and sources: `research/12-python-and-tools/python-and-resolve.md` on the `research` branch of this repository.
