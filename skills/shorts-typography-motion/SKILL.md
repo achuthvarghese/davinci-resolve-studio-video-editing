@@ -160,7 +160,8 @@ Recipes are in `references/ass-recipes.md`: `pop`, `blur_in`, `karaoke`, `typewr
 - Traditional-looking letters suit heritage, food and temples; simpler ones suit captions and tech. One kind per frame.
 - English brand and technical words stay in Latin letters, one rule per video. For Manglish keep a spelling list; 3-4 words a line.
 - **Test string**, look for dotted circles or loose signs: `സ്ത്രീ കുട്ടി കൃഷി ന്റെ പൂക്കൾ സൂര്യൻ ക്ലാസ്സ്`
-- **Resolve**: how Text+, MultiText and subtitles draw Malayalam is not confirmed. Paste the test string first. If it breaks, use a transparent overlay.
+- **Resolve 21.1.1, tested with still text on a Mac**: Malayalam joins correctly in Text+ (Malayalam Sangam MN Bold, Sama Malayalam Bold) and MultiText (Sangam); Hindi joins correctly in Text+ (Kohinoor Devanagari Bold).
+  Other fonts, Follower and tracking are not tested, so paste the test string first. How a Malayalam subtitle track looks is not confirmed. If it breaks, use a transparent overlay.
 - **Automatic subtitles**: Blackmagic's version 20 list has Hindi but not Malayalam. Check the list in the installed version. Otherwise transcribe outside Resolve and import an SRT.
 - **Speech to text**: Whisper can run on a Mac with word times, but even a tuned Malayalam model gets about one word in three wrong. Always have the person correct the text. A paid
   cloud service that handles mixed Malayalam and English uploads their audio: ask first.
